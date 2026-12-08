@@ -176,6 +176,15 @@ const DF_BOSS_COINS = {
 const DF_COINS = ['spur', 'bevel', 'sprocket', 'cog', 'crown', 'sun']
 const DF_COIN_STEP = [8, 2, 4, 8, 8]  // 8 spur = bevel, 2 bevel = sprocket, 4 sprocket = cog, 8 cog = crown, 8 crown = sun
 
+// Rhino reports const/let declared directly inside a try block as "redeclaration of var" (every death after the first),
+// so the try body lives in its own function.
+function dfCoinDrop(event, entity) {
+  const killer = event.source.player
+  if (killer && entity.isMonster() && Math.random() < 0.15) {
+    killer.give(Item.of('numismatics:spur', 1 + Math.floor(Math.random() * 2)))
+  }
+}
+
 EntityEvents.death(event => {
   const entity = event.entity
   const boss = DF_BOSS_COINS[String(entity.getEncodeId())]
@@ -189,10 +198,7 @@ EntityEvents.death(event => {
     return
   }
   try {
-    const killer = event.source.player
-    if (killer && entity.isMonster() && Math.random() < 0.15) {
-      killer.give(Item.of('numismatics:spur', 1 + Math.floor(Math.random() * 2)))
-    }
+    dfCoinDrop(event, entity)
   } catch (e) {
     console.error(`[Dragonfall] coin drop failed: ${e}`)
   }

@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "f9448aa2e31862aaaf3e94de80526c22c39f11b6c3dba8fa1ee995477bacf1eb"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "f13a92e2791590e9b6277ac21414d4e8c06770ba179594ae4a3dab199ebaa3cc"
 
@@ -366,11 +370,11 @@ hash = "5397d8a9473adb78ea89305b86216c49bc588c9ef5463aa5b37b67eb15d57864"
 
 [[files]]
 file = "kubejs/server_scripts/dragonfall_boss_scaling.js"
-hash = "4693ec96f24b6be648d9ff94ec9c5133d0e42807257d964ff110dae314f8ce52"
+hash = "cb0cf10ece654f55d34000d07299e4c0033b9dbc7b1ee2d2643e72b62d3ea8d9"
 
 [[files]]
 file = "kubejs/server_scripts/dragonfall_coins.js"
-hash = "e4f6ba2afecf4593661cd57994008c115a5a54c7f0ef973e2f7620616a541838"
+hash = "92e4014be389a587e3c2bdf9c95e4b63a92e4b43f62d4ad565b64bfbcc93313b"
 
 [[files]]
 file = "kubejs/server_scripts/dragonfall_dimension_lock.js"
@@ -391,6 +395,10 @@ hash = "431508c798d4da1840cf89d355b2051228c4cfb54d1721dd70487b826d18194f"
 [[files]]
 file = "kubejs/server_scripts/dragonfall_recipes.js"
 hash = "ba98844fbf3ad600a7a19be1cbf718c4856cb685e4740d2cc95fca2ffdc6a661"
+
+[[files]]
+file = "kubejs/server_scripts/dragonfall_recruits_patrols.js"
+hash = "c4c7ddd3b33da9cba6e2c9ddb06ac2d53e1048080ec71e3a664e4af2868b3608"
 
 [[files]]
 file = "kubejs/server_scripts/dragonfall_selfcheck.js"
@@ -831,6 +839,11 @@ metafile = true
 [[files]]
 file = "mods/deeperdarker.pw.toml"
 hash = "a9ecc4476d26e707189e9f988c19f22961c33dfd5e5b4db1dfd6f87c6a81c545"
+metafile = true
+
+[[files]]
+file = "mods/default-options.pw.toml"
+hash = "a6967d761dde867ccc1af53dc9f4e530eb9917a9cb21d0fc15708e8cd2c0f2ba"
 metafile = true
 
 [[files]]

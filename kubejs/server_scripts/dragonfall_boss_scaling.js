@@ -104,14 +104,14 @@ function dfBossScaleTick(event) {
   const seen = {}
   const r2 = DF_SCALE.RANGE * DF_SCALE.RANGE
   players.forEach(p => {
-    let near = p.level().getEntitiesOfClass(DF_LivingEntity, p.getBoundingBox().inflate(DF_SCALE.RANGE))
+    let near = p.level.getEntitiesOfClass(DF_LivingEntity, p.getBoundingBox().inflate(DF_SCALE.RANGE))
     for (let i = 0; i < near.size(); i++) {
       let e = near.get(i)
       let key = String(e.getStringUUID())
       if (seen[key] || !e.isAlive() || !dfIsBoss(e)) continue
       seen[key] = true
       let count = 0
-      players.forEach(q => { if (q.level() === e.level() && q.distanceToSqr(e) <= r2) count++ })
+      players.forEach(q => { if (q.level.equals(e.level) && q.distanceToSqr(e) <= r2) count++ })
       dfApplyScale(e, count)
     }
   })
