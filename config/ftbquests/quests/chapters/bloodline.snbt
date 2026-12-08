@@ -1,0 +1,205 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bloodline"
+	group: "D1C7157F1269A7DC"
+	icon: { count: 1, id: "vampirism:vampire_fang" }
+	id: "0BDD25FBD1BEF98A"
+	order_index: 17
+	quest_links: [ ]
+	subtitle: ["Become a vampire or hunt them: Vampirism is the only way to vampirism"]
+	title: "Side Chapter: Bloodline of the Night"
+	quests: [
+		{
+			id: "41281750D6ECE33D"
+			title: "Bloodline of the Night"
+			icon: { count: 1, id: "vampirism:vampire_fang" }
+			x: 0.0d
+			y: 0.0d
+			shape: "gear"
+			max_completable_dependents: 1
+			description: ["In this world, vampires come from one place only: the Vampirism curse (the Neo Origins Vampire race is gone)", "Pick &lONE&r of the two lines: walk the night as a vampire, or hunt them as a vampire hunter", "Vampires drink blood instead of eating, burn in the sun and get strong skills. The pack keeps vampires free of thirst, body temperature and stamina loss (Survive)", "&cOnce you complete one line's first quest, the other line is locked&r"]
+			dependencies: ["D1C9709537CF3309"]
+			tasks: [{ id: "6A3263BEBD1FB0E2", type: "checkmark" }]
+			rewards: [{ id: "F0A247864E775E40", type: "xp", xp: 100 }, { id: "1556EE281E932058", type: "item", item: { count: 1, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "5341E86C3253A9F0"
+			title: "The Sanguine Curse"
+			icon: { count: 1, id: "vampirism:vampire_book" }
+			x: 2.0d
+			y: -2.0d
+			description: ["Get bitten by a vampire (they roam at night and in Vampire Forests) or use a Sanguinare injection", "When the Sanguinare Vampiris effect ends you become a vampire. Then press the checkmark"]
+			dependencies: ["41281750D6ECE33D"]
+			tasks: [{ id: "72F01FA17D68EED6", type: "checkmark" }]
+			rewards: [{ id: "1EDA9F5FE0F9A31C", type: "xp", xp: 200 }, { id: "580758AB2357DFA8", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "7243D05B7181D376"
+			title: "First Taste"
+			icon: { count: 1, id: "vampirism:blood_bottle" }
+			x: 4.0d
+			y: -3.0d
+			description: ["Your hunger bar is now a blood bar. Bite animals or villagers (default key: V) to drink", "Fill a Blood Bottle (drink from a creature while holding a Glass Bottle, or use a Blood Grinder)"]
+			dependencies: ["5341E86C3253A9F0"]
+			tasks: [{ id: "5AC7366884DBF46E", type: "item", item: { count: 1, id: "vampirism:blood_bottle" }, count: 1L }]
+			rewards: [{ id: "51A3C67E7FF75D67", type: "xp", xp: 200 }, { id: "79D157501DF8A65B", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "673FAF70EF98CA75"
+			title: "Sleep by Day"
+			icon: { count: 1, id: "vampirism:coffin_red" }
+			x: 4.0d
+			y: -1.0d
+			description: ["Vampires cannot sleep in beds. Craft a Coffin and sleep through the day, away from the sun"]
+			dependencies: ["5341E86C3253A9F0"]
+			tasks: [{ id: "2FECF478495F4B56", type: "checkmark" }]
+			rewards: [{ id: "EAE344EEA859D6A4", type: "xp", xp: 200 }, { id: "F42AD491BF447B61", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "F3719A34BCBC2E6E"
+			title: "Fangs of the Kin"
+			icon: { count: 1, id: "vampirism:vampire_fang" }
+			x: 6.0d
+			y: -3.0d
+			description: ["Collect Vampire Fangs from other vampires"]
+			dependencies: ["7243D05B7181D376"]
+			tasks: [{ id: "DCF80BA82E724E5B", type: "item", item: { count: 1, id: "vampirism:vampire_fang" }, count: 8L }]
+			rewards: [{ id: "1D364105C0B27884", type: "xp", xp: 300 }, { id: "70BF291384066B21", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "13582F9B92A8CA25"
+			title: "Altar of Inspiration"
+			icon: { count: 1, id: "vampirism:altar_inspiration" }
+			x: 8.0d
+			y: -2.0d
+			description: ["Level up with an Altar of Inspiration: fill it with blood and use it at night"]
+			dependencies: ["F3719A34BCBC2E6E", "673FAF70EF98CA75"]
+			tasks: [{ id: "F35D250F0C34B8DC", type: "item", item: { count: 1, id: "vampirism:altar_inspiration" }, count: 1L }]
+			rewards: [{ id: "F20A386D82B273FA", type: "xp", xp: 300 }, { id: "56A785DA5841B1E7", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "D5D6E30ECB37C9E9"
+			title: "Altar of Infusion"
+			icon: { count: 1, id: "vampirism:altar_infusion" }
+			x: 10.0d
+			y: -2.0d
+			description: ["Higher levels need the Altar of Infusion, Pure Blood and a ritual structure (see the Vampire Book)"]
+			dependencies: ["13582F9B92A8CA25", "1D882B6CD01005FE"]
+			tasks: [{ id: "DB24AC9D3F83997F", type: "item", item: { count: 1, id: "vampirism:altar_infusion" }, count: 1L }]
+			rewards: [{ id: "D0E08454924ED53D", type: "xp_levels", xp_levels: 10 }, { id: "726DDB331D30D283", type: "item", item: { count: 2, id: "numismatics:cog" } }]
+		}
+		{
+			id: "93C4349799178FEA"
+			title: "The Vampire Baron"
+			icon: { count: 1, id: "vampirism:pure_blood_0" }
+			x: 12.0d
+			y: -2.0d
+			description: ["Vampire Barons rule the Vampire Forests and drop Pure Blood. Defeat one"]
+			dependencies: ["D5D6E30ECB37C9E9"]
+			tasks: [{ id: "9E916C1A8517B16C", type: "kill", entity: "vampirism:vampire_baron", value: 1L }]
+			rewards: [{ id: "1F0EB6A54E083202", type: "xp_levels", xp_levels: 10 }, { id: "57BA790B231E4A0B", type: "item", item: { count: 2, id: "numismatics:cog" } }]
+		}
+		{
+			id: "65924BCE5C05138C"
+			title: "Lord of the Night"
+			icon: { count: 1, id: "vampirism:vampire_fang" }
+			x: 14.0d
+			y: -2.0d
+			shape: "hexagon"
+			description: ["Reach the highest vampire level and take your first Lord title (Vampirism lord tasks), then press the checkmark"]
+			dependencies: ["93C4349799178FEA", "B90779FD8B55AFD7"]
+			tasks: [{ id: "F5F04CA82D367CA7", type: "checkmark" }]
+			rewards: [{ id: "D647951C31D697CB", type: "xp_levels", xp_levels: 20 }, { id: "557B7DCA01510D14", type: "item", item: { count: 4, id: "numismatics:cog" } }]
+		}
+		{
+			id: "DFC98D709FD46FE2"
+			title: "Hunter's Oath"
+			icon: { count: 1, id: "vampirism:hunter_intel_0" }
+			x: 2.0d
+			y: 2.0d
+			description: ["Become a vampire hunter: talk to a Hunter Trainer in a hunter camp, or use a Garlic injection", "You cannot be both a vampire and a hunter. Press the checkmark once you are a hunter"]
+			dependencies: ["41281750D6ECE33D"]
+			tasks: [{ id: "2E4CF12107458D74", type: "checkmark" }]
+			rewards: [{ id: "7EA62EAACC624528", type: "xp", xp: 200 }, { id: "32CB794203F59A4F", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "2B276E99340CF1BD"
+			title: "Garlic Harvest"
+			icon: { count: 1, id: "vampirism:garlic" }
+			x: 4.0d
+			y: 1.0d
+			description: ["Garlic hurts vampires. Grow or find Garlic"]
+			dependencies: ["DFC98D709FD46FE2"]
+			tasks: [{ id: "6DD8A0848BC71CE1", type: "item", item: { count: 1, id: "vampirism:garlic" }, count: 16L }]
+			rewards: [{ id: "603AE7C691543247", type: "xp", xp: 200 }, { id: "38ACE2607ED0D327", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "DB06EB63A608BB47"
+			title: "The Hunter Table"
+			icon: { count: 1, id: "vampirism:hunter_table" }
+			x: 4.0d
+			y: 3.0d
+			description: ["Craft a Hunter Table to level up as a hunter"]
+			dependencies: ["DFC98D709FD46FE2"]
+			tasks: [{ id: "7D78E8349AA4916B", type: "item", item: { count: 1, id: "vampirism:hunter_table" }, count: 1L }]
+			rewards: [{ id: "2853B0315AFA61AD", type: "xp", xp: 300 }, { id: "F3AC5750A4FA5975", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "EBBCDABCB144682E"
+			title: "Wooden Stake"
+			icon: { count: 1, id: "vampirism:stake" }
+			x: 6.0d
+			y: 1.0d
+			description: ["A stake kills a weakened vampire in one hit"]
+			dependencies: ["2B276E99340CF1BD"]
+			tasks: [{ id: "A21B9B31A89F6B28", type: "item", item: { count: 1, id: "vampirism:stake" }, count: 1L }]
+			rewards: [{ id: "D4BB5C2EFDE062C5", type: "xp", xp: 200 }, { id: "37ACB477DA5DD902", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "7792340D40A3DEB7"
+			title: "Hunter's Crossbow"
+			icon: { count: 1, id: "vampirism:basic_crossbow" }
+			x: 6.0d
+			y: 3.0d
+			description: ["Craft a Basic Crossbow (Hunter Weapon Table)"]
+			dependencies: ["DB06EB63A608BB47"]
+			tasks: [{ id: "1D5972014705A940", type: "item", item: { count: 1, id: "vampirism:basic_crossbow" }, count: 1L }]
+			rewards: [{ id: "5F96221A2CADFFC5", type: "xp", xp: 300 }, { id: "5688971EC98776D7", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "B27F929EBA80022B"
+			title: "Night Watch"
+			icon: { count: 1, id: "vampirism:vampire_fang" }
+			x: 8.0d
+			y: 2.0d
+			description: ["Slay 10 vampires"]
+			dependencies: ["EBBCDABCB144682E", "7792340D40A3DEB7"]
+			tasks: [{ id: "09A3C7769395A008", type: "kill", entity: "vampirism:vampire", value: 10L }]
+			rewards: [{ id: "4C3DD46AC20EFBD3", type: "xp", xp: 500 }, { id: "94F3F304C147EB4D", type: "item", item: { count: 5, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "604437001580D634"
+			title: "Baron Slayer"
+			icon: { count: 1, id: "vampirism:pure_blood_0" }
+			x: 10.0d
+			y: 2.0d
+			description: ["Hunt down and defeat a Vampire Baron"]
+			dependencies: ["B27F929EBA80022B", "1D882B6CD01005FE"]
+			tasks: [{ id: "98D4433CF4C33257", type: "kill", entity: "vampirism:vampire_baron", value: 1L }]
+			rewards: [{ id: "8DDAE15E6DC2F736", type: "xp_levels", xp_levels: 10 }, { id: "4089F7E799C4B14A", type: "item", item: { count: 2, id: "numismatics:cog" } }]
+		}
+		{
+			id: "0228C82F3742C4FF"
+			title: "Master Hunter"
+			icon: { count: 1, id: "vampirism:hunter_table" }
+			x: 12.0d
+			y: 2.0d
+			shape: "hexagon"
+			description: ["Reach the highest hunter level and take your first Lord title (Vampirism lord tasks), then press the checkmark"]
+			dependencies: ["604437001580D634", "B90779FD8B55AFD7"]
+			tasks: [{ id: "062E8FFFF25AE18D", type: "checkmark" }]
+			rewards: [{ id: "B6FBC5967F865AB0", type: "xp_levels", xp_levels: 20 }, { id: "625E07EA15DC1A52", type: "item", item: { count: 4, id: "numismatics:cog" } }]
+		}
+	]
+}

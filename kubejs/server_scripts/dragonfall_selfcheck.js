@@ -303,6 +303,18 @@ const DF_ITEMS = [
  "touhou_little_maid:hakurei_gohei",
  "touhou_little_maid:maid_backpack_small",
  "touhou_little_maid:power_point",
+ "vampirism:altar_infusion",
+ "vampirism:altar_inspiration",
+ "vampirism:basic_crossbow",
+ "vampirism:blood_bottle",
+ "vampirism:coffin_red",
+ "vampirism:garlic",
+ "vampirism:hunter_intel_0",
+ "vampirism:hunter_table",
+ "vampirism:pure_blood_0",
+ "vampirism:stake",
+ "vampirism:vampire_book",
+ "vampirism:vampire_fang",
  "waystones:waystone"
 ]
 const DF_ENTITIES = [
@@ -362,7 +374,9 @@ const DF_ENTITIES = [
  "mowziesmobs:frostmaw",
  "mowziesmobs:umvuthi",
  "mutantmonsters:mutant_zombie",
- "undergarden:forgotten_guardian"
+ "undergarden:forgotten_guardian",
+ "vampirism:vampire",
+ "vampirism:vampire_baron"
 ]
 
 ServerEvents.loaded(event => {

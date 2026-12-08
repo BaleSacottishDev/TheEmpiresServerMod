@@ -1,0 +1,7 @@
+# Dragonfall Kingdom: vampires come from Vampirism only, so Neo Origins' own Vampire race is hidden.
+# (Two vampire systems stacked: Neo Origins vampires were not vampires to Vampirism, and a player who
+# was both burned twice in the sun.) Neo Origins fills in every other key with its defaults.
+# Players who already had the race are moved off it by kubejs/server_scripts/dragonfall_vampire_origin.js.
+
+[origins]
+	vampire = false

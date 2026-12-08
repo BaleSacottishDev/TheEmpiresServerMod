@@ -29,6 +29,10 @@ file = "config/ftbquests/quests/chapters/armory.snbt"
 hash = "c3b08b5ce5826a2670a75528bf9f39462bf2dc99a4a45ba6180c001fdf23125a"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/bloodline.snbt"
+hash = "bb47ba8c33d65dc3028c0496008800654fb3269ec2ad2779307a2021539d0af5"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/boss_hunt.snbt"
 hash = "8d85142b66b3414019eff8957ef740009afe233114902dfe7808b9b738f061f4"
 
@@ -83,6 +87,14 @@ hash = "27fed1111b294cca8cc80f104c553c9f65c5bfc42cc305bf792c4058825a231c"
 [[files]]
 file = "config/handson_vanilla.properties"
 hash = "d6fefb99d3ec41ac3a9a8b46a3347defd44e2335de68a6c36da84f6b0fc6bec4"
+
+[[files]]
+file = "config/neoorigins/content.toml"
+hash = "dd4728aa3d3ab93a3f10f542516ae2cef40a24cbe7e75600b9ef16477df06bd6"
+
+[[files]]
+file = "defaultconfigs/neoorigins/content.toml"
+hash = "dd4728aa3d3ab93a3f10f542516ae2cef40a24cbe7e75600b9ef16477df06bd6"
 
 [[files]]
 file = "kubejs/data/copycats/physics_block_properties/copycat_catwalk.json"
@@ -402,7 +414,7 @@ hash = "c4c7ddd3b33da9cba6e2c9ddb06ac2d53e1048080ec71e3a664e4af2868b3608"
 
 [[files]]
 file = "kubejs/server_scripts/dragonfall_selfcheck.js"
-hash = "b3bc10fee3aa948b424d241b8f58a031d31d22a8dbf8b9474c185aab202d1751"
+hash = "55d1c8a9b62103626a201d960ba044445d21c2a190fd9ca4637243ab76d7f415"
 
 [[files]]
 file = "kubejs/server_scripts/dragonfall_starter_orb.js"
@@ -411,6 +423,10 @@ hash = "b2711d743a8951fb129b099017c74a8c28df302165bfe38a7c60629b688349c0"
 [[files]]
 file = "kubejs/server_scripts/dragonfall_tag_fixes.js"
 hash = "fd2cb71e1bfd169855a005f4c173399bcf60b3760d2edcef45fbd00b9be41eb6"
+
+[[files]]
+file = "kubejs/server_scripts/dragonfall_vampire_origin.js"
+hash = "070d7f5432ed4b3a07d8a1c2446066177dafae1a254a7e1e5cc4ce3676227b3b"
 
 [[files]]
 file = "kubejs/server_scripts/dragonfall_vampire_survive.js"
