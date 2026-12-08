@@ -1,0 +1,13 @@
+name = "Survive"
+filename = "Survive-1.21.1-10.2.0-NeoForge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vg4qcCBb/versions/QdUq0GTi/Survive-1.21.1-10.2.0-NeoForge.jar"
+hash-format = "sha512"
+hash = "97338d29cc5c29cab8057fab3a1562be8c5ce36a36761ab42dd64a1097fa52347f3ef6bb3860ad39bb206a555aaf7ab12af921ca67ec53f9ef6f2c5201ef5311"
+
+[update]
+[update.modrinth]
+mod-id = "vg4qcCBb"
+version = "QdUq0GTi"

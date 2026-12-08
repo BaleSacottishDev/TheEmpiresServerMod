@@ -1,0 +1,13 @@
+name = "Magic From The East"
+filename = "iss_magicfromtheeast-1.1.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e3552ea6b7b32b843c48bf0d857237d4b7129ab0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7385201
+project-id = 1224162

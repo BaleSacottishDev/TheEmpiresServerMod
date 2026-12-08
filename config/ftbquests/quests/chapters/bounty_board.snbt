@@ -1,0 +1,230 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bounty_board"
+	group: "9CF4D28CC04FC46D"
+	icon: { count: 1, id: "minecraft:writable_book" }
+	id: "846D6C1B3CCE7BF3"
+	order_index: 13
+	quest_links: [ ]
+	subtitle: ["Repeatable hunts and deliveries that pay coins"]
+	title: "Bounty Board"
+	quests: [
+		{
+			id: "DDCC345A42CF97F5"
+			title: "The Bounty Board"
+			icon: { count: 1, id: "minecraft:writable_book" }
+			x: 0.0d
+			y: 0.0d
+			shape: "gear"
+			description: ["Every quest in this book pays &6coins&r (Create: Numismatics). Bosses drop coins too, and normal monsters sometimes do", "Spend them in the &6Market&r chapter. 8 Spurs = 1 Bevel, 2 Bevels = 1 Sprocket, 4 Sprockets = 1 Cog, 8 Cogs = 1 Crown, 8 Crowns = 1 Sun: swap them in a crafting grid", "Bounties below can be done again and again. New bounties appear as you finish the acts of the main story"]
+			dependencies: ["3AB709CBFC164331"]
+			tasks: [{ id: "DB2AD67114B4CF47", type: "checkmark" }]
+			rewards: [{ id: "57995838B649A3B9", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "E84503082EEAE005"
+			title: "Bounty: Zombies"
+			icon: { count: 1, id: "minecraft:rotten_flesh" }
+			x: 2.0d
+			y: -2.0d
+			can_repeat: true
+			description: ["Kill 20 Zombies", "&7Repeatable: hand in again as often as you like&r"]
+			dependencies: ["DDCC345A42CF97F5"]
+			tasks: [{ id: "938F52E3E2C0028D", type: "kill", entity: "minecraft:zombie", value: 20L }]
+			rewards: [{ id: "AB2BD0EF1783A992", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "8603A20A2A16EC57"
+			title: "Bounty: Skeletons"
+			icon: { count: 1, id: "minecraft:bone" }
+			x: 2.0d
+			y: -1.0d
+			can_repeat: true
+			description: ["Kill 20 Skeletons", "&7Repeatable: hand in again as often as you like&r"]
+			dependencies: ["DDCC345A42CF97F5"]
+			tasks: [{ id: "CB460470E38CA2B8", type: "kill", entity: "minecraft:skeleton", value: 20L }]
+			rewards: [{ id: "27E81CB2D9B8A589", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "FD08654FCD885954"
+			title: "Bounty: Spiders"
+			icon: { count: 1, id: "minecraft:string" }
+			x: 2.0d
+			y: 0.0d
+			can_repeat: true
+			description: ["Kill 15 Spiders", "&7Repeatable: hand in again as often as you like&r"]
+			dependencies: ["DDCC345A42CF97F5"]
+			tasks: [{ id: "F433FF17BAD002CC", type: "kill", entity: "minecraft:spider", value: 15L }]
+			rewards: [{ id: "76DEFC1C33B7D92B", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "56C78E0FB318FA69"
+			title: "Bounty: Creepers"
+			icon: { count: 1, id: "minecraft:gunpowder" }
+			x: 2.0d
+			y: 1.0d
+			can_repeat: true
+			description: ["Kill 10 Creepers", "&7Repeatable: hand in again as often as you like&r"]
+			dependencies: ["DDCC345A42CF97F5"]
+			tasks: [{ id: "B93C14D9EA8957E2", type: "kill", entity: "minecraft:creeper", value: 10L }]
+			rewards: [{ id: "0FED3EF47B63CCCD", type: "item", item: { count: 4, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "1FFD07019AE2307A"
+			title: "Bounty: Night of Chaos"
+			icon: { count: 1, id: "minecraft:carved_pumpkin" }
+			x: 2.0d
+			y: 2.0d
+			can_repeat: true
+			description: ["Kill 15 Decaying Zombies (Born in Chaos)", "&7Repeatable: hand in again as often as you like&r"]
+			dependencies: ["DDCC345A42CF97F5"]
+			tasks: [{ id: "71A75D38F9BE6F4F", type: "kill", entity: "born_in_chaos_v1:decaying_zombie", value: 15L }]
+			rewards: [{ id: "38CA4446DCCDCADE", type: "item", item: { count: 4, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "65CE434C7A7562F2"
+			title: "Delivery: Rotten Flesh"
+			icon: { count: 1, id: "minecraft:rotten_flesh" }
+			x: 4.0d
+			y: -2.0d
+			can_repeat: true
+			description: ["Hand in 64 Rotten Flesh", "&7Repeatable: hand in again as often as you like&r"]
+			dependencies: ["DDCC345A42CF97F5"]
+			tasks: [{ id: "EB529F67FD588136", type: "item", item: { count: 1, id: "minecraft:rotten_flesh" }, count: 64L, consume_items: true }]
+			rewards: [{ id: "3D25BAC850CD11C9", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "3DE3B45DC713F4E9"
+			title: "Delivery: Bones"
+			icon: { count: 1, id: "minecraft:bone" }
+			x: 4.0d
+			y: -1.0d
+			can_repeat: true
+			description: ["Hand in 32 Bones", "&7Repeatable: hand in again as often as you like&r"]
+			dependencies: ["DDCC345A42CF97F5"]
+			tasks: [{ id: "C9804ABDB4107334", type: "item", item: { count: 1, id: "minecraft:bone" }, count: 32L, consume_items: true }]
+			rewards: [{ id: "DA24B518C2E034DD", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "792753AEB86EC8BC"
+			title: "Delivery: Gunpowder"
+			icon: { count: 1, id: "minecraft:gunpowder" }
+			x: 4.0d
+			y: 0.0d
+			can_repeat: true
+			description: ["Hand in 16 Gunpowder", "&7Repeatable: hand in again as often as you like&r"]
+			dependencies: ["DDCC345A42CF97F5"]
+			tasks: [{ id: "E939D4AC557BB215", type: "item", item: { count: 1, id: "minecraft:gunpowder" }, count: 16L, consume_items: true }]
+			rewards: [{ id: "9C80AD979BD82697", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "34A749474A842202"
+			title: "Bounty: Pillagers"
+			icon: { count: 1, id: "minecraft:crossbow" }
+			x: 6.0d
+			y: -2.0d
+			can_repeat: true
+			description: ["Kill 15 Pillagers", "&7Repeatable: hand in again as often as you like&r"]
+			dependencies: ["DDCC345A42CF97F5", "2E82D279D49093C6"]
+			tasks: [{ id: "B5418A42F312C4ED", type: "kill", entity: "minecraft:pillager", value: 15L }]
+			rewards: [{ id: "EA713D1FEB3EAEAB", type: "item", item: { count: 1, id: "numismatics:cog" } }]
+		}
+		{
+			id: "3E63241A8DC34DA5"
+			title: "Bounty: Marauders"
+			icon: { count: 1, id: "illagerinvasion:horn_of_sight" }
+			x: 6.0d
+			y: -1.0d
+			can_repeat: true
+			description: ["Kill 10 Marauders (Illager Invasion)", "&7Repeatable: hand in again as often as you like&r"]
+			dependencies: ["DDCC345A42CF97F5", "2E82D279D49093C6"]
+			tasks: [{ id: "92A755C9DC2F2DE4", type: "kill", entity: "illagerinvasion:marauder", value: 10L }]
+			rewards: [{ id: "80B4650E9EBCB2AE", type: "item", item: { count: 1, id: "numismatics:cog" } }]
+		}
+		{
+			id: "C90A7F995A9F6FB0"
+			title: "Bounty: Endermen"
+			icon: { count: 1, id: "minecraft:ender_pearl" }
+			x: 6.0d
+			y: 0.0d
+			can_repeat: true
+			description: ["Kill 8 Endermen", "&7Repeatable: hand in again as often as you like&r"]
+			dependencies: ["DDCC345A42CF97F5", "2E82D279D49093C6"]
+			tasks: [{ id: "7333110831250B60", type: "kill", entity: "minecraft:enderman", value: 8L }]
+			rewards: [{ id: "8B579AB0F1B0359D", type: "item", item: { count: 1, id: "numismatics:cog" } }]
+		}
+		{
+			id: "BEA302FFE6B48BD9"
+			title: "Bounty: Ghouls"
+			icon: { count: 1, id: "minecraft:skeleton_skull" }
+			x: 8.0d
+			y: -1.0d
+			can_repeat: true
+			description: ["Kill 20 Ghouls (The Graveyard)", "&7Repeatable: hand in again as often as you like&r"]
+			dependencies: ["DDCC345A42CF97F5", "1D882B6CD01005FE"]
+			tasks: [{ id: "D8A628628A5FEBCC", type: "kill", entity: "graveyard:ghoul", value: 20L }]
+			rewards: [{ id: "ACCC94F1CD38B859", type: "item", item: { count: 1, id: "numismatics:cog" } }]
+		}
+		{
+			id: "87B5D55E307138B1"
+			title: "Bounty: Witches"
+			icon: { count: 1, id: "minecraft:glass_bottle" }
+			x: 8.0d
+			y: 0.0d
+			can_repeat: true
+			description: ["Kill 5 Witches", "&7Repeatable: hand in again as often as you like&r"]
+			dependencies: ["DDCC345A42CF97F5", "1D882B6CD01005FE"]
+			tasks: [{ id: "684E452EBD5DD0E7", type: "kill", entity: "minecraft:witch", value: 5L }]
+			rewards: [{ id: "77FDDC6711CD5CEE", type: "item", item: { count: 1, id: "numismatics:cog" } }]
+		}
+		{
+			id: "83DE73B0BAE5302F"
+			title: "Bounty: Blazes"
+			icon: { count: 1, id: "minecraft:blaze_rod" }
+			x: 10.0d
+			y: -1.0d
+			can_repeat: true
+			description: ["Kill 10 Blazes", "&7Repeatable: hand in again as often as you like&r"]
+			dependencies: ["DDCC345A42CF97F5", "9B53E2983150677D"]
+			tasks: [{ id: "A7AB786094856C9E", type: "kill", entity: "minecraft:blaze", value: 10L }]
+			rewards: [{ id: "B4D1E90538B3A2AD", type: "item", item: { count: 2, id: "numismatics:cog" } }]
+		}
+		{
+			id: "78A4E0A0640A80F6"
+			title: "Bounty: Wither Skeletons"
+			icon: { count: 1, id: "minecraft:wither_skeleton_skull" }
+			x: 10.0d
+			y: 0.0d
+			can_repeat: true
+			description: ["Kill 10 Wither Skeletons", "&7Repeatable: hand in again as often as you like&r"]
+			dependencies: ["DDCC345A42CF97F5", "9B53E2983150677D"]
+			tasks: [{ id: "9939F997B9CD0302", type: "kill", entity: "minecraft:wither_skeleton", value: 10L }]
+			rewards: [{ id: "35F236EF1F3CEA2F", type: "item", item: { count: 2, id: "numismatics:cog" } }]
+		}
+		{
+			id: "EEDCCE5D43B244B0"
+			title: "Bounty: Ghasts"
+			icon: { count: 1, id: "minecraft:ghast_tear" }
+			x: 10.0d
+			y: 1.0d
+			can_repeat: true
+			description: ["Kill 5 Ghasts", "&7Repeatable: hand in again as often as you like&r"]
+			dependencies: ["DDCC345A42CF97F5", "9B53E2983150677D"]
+			tasks: [{ id: "D364BE20E278E1B8", type: "kill", entity: "minecraft:ghast", value: 5L }]
+			rewards: [{ id: "52EE01B3D2CFD0F2", type: "item", item: { count: 2, id: "numismatics:cog" } }]
+		}
+		{
+			id: "40C5411DD43080D0"
+			title: "Bounty: Shulkers"
+			icon: { count: 1, id: "minecraft:shulker_shell" }
+			x: 12.0d
+			y: 0.0d
+			can_repeat: true
+			description: ["Kill 5 Shulkers", "&7Repeatable: hand in again as often as you like&r"]
+			dependencies: ["DDCC345A42CF97F5", "FB51DD751CAA8B72"]
+			tasks: [{ id: "1CCEBAC803624401", type: "kill", entity: "minecraft:shulker", value: 5L }]
+			rewards: [{ id: "764E30F8F67540DA", type: "item", item: { count: 3, id: "numismatics:cog" } }]
+		}
+	]
+}

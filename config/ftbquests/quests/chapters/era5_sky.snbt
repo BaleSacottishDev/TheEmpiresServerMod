@@ -1,0 +1,93 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "era5_sky"
+	group: "677703DE3AC0BD9E"
+	icon: { count: 1, id: "create:propeller" }
+	id: "7C21464219E94E41"
+	order_index: 10
+	quest_links: [ ]
+	subtitle: ["Create Aeronautics: take to the skies"]
+	title: "Kingdom 5: The Age of Airships (Optional)"
+	quests: [
+		{
+			id: "0FDF942487C734FE"
+			title: "Why Fly?"
+			icon: { count: 1, id: "minecraft:feather" }
+			x: 0.0d
+			y: 0.0d
+			shape: "gear"
+			description: ["Airships carry you, your loot and your cannons to far-away lairs and dragon nests", "Open JEI and browse the Create Aeronautics / Simulated categories"]
+			dependencies: ["319B8AB813C9FD45"]
+			tasks: [{ id: "A4AF251472948DFF", type: "checkmark" }]
+			rewards: [{ id: "96D4BCD89C81EF15", type: "xp", xp: 100 }, { id: "BC1D4DF420AC3A43", type: "item", item: { count: 1, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "CB31194C220472D1"
+			title: "The First Balloon"
+			icon: { count: 1, id: "minecraft:white_wool" }
+			x: 2.0d
+			y: 0.0d
+			description: ["Build a balloon or small airship that actually floats, then press the checkmark", "You can practice in a Creative world first"]
+			dependencies: ["0FDF942487C734FE"]
+			tasks: [{ id: "B3F015645D3243CC", type: "checkmark" }]
+			rewards: [{ id: "7608E35AB93F8A9F", type: "xp", xp: 400 }, { id: "0DB00529B9E15781", type: "item", item: { count: 4, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "C50DFCE197997247"
+			title: "Propellers and Steering"
+			icon: { count: 1, id: "create:propeller" }
+			x: 4.0d
+			y: 0.0d
+			description: ["Add propellers or engines and controls, fly a 500-block round trip, then press the checkmark"]
+			dependencies: ["CB31194C220472D1"]
+			tasks: [{ id: "95EB56E19505667F", type: "checkmark" }]
+			rewards: [{ id: "BE8396B5CC38770F", type: "xp", xp: 400 }, { id: "E0F861D8814CDC1E", type: "item", item: { count: 4, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "EC52651C6D3D9E92"
+			title: "Airship Dock"
+			icon: { count: 1, id: "waystones:waystone" }
+			x: 4.0d
+			y: -2.0d
+			description: ["A Waystone at your dock (it can also be mounted on a ship with Waystones: Sable)"]
+			dependencies: ["CB31194C220472D1"]
+			tasks: [{ id: "F3C12542992FE014", type: "item", item: { count: 1, id: "waystones:waystone" }, count: 1L }]
+			rewards: [{ id: "5DDC1D046666F594", type: "xp", xp: 200 }, { id: "FE81C6AEA511189C", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "2115153D791E1263"
+			title: "Jetpack"
+			icon: { count: 1, id: "create:copper_backtank" }
+			x: 2.0d
+			y: 2.0d
+			description: ["Make a Backtank, then upgrade it to a Jetpack (Create Jetpack)"]
+			dependencies: ["0FDF942487C734FE"]
+			tasks: [{ id: "51F7A06CC4EBC472", type: "item", item: { count: 1, id: "create:copper_backtank" }, count: 1L }]
+			rewards: [{ id: "64EB57AE6678AC39", type: "xp", xp: 200 }, { id: "6773368F7116F283", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "2D14F9C71D3A6ABF"
+			title: "Ship Cannons"
+			icon: { count: 1, id: "minecraft:tnt" }
+			x: 6.0d
+			y: 0.0d
+			description: ["Mount a Create Big Cannons cannon on your airship, then press the checkmark"]
+			dependencies: ["C50DFCE197997247"]
+			tasks: [{ id: "2F0A2FC76E944C76", type: "checkmark" }]
+			rewards: [{ id: "CCB3FACEBC7A695F", type: "xp", xp: 400 }, { id: "880A01F41376B3AD", type: "item", item: { count: 4, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "D8A4A8E036F67693"
+			title: "The Kingdom Air Corps"
+			icon: { count: 1, id: "minecolonies:blockhutbarracks" }
+			x: 8.0d
+			y: 0.0d
+			shape: "hexagon"
+			description: ["Barracks train a combat-ready force"]
+			dependencies: ["2D14F9C71D3A6ABF"]
+			tasks: [{ id: "AE68E94301A60D49", type: "item", item: { count: 1, id: "minecolonies:blockhutbarracks" }, count: 1L }]
+			rewards: [{ id: "44E8CE49A3B90A4F", type: "xp", xp: 400 }, { id: "075785BE3874E88E", type: "item", item: { count: 4, id: "numismatics:bevel" } }, { id: "E47DF8D82DFAD2AC", type: "item", item: { count: 1, id: "numismatics:crown" } }, { id: "AB9C8E3D74E7DE48", type: "command", command: "puffish_skills points add {p} puffish_skills:mining 1", permission_level: 2, silent: true, feedback_message: "+1 Mining skill point" }]
+		}
+	]
+}

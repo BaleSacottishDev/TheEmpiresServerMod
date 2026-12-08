@@ -1,0 +1,203 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "act2_wilds"
+	group: ""
+	icon: { count: 1, id: "mowziesmobs:umvuthana_mask_fury" }
+	id: "B6642F3DB9719C7A"
+	order_index: 1
+	quest_links: [ ]
+	subtitle: ["Overworld lairs: tribes, yetis, sandworms, pirates and ghost ships"]
+	title: "Act 2: Beasts of the Wild"
+	quests: [
+		{
+			id: "267B21CA8B6C67A6"
+			title: "Beyond the Roads"
+			icon: { count: 1, id: "minecraft:compass" }
+			x: 0.0d
+			y: 0.0d
+			shape: "gear"
+			description: ["Bosses lurk in every biome. Hunt them in any order you like", "{@pagebreak}", "&6&lAct 2: Boss Guide&r", "&eNeeded for the act:&r Umvuthi, Frostmaw, the Sandworm and the Kraken (plus the Umvuthana mask, Skor the Yeti and the pirates that lead to them)", "&7Optional:&r Night Lich, Corrupted Champion, Captain Cornelia, the Maze Mother and the dinosaurs", "", "&6&lSuggested order&r", "1. Skor the Yeti (250 HP)  2. Frostmaw  3. Umvuthi  4. Sirok the Sandworm  5. Pirates, then the Kraken last (500 HP, the toughest)", "", "&6&lGear&r", "Diamond armor (or Epic Knights knight armor), a shield, a bow with plenty of arrows, golden apples, Water Breathing for the Kraken", "", "&6&lLocator&r", "Reward: 4 Soul Stars. Throw one to find a Night Lich tower"]
+			dependencies: ["2E82D279D49093C6"]
+			tasks: [{ id: "5F3DE8712AB1EE74", type: "checkmark" }]
+			rewards: [{ id: "8E9EC9EB35494853", type: "xp", xp: 200 }, { id: "A0B6FF1790C0C3C2", type: "item", item: { count: 4, id: "bosses_of_mass_destruction:soul_star" } }, { id: "98DD5C7CA48B6547", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "94A586B01DD84117"
+			title: "The Masked Tribe of the Savanna"
+			icon: { count: 1, id: "mowziesmobs:umvuthana_mask_fury" }
+			x: 2.0d
+			y: -4.0d
+			description: ["The Umvuthana tribe (Mowzie's Mobs) fiercely guards the savanna", "Wear one of their masks to show you have proven yourself", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rUmvuthana Groves in savannas. Explorer's Compass: search \"umvuthana\"", "Kill a masked warrior to get a mask, or wear a mask so the tribe treats you as one of them"]
+			dependencies: ["267B21CA8B6C67A6"]
+			tasks: [{ id: "423EB0B6420F5B77", type: "item", item: { count: 1, id: "mowziesmobs:umvuthana_mask_fury" }, count: 1L }]
+			rewards: [{ id: "180B8B55C0356A57", type: "xp", xp: 300 }, { id: "EF4994B27623253A", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "42F00694CAEE57A4"
+			title: "Chieftain Umvuthi"
+			icon: { count: 1, id: "mowziesmobs:sol_visage" }
+			x: 4.0d
+			y: -4.0d
+			description: ["Challenge the chieftain of the sun", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rOn the throne in the middle of an Umvuthana Grove", "&6&lFight: &rClear his warriors first. Step out of the glowing sun spots on the ground (Sunstrike). When he charges a big glow (Supernova), run far away", "&6&lBring: &rFire Resistance potions, a bow, iron or diamond armor"]
+			dependencies: ["94A586B01DD84117"]
+			tasks: [{ id: "4CA5BB106EE05B63", type: "kill", entity: "mowziesmobs:umvuthi", value: 1L }]
+			rewards: [{ id: "B40C2E96EA34B16B", type: "xp_levels", xp_levels: 10 }, { id: "69A4C894C09355B2", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "64E9DF5A65B29820", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "79502184371516DB"
+			title: "Skor, the Yeti"
+			icon: { count: 1, id: "minecraft:snowball" }
+			x: 2.0d
+			y: -2.0d
+			description: ["Bosses'Rise: a giant yeti rules the frozen peaks", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rBosses'Rise Yeti Hideout in Snowy Plains. Explorer's Compass: search \"yeti\"", "&6&lStart: &rHe is frozen in ice: break a normal Ice block near him. He needs about 10 seconds to break free", "&6&lFight: &r250 HP, one of the easier Bosses'Rise fights. Bosses do not heal if you leave, so you can retreat and come back", "&6&lBring: &rIron or diamond armor, food"]
+			dependencies: ["267B21CA8B6C67A6"]
+			tasks: [{ id: "1DE44216179BD049", type: "kill", entity: "block_factorys_bosses:yeti", value: 1L }]
+			rewards: [{ id: "6594965626C0A55A", type: "xp_levels", xp_levels: 8 }, { id: "F970FB0B69B83A99", type: "item", item: { count: 1, id: "numismatics:cog" } }]
+		}
+		{
+			id: "0DDA1F9E0613FD02"
+			title: "Frostmaw, the Ice Beast"
+			icon: { count: 1, id: "mowziesmobs:ice_crystal" }
+			x: 4.0d
+			y: -2.0d
+			description: ["An ancient creature of the snowy lands. Could it be a distant relative of the ice dragons?", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rSnowy biomes: a huge white beast, often asleep next to an Ice Crystal. Explorer's Compass: search \"frostmaw\"", "&6&lFight: &rLearn to dodge its charges and ice breath first, then hit it after a charge. Do not stand in front of it", "&6&lBring: &rA shield, a bow, diamond armor. Reward: the Ice Crystal"]
+			dependencies: ["79502184371516DB"]
+			tasks: [{ id: "74EC230294A69515", type: "kill", entity: "mowziesmobs:frostmaw", value: 1L }]
+			rewards: [{ id: "049131FA811841CB", type: "xp_levels", xp_levels: 10 }, { id: "514AD6975A841007", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "6A39721F22D63661", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "F18F6924EE8E5EB6"
+			title: "Night Lich"
+			icon: { count: 1, id: "bosses_of_mass_destruction:ancient_anima" }
+			x: 6.0d
+			y: -2.0d
+			description: ["An ancient boss of the snow. Defeat it and collect its Ancient Anima", "{@pagebreak}", "&6&lBoss Guide&r", "&7Optional (not needed to finish the act)&r", "&6&lWhere: &rLich Tower on the surface of cold biomes. &aThrow a Soul Star (quest reward of \"Beyond the Roads\")&r: it flies toward the nearest tower and never breaks", "&6&lStart: &rLight the altars at the top with 4 Soul Stars", "&6&lFight: &rIt keeps 15-30 blocks away and throws exploding comets. Use a bow, keep moving", "&6&lBring: &rBow + lots of arrows, Fire Resistance"]
+			dependencies: ["79502184371516DB"]
+			tasks: [{ id: "8151BFC9E15FE9F7", type: "kill", entity: "bosses_of_mass_destruction:lich", value: 1L }, { id: "47716D521C916A6B", type: "item", item: { count: 1, id: "bosses_of_mass_destruction:ancient_anima" }, count: 1L }]
+			rewards: [{ id: "A20E36FB65D4E899", type: "xp_levels", xp_levels: 10 }, { id: "FC4E4D788D25B542", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "93B7F2083763963D", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "410EC6B910CB18CE"
+			title: "Sirok, the Sandworm"
+			icon: { count: 1, id: "minecraft:sand" }
+			x: 2.0d
+			y: 0.0d
+			description: ["Bosses'Rise: something huge moves under the desert sand", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rBosses'Rise Sandworm Nest in deserts. Explorer's Compass: search \"sandworm\"", "&6&lStart: &rYou will not see him: he circles under the sand and surfaces after a roar", "&6&lFight: &r200 HP. Keep moving when the sand shakes and hit him when he is above ground", "&6&lBring: &rDiamond armor, healing potions, golden apples"]
+			dependencies: ["267B21CA8B6C67A6"]
+			tasks: [{ id: "3BC985C2156AE8D8", type: "kill", entity: "block_factorys_bosses:sandworm", value: 1L }]
+			rewards: [{ id: "7CAFC83E76539F2A", type: "xp_levels", xp_levels: 8 }, { id: "A91D8FF2A8C3142B", type: "item", item: { count: 1, id: "numismatics:cog" } }]
+		}
+		{
+			id: "73C4FDB209E1C681"
+			title: "The Corrupted Champion"
+			icon: { count: 1, id: "minecraft:wither_skeleton_skull" }
+			x: 4.0d
+			y: 0.0d
+			description: ["The Graveyard: defeat the Corrupted Champion that guards the great crypt", "{@pagebreak}", "&6&lBoss Guide&r", "&7Optional and long to set up&r", "&6&lWhere: &rThe Lich Prison, a floating island above the ocean (Explorer's Compass: search \"lich\")", "&6&lStart: &rCollect the 3 Ominous Bone Staff Fragments from Graveyard ruins, fill a Vial of Blood (Bone Dagger + glass bottle in off-hand), then at night place the fragments in front of the altar and pour in the blood", "&6&lFight: &rWhen darkness falls (hunt phase), get away from it and wait", "&6&lBring: &rDiamond armor, healing, a bow"]
+			dependencies: ["410EC6B910CB18CE"]
+			tasks: [{ id: "BB54FE8CB8DD5C96", type: "kill", entity: "graveyard:lich", value: 1L }]
+			rewards: [{ id: "C8785F77D987EB09", type: "xp_levels", xp_levels: 10 }, { id: "5E5C47BA7E7D87E3", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "FE8638D1B7662AFA", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "752064DD62B0996E"
+			title: "Pirate Captain"
+			icon: { count: 1, id: "minecraft:spyglass" }
+			x: 2.0d
+			y: 2.0d
+			description: ["Bosses'Rise: raid a pirate ship and defeat its captain", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rBosses'Rise Kraken Ship in deep oceans. Explorer's Compass: search \"kraken\"", "&6&lStart: &rWalk within 32 blocks of the spawner at the front: a Pirate Captain and 2 pirates appear. Killing all 3 calls the Kraken", "&6&lBring: &rA boat, blocks to build a platform"]
+			dependencies: ["267B21CA8B6C67A6"]
+			tasks: [{ id: "1DC72C4A6EE8CE50", type: "kill", entity: "block_factorys_bosses:pirate_captain", value: 1L }]
+			rewards: [{ id: "3A23DA919F594017", type: "xp_levels", xp_levels: 8 }, { id: "F6670D42D9D32545", type: "item", item: { count: 1, id: "numismatics:cog" } }]
+		}
+		{
+			id: "C69E8F03986E5E18"
+			title: "Nerakyss, the Kraken"
+			icon: { count: 1, id: "minecraft:nautilus_shell" }
+			x: 4.0d
+			y: 2.0d
+			description: ["Bosses'Rise: the Kraken rises from the depths", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rSame Kraken Ship, right after the 3 pirates die", "&6&lFight: &r500 HP, the hardest boss in this act: fight from the ship deck, not in the water. Ranged attacks are safest", "&6&lBring: &rWater Breathing potions, a bow or crossbow with many arrows, diamond armor, golden apples"]
+			dependencies: ["752064DD62B0996E"]
+			tasks: [{ id: "7D4F2AB79F40580E", type: "kill", entity: "block_factorys_bosses:kraken", value: 1L }]
+			rewards: [{ id: "E09FC915A2F85EC9", type: "xp_levels", xp_levels: 10 }, { id: "958D44BE22056BF1", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "C3D9E7C0F251FE2D", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "222804AE70E1D205"
+			title: "Ghost of Captain Cornelia"
+			icon: { count: 1, id: "minecraft:heart_of_the_sea" }
+			x: 4.0d
+			y: 4.0d
+			description: ["Aquamirae: find the Ice Maze in the frozen ocean and defeat the ghost captain", "{@pagebreak}", "&6&lBoss Guide&r", "&7Optional&r", "&6&lWhere: &rAquamirae Ice Maze (frozen ocean). Explorer's Compass: search \"ice_maze\"", "&6&lStart: &rGet a Shell Horn from the Frozen Pirate Ships in the maze, then blow it in the maze near open water", "&6&lFight: &r&cMelee only&r: arrows and tridents do nothing, and normal swords deal only 20% (use Aquamirae blades). Smite works. Below 20 HP she regenerates: throw a Splash Potion of Weakness", "&6&lBring: &rA shield, golden apples, a Splash Potion of Weakness"]
+			dependencies: ["752064DD62B0996E"]
+			tasks: [{ id: "1AA8A0C0A50E00A3", type: "kill", entity: "aquamirae:captain_cornelia", value: 1L }]
+			rewards: [{ id: "FF1AC973750ED5ED", type: "xp_levels", xp_levels: 10 }, { id: "B8F5E44E8ECAC24A", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "F361C26BC5910BF7", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "4613D13D44C5FBDF"
+			title: "The Maze Mother"
+			icon: { count: 1, id: "minecraft:prismarine_crystals" }
+			x: 6.0d
+			y: 4.0d
+			description: ["Aquamirae: the mother of the Ice Maze", "{@pagebreak}", "&6&lBoss Guide&r", "&7Optional and luck-based&r", "&6&lWhere: &rShe can appear with Anglerfish while you swim through the Ice Maze. No summon item: explore more of the maze for more chances", "&6&lFight: &rBuild a small platform of stone (she breaks ice). Hit her as she rises out of the water", "&6&lBring: &rWater Breathing, golden apples"]
+			dependencies: ["222804AE70E1D205"]
+			tasks: [{ id: "95BE06AAE0E9FBDB", type: "kill", entity: "aquamirae:maze_mother", value: 1L }]
+			rewards: [{ id: "4DE4BE556053D92F", type: "xp_levels", xp_levels: 8 }, { id: "BF616A00C194A367", type: "item", item: { count: 1, id: "numismatics:cog" } }]
+		}
+		{
+			id: "177686281D574CEA"
+			title: "Prehistoric Amber"
+			icon: { count: 1, id: "ec_ad:amber" }
+			x: 2.0d
+			y: 6.0d
+			description: ["Archie's Dinosaurs: dinosaurs that mutate by biome (Sculk, Coral, Lush, Obsidian, Chorus). Collect your first piece of Amber"]
+			dependencies: ["267B21CA8B6C67A6"]
+			tasks: [{ id: "34FD8548BE64DA92", type: "item", item: { count: 1, id: "ec_ad:amber" }, count: 1L }]
+			rewards: [{ id: "058E61F34BFDEDBD", type: "xp", xp: 200 }, { id: "6B6AAE350854D81D", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "A417DA0556520957"
+			title: "Raptor of the Dark"
+			icon: { count: 1, id: "ec_ad:raptor_talon" }
+			x: 4.0d
+			y: 6.0d
+			description: ["Sculkraptors hunt in packs deep underground. Defeat one and bring back its talon", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lFight: &rThey hunt in packs: fight in a corridor so only one reaches you at a time"]
+			dependencies: ["177686281D574CEA"]
+			tasks: [{ id: "A8C0B0E022C18738", type: "kill", entity: "ec_ad:sculkraptor", value: 1L }, { id: "256006E4D7B1DD2E", type: "item", item: { count: 1, id: "ec_ad:raptor_talon" }, count: 1L }]
+			rewards: [{ id: "666A20B46051F071", type: "xp_levels", xp_levels: 5 }, { id: "E49E9CECA2D59E16", type: "item", item: { count: 1, id: "numismatics:cog" } }]
+		}
+		{
+			id: "93C9AFB3864E9438"
+			title: "Prehistoric Mount"
+			icon: { count: 1, id: "ec_ad:lushsaur_spawn_egg" }
+			x: 4.0d
+			y: 8.0d
+			description: ["Tame a dinosaur and ride it (see the mod's Guidebook), then press the checkmark"]
+			dependencies: ["177686281D574CEA"]
+			tasks: [{ id: "7884B8778A4349E2", type: "checkmark" }]
+			rewards: [{ id: "3B041B967CC20FA8", type: "xp", xp: 300 }, { id: "CDA7E95C4604BEF2", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "2744D6EC1078C1F9"
+			title: "Obsidian Spike Armor"
+			icon: { count: 1, id: "ec_ad:obsidiceratops_chestplate" }
+			x: 6.0d
+			y: 6.0d
+			description: ["Wear a chestplate made from Obsidiceratops horns"]
+			dependencies: ["A417DA0556520957"]
+			tasks: [{ id: "FA08D52F0CAFFF92", type: "item", item: { count: 1, id: "ec_ad:obsidiceratops_chestplate" }, count: 1L }]
+			rewards: [{ id: "228627592CDE89A7", type: "xp_levels", xp_levels: 10 }, { id: "CA59D2B5F14168CE", type: "item", item: { count: 2, id: "numismatics:cog" } }]
+		}
+		{
+			id: "1D882B6CD01005FE"
+			title: "Tamer of the Wilds"
+			icon: { count: 1, id: "minecraft:goat_horn" }
+			x: 8.0d
+			y: 0.0d
+			shape: "hexagon"
+			description: ["Beat the great beasts of the overworld: Umvuthi, Frostmaw, the Sandworm and the Kraken"]
+			dependencies: ["42F00694CAEE57A4", "0DDA1F9E0613FD02", "410EC6B910CB18CE", "C69E8F03986E5E18"]
+			tasks: [{ id: "D6569E7F387CDAC4", type: "checkmark" }]
+			rewards: [{ id: "EE5CCBF6C04D8AD0", type: "xp_levels", xp_levels: 10 }, { id: "76558C7AD74414EF", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "800D1B5BE108EE54", type: "item", item: { count: 1, id: "numismatics:crown" } }, { id: "D98DE20E5ACAA94F", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 2", permission_level: 2, silent: true, feedback_message: "+2 Combat skill points" }, { id: "443520E05A664FFF", type: "command", command: "puffish_skills points add {p} puffish_skills:mining 1", permission_level: 2, silent: true, feedback_message: "+1 Mining skill point" }]
+		}
+	]
+}

@@ -1,0 +1,202 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "armory"
+	group: "D1C7157F1269A7DC"
+	icon: { count: 1, id: "simplyswords:iron_katana" }
+	id: "C4148E87696A0EFA"
+	order_index: 16
+	quest_links: [ ]
+	subtitle: ["Weapons, armor, magic add-ons, maids and robot animals"]
+	title: "Side Chapter: Armory, Magic and Companions"
+	quests: [
+		{
+			id: "C0840D56DAE77E3C"
+			title: "Your First Maid"
+			icon: { count: 1, id: "touhou_little_maid:hakurei_gohei" }
+			x: 0.0d
+			y: 0.0d
+			shape: "gear"
+			description: ["Touhou Little Maid: collect Power Points and use a Hakurei Gohei on an altar (see JEI) to summon a maid", "Maids can farm, collect items and fight for you"]
+			dependencies: ["EB04978EC8BD4A29"]
+			tasks: [{ id: "1B0E50EBB371E61A", type: "item", item: { count: 1, id: "touhou_little_maid:hakurei_gohei" }, count: 1L }]
+			rewards: [{ id: "B36436AE31799AAD", type: "item", item: { count: 8, id: "touhou_little_maid:power_point" } }, { id: "70D9A100400799C1", type: "xp", xp: 150 }, { id: "94E46894A38B5371", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "E626B66B7E1E0BB7"
+			title: "Maid Backpack"
+			icon: { count: 1, id: "touhou_little_maid:maid_backpack_small" }
+			x: 2.0d
+			y: -1.0d
+			description: ["Give your maid a backpack so she can carry more"]
+			dependencies: ["C0840D56DAE77E3C"]
+			tasks: [{ id: "9C11F8A70E03ABF4", type: "item", item: { count: 1, id: "touhou_little_maid:maid_backpack_small" }, count: 1L }]
+			rewards: [{ id: "C4A3B10E6D38DE7E", type: "xp", xp: 150 }, { id: "0216C9E83B3A5ED8", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "676E84C380410E68"
+			title: "Knight's Steel"
+			icon: { count: 1, id: "magistuarmory:steel_ingot" }
+			x: 0.0d
+			y: 3.0d
+			description: ["Epic Knights: smelt Steel Ingots to make medieval weapons and armor"]
+			dependencies: ["EB04978EC8BD4A29"]
+			tasks: [{ id: "69C2F45BB5FD57E7", type: "item", item: { count: 1, id: "magistuarmory:steel_ingot" }, count: 4L }]
+			rewards: [{ id: "DE225EC9AB5BEE52", type: "xp", xp: 150 }, { id: "4C78780FF6D1AED2", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "2B053A9EC67ED81B"
+			title: "Two-Handed Sword"
+			icon: { count: 1, id: "magistuarmory:steel_bastardsword" }
+			x: 2.0d
+			y: 3.0d
+			description: ["Craft a Steel Bastard Sword (Better Combat gives it wide sweeps that hit several targets)"]
+			dependencies: ["676E84C380410E68"]
+			tasks: [{ id: "D9E52B10AB4E503C", type: "item", item: { count: 1, id: "magistuarmory:steel_bastardsword" }, count: 1L }]
+			rewards: [{ id: "27E8646B93B96827", type: "xp", xp: 200 }, { id: "A80E974DD8B042D0", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "52A652ABBBFD8E06"
+			title: "Knight Armor"
+			icon: { count: 1, id: "magistuarmory:armet" }
+			x: 2.0d
+			y: 5.0d
+			description: ["Wear an Armet helmet and a Knight Chestplate"]
+			dependencies: ["676E84C380410E68", "2E82D279D49093C6"]
+			tasks: [{ id: "3C496C8EBDE9B0DD", type: "item", item: { count: 1, id: "magistuarmory:armet" }, count: 1L }, { id: "624EA779480D15AA", type: "item", item: { count: 1, id: "magistuarmory:knight_chestplate" }, count: 1L }]
+			rewards: [{ id: "585F0E6C17BD28E1", type: "xp", xp: 300 }, { id: "162A234D128F9278", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "9A3AAD44FAF79590"
+			title: "Katana"
+			icon: { count: 1, id: "simplyswords:iron_katana" }
+			x: 0.0d
+			y: 7.0d
+			description: ["Simply Swords: craft an Iron Katana"]
+			dependencies: ["EB04978EC8BD4A29"]
+			tasks: [{ id: "AA04CE0C6DA98CC1", type: "item", item: { count: 1, id: "simplyswords:iron_katana" }, count: 1L }]
+			rewards: [{ id: "F526383A1DCF4086", type: "xp", xp: 150 }, { id: "1EBA34E413EC26DC", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "CC83C03ECEE29EB6"
+			title: "Diamond Glaive"
+			icon: { count: 1, id: "simplyswords:diamond_glaive" }
+			x: 2.0d
+			y: 7.0d
+			description: ["Craft a Diamond Glaive, a long-reach weapon"]
+			dependencies: ["9A3AAD44FAF79590", "2E82D279D49093C6"]
+			tasks: [{ id: "12731E36F832DE3C", type: "item", item: { count: 1, id: "simplyswords:diamond_glaive" }, count: 1L }]
+			rewards: [{ id: "941849AB34BDEE33", type: "xp", xp: 250 }, { id: "D5B8FB67764DFD3C", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "92D9793DF34731C8"
+			title: "Runic Weapons"
+			icon: { count: 1, id: "simplyswords:runic_katana" }
+			x: 4.0d
+			y: 7.0d
+			description: ["Runic weapons are found in dungeon chests. Find a Runic Katana"]
+			dependencies: ["CC83C03ECEE29EB6", "1D882B6CD01005FE"]
+			tasks: [{ id: "8627DB82FA4D24D9", type: "item", item: { count: 1, id: "simplyswords:runic_katana" }, count: 1L }]
+			rewards: [{ id: "EBF7BBBE7AE98E4B", type: "xp_levels", xp_levels: 10 }, { id: "AB9722B8AF6D68E9", type: "item", item: { count: 2, id: "numismatics:cog" } }]
+		}
+		{
+			id: "28A6FC28E6E7C936"
+			title: "Flintlock"
+			icon: { count: 1, id: "cgs:flintlock" }
+			x: 4.0d
+			y: 3.0d
+			description: ["Create: Gunsmithing: make a Flintlock with Create machines"]
+			dependencies: ["2E82D279D49093C6"]
+			tasks: [{ id: "07A28F679426208D", type: "item", item: { count: 1, id: "cgs:flintlock" }, count: 1L }]
+			rewards: [{ id: "8638B6DEB0D9EAC1", type: "xp", xp: 200 }, { id: "EC302679E0F66F46", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "288731F813402C3B"
+			title: "Brass Revolver"
+			icon: { count: 1, id: "cgs:revolver" }
+			x: 6.0d
+			y: 3.0d
+			description: ["Make a Revolver"]
+			dependencies: ["28A6FC28E6E7C936", "1D882B6CD01005FE"]
+			tasks: [{ id: "4A2704ABE014C056", type: "item", item: { count: 1, id: "cgs:revolver" }, count: 1L }]
+			rewards: [{ id: "E466F7E832117B67", type: "xp", xp: 300 }, { id: "F2A69CE30BCEAD9D", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "B976A9087671E721"
+			title: "Gatling Gun"
+			icon: { count: 1, id: "cgs:gatling" }
+			x: 8.0d
+			y: 3.0d
+			description: ["The heavy weapon of the steam age"]
+			dependencies: ["288731F813402C3B", "9B53E2983150677D"]
+			tasks: [{ id: "9D5C8F0FE4702F4B", type: "item", item: { count: 1, id: "cgs:gatling" }, count: 1L }]
+			rewards: [{ id: "51F21BAD3808BAC6", type: "xp_levels", xp_levels: 10 }, { id: "DD0E28743E674D89", type: "item", item: { count: 2, id: "numismatics:cog" } }]
+		}
+		{
+			id: "09C3CABFBD17ADA0"
+			title: "Hazen's Handbook"
+			icon: { count: 1, id: "hazennstuff:steel_ingot" }
+			x: 4.0d
+			y: 9.0d
+			description: ["Hazen 'n Stuff adds magic armor and new gear. Start with Hazen's Steel Ingot"]
+			dependencies: ["2E82D279D49093C6"]
+			tasks: [{ id: "D353DB6BB7FE8315", type: "item", item: { count: 1, id: "hazennstuff:steel_ingot" }, count: 4L }]
+			rewards: [{ id: "7E8150C8DADBC0AC", type: "xp", xp: 200 }, { id: "A2E116B14ED6705B", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "2AE8A5F70C175292"
+			title: "Zenalite of the Stars"
+			icon: { count: 1, id: "hazennstuff:zenalite_ingot" }
+			x: 6.0d
+			y: 9.0d
+			description: ["A high-tier magic metal"]
+			dependencies: ["09C3CABFBD17ADA0", "9B53E2983150677D"]
+			tasks: [{ id: "7D716DC0CDAF2B0C", type: "item", item: { count: 1, id: "hazennstuff:zenalite_ingot" }, count: 1L }]
+			rewards: [{ id: "379937D417407F16", type: "xp_levels", xp_levels: 10 }, { id: "00702DEA176DA38F", type: "item", item: { count: 2, id: "numismatics:cog" } }]
+		}
+		{
+			id: "C31CFDE4AD6AE211"
+			title: "Starkissed Zenalite"
+			icon: { count: 1, id: "hazennstuff:starkissed_zenalite" }
+			x: 8.0d
+			y: 9.0d
+			description: ["Zenalite touched by starlight, a perfect fit for the space age"]
+			dependencies: ["2AE8A5F70C175292", "B90779FD8B55AFD7"]
+			tasks: [{ id: "67CB8544D6213FAA", type: "item", item: { count: 1, id: "hazennstuff:starkissed_zenalite" }, count: 1L }]
+			rewards: [{ id: "EDC11B1B2DE31CC8", type: "xp_levels", xp_levels: 15 }, { id: "C6C79C7DBA1C4700", type: "item", item: { count: 3, id: "numismatics:cog" } }]
+		}
+		{
+			id: "EABA2381F2E6C55B"
+			title: "The Ignis Spell Book"
+			icon: { count: 1, id: "cataclysm_spellbooks:ignis_spell_book" }
+			x: 6.0d
+			y: 11.0d
+			description: ["Cataclysm: Spellbooks: a spell book drawn from the power of Ignis"]
+			dependencies: ["1753F379A445F45A"]
+			tasks: [{ id: "BE690884F013BC5D", type: "item", item: { count: 1, id: "cataclysm_spellbooks:ignis_spell_book" }, count: 1L }]
+			rewards: [{ id: "196EA13E2D0881DE", type: "xp_levels", xp_levels: 15 }, { id: "E589C4FF82447E0F", type: "item", item: { count: 3, id: "numismatics:cog" } }]
+		}
+		{
+			id: "FA7462C7222A2C40"
+			title: "Technomancy Rune"
+			icon: { count: 1, id: "cataclysm_spellbooks:technomancy_rune" }
+			x: 8.0d
+			y: 11.0d
+			description: ["Magic fused with machines, the heart of the fantasy and sci-fi theme"]
+			dependencies: ["A2DD23B8F855F12B"]
+			tasks: [{ id: "1CE9EDF914A0EBC4", type: "item", item: { count: 1, id: "cataclysm_spellbooks:technomancy_rune" }, count: 1L }]
+			rewards: [{ id: "9539E49E0ED2C47C", type: "xp_levels", xp_levels: 15 }, { id: "B0EEAAAB224255B1", type: "item", item: { count: 3, id: "numismatics:cog" } }]
+		}
+		{
+			id: "B32AD36C83F585CD"
+			title: "Magic of the East"
+			icon: { count: 1, id: "irons_spellbooks:inscription_table" }
+			x: 4.0d
+			y: 13.0d
+			description: ["ISS: Magic From The East adds Eastern schools of magic and spells. Learn 1 spell from them, then press the checkmark"]
+			dependencies: ["1D882B6CD01005FE"]
+			tasks: [{ id: "2EDB51AA7BBED53C", type: "checkmark" }]
+			rewards: [{ id: "22325FC5C93800F9", type: "xp", xp: 300 }, { id: "7620828B368BDEFA", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+	]
+}

@@ -1,0 +1,13 @@
+name = "Bones Uprising"
+filename = "bones_uprising-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b5b079151dfa6d85a4d0173ae4a8aa14ce7d2e0c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9467188
+project-id = 1777071

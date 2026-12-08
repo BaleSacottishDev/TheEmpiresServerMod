@@ -1,0 +1,104 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "era4_steam_rail"
+	group: "677703DE3AC0BD9E"
+	icon: { count: 1, id: "create:steam_engine" }
+	id: "3337BC25E93F7FD2"
+	order_index: 9
+	quest_links: [ ]
+	subtitle: ["Steam power, trains and trade"]
+	title: "Kingdom 4: Steam and Rail (Optional)"
+	quests: [
+		{
+			id: "3C3AF58C956E7EEE"
+			title: "Steam Power"
+			icon: { count: 1, id: "create:steam_engine" }
+			x: 0.0d
+			y: 0.0d
+			shape: "gear"
+			description: ["Big factories need steam"]
+			dependencies: ["B305E24723005917"]
+			tasks: [{ id: "BBD39BD558862149", type: "item", item: { count: 1, id: "create:steam_engine" }, count: 2L }, { id: "21FAE6C979D05395", type: "item", item: { count: 1, id: "create:fluid_tank" }, count: 9L }]
+			rewards: [{ id: "D3E4F1635F08183B", type: "xp", xp: 300 }, { id: "A46E8C8FB960CB0A", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "BED6991F80938201"
+			title: "Mechanical Crafting"
+			icon: { count: 1, id: "create:mechanical_crafter" }
+			x: 2.0d
+			y: -1.0d
+			description: ["Mechanical Crafters for large recipes"]
+			dependencies: ["3C3AF58C956E7EEE"]
+			tasks: [{ id: "0503F476CF04F4F8", type: "item", item: { count: 1, id: "create:mechanical_crafter" }, count: 9L }]
+			rewards: [{ id: "44D924AB762DEC8F", type: "xp", xp: 200 }, { id: "18B45E6B2BCE361E", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "6AF1DE6BC6B03D86"
+			title: "Railways"
+			icon: { count: 1, id: "create:track" }
+			x: 2.0d
+			y: 1.0d
+			description: ["Connect towns and mines by train"]
+			dependencies: ["3C3AF58C956E7EEE"]
+			tasks: [{ id: "F584086E83CFF875", type: "item", item: { count: 1, id: "create:track" }, count: 64L }, { id: "503954D807BB7D87", type: "item", item: { count: 1, id: "create:track_station" }, count: 1L }]
+			rewards: [{ id: "684FEB6EB696E4C7", type: "xp", xp: 200 }, { id: "D9360CD69FF00E74", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "B945D7B076E301B9"
+			title: "The First Train"
+			icon: { count: 1, id: "create:controls" }
+			x: 4.0d
+			y: 1.0d
+			description: ["Assemble a train with Controls and run it between 2 stations, then press the checkmark"]
+			dependencies: ["6AF1DE6BC6B03D86"]
+			tasks: [{ id: "CFD9AE855EF3283A", type: "item", item: { count: 1, id: "create:controls" }, count: 1L }, { id: "61C639C9906BE824", type: "checkmark" }]
+			rewards: [{ id: "08CF70AB08A60A73", type: "xp", xp: 400 }, { id: "2D6DCCE9790EE58E", type: "item", item: { count: 4, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "88D4305219C9AAE9"
+			title: "The Kingdom Smeltery"
+			icon: { count: 1, id: "minecolonies:blockhutsmeltery" }
+			x: 4.0d
+			y: -1.0d
+			description: ["Let your citizens smelt ore for you"]
+			dependencies: ["BED6991F80938201"]
+			tasks: [{ id: "0F781A2F81DD725A", type: "item", item: { count: 1, id: "minecolonies:blockhutsmeltery" }, count: 1L }]
+			rewards: [{ id: "6E6D861217064E5D", type: "xp", xp: 200 }, { id: "C703653FFE1BE964", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "CB1B7136FF6F429E"
+			title: "Kingdom Currency"
+			icon: { count: 1, id: "numismatics:bank_terminal" }
+			x: 6.0d
+			y: 1.0d
+			description: ["Set up a currency with Create: Numismatics"]
+			dependencies: ["B945D7B076E301B9"]
+			tasks: [{ id: "3854CB4FFB6B280B", type: "item", item: { count: 1, id: "numismatics:bank_terminal" }, count: 1L }]
+			rewards: [{ id: "15903167EAB27A64", type: "xp", xp: 300 }, { id: "5BA05CA7EA789F08", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "218BD6E07C5015B4"
+			title: "Tavern"
+			icon: { count: 1, id: "minecolonies:blockhuttavern" }
+			x: 6.0d
+			y: -1.0d
+			description: ["Attracts new people to the kingdom"]
+			dependencies: ["88D4305219C9AAE9"]
+			tasks: [{ id: "1F56836A4D7261E2", type: "item", item: { count: 1, id: "minecolonies:blockhuttavern" }, count: 1L }]
+			rewards: [{ id: "5AADC2B781A0AFC6", type: "xp", xp: 200 }, { id: "6CE8E7866C225444", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "319B8AB813C9FD45"
+			title: "Town Hall Level 5"
+			icon: { count: 1, id: "minecolonies:blockhuttownhall" }
+			x: 8.0d
+			y: 0.0d
+			shape: "hexagon"
+			description: ["Upgrade your Town Hall to level 5, then press the checkmark", "The kingdom must grow alongside its technology: the next kingdom chapter opens once this quest is done"]
+			dependencies: ["CB1B7136FF6F429E", "218BD6E07C5015B4"]
+			tasks: [{ id: "1853F561C89847F2", type: "checkmark" }]
+			rewards: [{ id: "043E0F5ED9B0DB66", type: "xp_levels", xp_levels: 10 }, { id: "78692EA09A98DDB5", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "F067455E0BD72A6C", type: "item", item: { count: 1, id: "numismatics:crown" } }, { id: "9805B46EBD62D49B", type: "command", command: "puffish_skills points add {p} puffish_skills:mining 1", permission_level: 2, silent: true, feedback_message: "+1 Mining skill point" }]
+		}
+	]
+}

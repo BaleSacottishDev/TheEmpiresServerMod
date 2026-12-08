@@ -1,0 +1,242 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "market"
+	group: "9CF4D28CC04FC46D"
+	icon: { count: 1, id: "numismatics:cog" }
+	id: "BA787643DDD6EB71"
+	order_index: 14
+	quest_links: [ ]
+	subtitle: ["Spend your coins: supplies, locators and rare goods"]
+	title: "Market"
+	quests: [
+		{
+			id: "8D7BC435F70D8428"
+			title: "The Market"
+			icon: { count: 1, id: "numismatics:cog" }
+			x: 0.0d
+			y: 0.0d
+			shape: "gear"
+			description: ["Each quest here is a shop item. Hand in the coins (press Submit) and claim the goods", "Pay with the exact coin shown. Swap coins in a crafting grid: 8 Spurs = 1 Bevel, 2 Bevels = 1 Sprocket, 4 Sprockets = 1 Cog, 8 Cogs = 1 Crown"]
+			dependencies: ["DDCC345A42CF97F5"]
+			tasks: [{ id: "73C0C85A66989508", type: "checkmark" }]
+			rewards: []
+		}
+		{
+			id: "F5687C7F7B04C364"
+			title: "Bread x16"
+			icon: { count: 1, id: "minecraft:bread" }
+			x: 2.0d
+			y: -2.0d
+			can_repeat: true
+			description: ["Price: 2 Bevels", "&7Repeatable: buy as often as you like&r"]
+			dependencies: ["8D7BC435F70D8428"]
+			tasks: [{ id: "6DBD4DDD71C41D44", type: "item", item: { count: 1, id: "numismatics:bevel" }, count: 2L, consume_items: true }]
+			rewards: [{ id: "0AB5B138385E6157", type: "item", item: { count: 16, id: "minecraft:bread" } }]
+		}
+		{
+			id: "BE2468D605F88C05"
+			title: "Torches x64"
+			icon: { count: 1, id: "minecraft:torch" }
+			x: 2.0d
+			y: -1.0d
+			can_repeat: true
+			description: ["Price: 2 Bevels", "&7Repeatable: buy as often as you like&r"]
+			dependencies: ["8D7BC435F70D8428"]
+			tasks: [{ id: "8E30E465BD063F35", type: "item", item: { count: 1, id: "numismatics:bevel" }, count: 2L, consume_items: true }]
+			rewards: [{ id: "10812CB77B8A7405", type: "item", item: { count: 64, id: "minecraft:torch" } }]
+		}
+		{
+			id: "8E951F5387813CEC"
+			title: "Arrows x64"
+			icon: { count: 1, id: "minecraft:arrow" }
+			x: 2.0d
+			y: 0.0d
+			can_repeat: true
+			description: ["Price: 3 Bevels", "&7Repeatable: buy as often as you like&r"]
+			dependencies: ["8D7BC435F70D8428"]
+			tasks: [{ id: "3E547F6936CEFB31", type: "item", item: { count: 1, id: "numismatics:bevel" }, count: 3L, consume_items: true }]
+			rewards: [{ id: "8EFC3564998D4278", type: "item", item: { count: 64, id: "minecraft:arrow" } }]
+		}
+		{
+			id: "D2299647F4B2E702"
+			title: "Name Tag"
+			icon: { count: 1, id: "minecraft:name_tag" }
+			x: 2.0d
+			y: 1.0d
+			can_repeat: true
+			description: ["Price: 4 Bevels", "&7Repeatable: buy as often as you like&r"]
+			dependencies: ["8D7BC435F70D8428"]
+			tasks: [{ id: "EE401CC0E7C52013", type: "item", item: { count: 1, id: "numismatics:bevel" }, count: 4L, consume_items: true }]
+			rewards: [{ id: "0829B8F121399850", type: "item", item: { count: 1, id: "minecraft:name_tag" } }]
+		}
+		{
+			id: "99C1DABB30A042C1"
+			title: "Saddle"
+			icon: { count: 1, id: "minecraft:saddle" }
+			x: 2.0d
+			y: 2.0d
+			can_repeat: true
+			description: ["Price: 4 Bevels", "&7Repeatable: buy as often as you like&r"]
+			dependencies: ["8D7BC435F70D8428"]
+			tasks: [{ id: "0A9D799EFF5051F1", type: "item", item: { count: 1, id: "numismatics:bevel" }, count: 4L, consume_items: true }]
+			rewards: [{ id: "7801ABD7FBDBCBA9", type: "item", item: { count: 1, id: "minecraft:saddle" } }]
+		}
+		{
+			id: "39BAC3FFA4969C88"
+			title: "Golden Apple"
+			icon: { count: 1, id: "minecraft:golden_apple" }
+			x: 4.0d
+			y: -2.0d
+			can_repeat: true
+			description: ["Price: 1 Cog", "&7Repeatable: buy as often as you like&r"]
+			dependencies: ["8D7BC435F70D8428"]
+			tasks: [{ id: "8BD6453100C26C25", type: "item", item: { count: 1, id: "numismatics:cog" }, count: 1L, consume_items: true }]
+			rewards: [{ id: "DCD5D2B2C2EC330A", type: "item", item: { count: 1, id: "minecraft:golden_apple" } }]
+		}
+		{
+			id: "628B0CA2B44E0EA3"
+			title: "Ender Pearls x4"
+			icon: { count: 1, id: "minecraft:ender_pearl" }
+			x: 4.0d
+			y: -1.0d
+			can_repeat: true
+			description: ["Price: 1 Cog", "&7Repeatable: buy as often as you like&r"]
+			dependencies: ["8D7BC435F70D8428"]
+			tasks: [{ id: "E344C67404C87898", type: "item", item: { count: 1, id: "numismatics:cog" }, count: 1L, consume_items: true }]
+			rewards: [{ id: "BFC6FDF75F6D0E05", type: "item", item: { count: 4, id: "minecraft:ender_pearl" } }]
+		}
+		{
+			id: "73C3B610DDAAE1EB"
+			title: "Bottles o' Enchanting x16"
+			icon: { count: 1, id: "minecraft:experience_bottle" }
+			x: 4.0d
+			y: 0.0d
+			can_repeat: true
+			description: ["Price: 1 Cog", "&7Repeatable: buy as often as you like&r"]
+			dependencies: ["8D7BC435F70D8428"]
+			tasks: [{ id: "EF7C523794009029", type: "item", item: { count: 1, id: "numismatics:cog" }, count: 1L, consume_items: true }]
+			rewards: [{ id: "4708668A24A30400", type: "item", item: { count: 16, id: "minecraft:experience_bottle" } }]
+		}
+		{
+			id: "80F79F5872A12517"
+			title: "Arcane Essence x8"
+			icon: { count: 1, id: "irons_spellbooks:arcane_essence" }
+			x: 4.0d
+			y: 1.0d
+			can_repeat: true
+			description: ["Price: 1 Cog", "&7Repeatable: buy as often as you like&r"]
+			dependencies: ["8D7BC435F70D8428"]
+			tasks: [{ id: "9C7EF843530C8D20", type: "item", item: { count: 1, id: "numismatics:cog" }, count: 1L, consume_items: true }]
+			rewards: [{ id: "A9A893A50BD6D5C4", type: "item", item: { count: 8, id: "irons_spellbooks:arcane_essence" } }]
+		}
+		{
+			id: "6402F48346098009"
+			title: "Nature's Compass"
+			icon: { count: 1, id: "naturescompass:naturescompass" }
+			x: 4.0d
+			y: 2.0d
+			can_repeat: true
+			description: ["Price: 1 Cog", "&7Repeatable: buy as often as you like&r"]
+			dependencies: ["8D7BC435F70D8428"]
+			tasks: [{ id: "A3BF4D047DFC761D", type: "item", item: { count: 1, id: "numismatics:cog" }, count: 1L, consume_items: true }]
+			rewards: [{ id: "B71DAC43C1E45091", type: "item", item: { count: 1, id: "naturescompass:naturescompass" } }]
+		}
+		{
+			id: "6F0D4B76AC4A649D"
+			title: "Explorer's Compass"
+			icon: { count: 1, id: "explorerscompass:explorerscompass" }
+			x: 6.0d
+			y: -2.0d
+			can_repeat: true
+			description: ["Price: 2 Cogs", "&7Repeatable: buy as often as you like&r"]
+			dependencies: ["8D7BC435F70D8428"]
+			tasks: [{ id: "C00A5940216AFA8E", type: "item", item: { count: 1, id: "numismatics:cog" }, count: 2L, consume_items: true }]
+			rewards: [{ id: "E778B7C7992C94C0", type: "item", item: { count: 1, id: "explorerscompass:explorerscompass" } }]
+		}
+		{
+			id: "EBFD0102DA99B137"
+			title: "Diamonds x2"
+			icon: { count: 1, id: "minecraft:diamond" }
+			x: 6.0d
+			y: -1.0d
+			can_repeat: true
+			description: ["Price: 2 Cogs", "&7Repeatable: buy as often as you like&r"]
+			dependencies: ["8D7BC435F70D8428"]
+			tasks: [{ id: "E2B27F0852C2505A", type: "item", item: { count: 1, id: "numismatics:cog" }, count: 2L, consume_items: true }]
+			rewards: [{ id: "0DE0D5A2CF8161AD", type: "item", item: { count: 2, id: "minecraft:diamond" } }]
+		}
+		{
+			id: "DABCD2971141D1C0"
+			title: "Waystone"
+			icon: { count: 1, id: "waystones:waystone" }
+			x: 6.0d
+			y: 0.0d
+			can_repeat: true
+			description: ["Price: 3 Cogs", "&7Repeatable: buy as often as you like&r"]
+			dependencies: ["8D7BC435F70D8428"]
+			tasks: [{ id: "B1BFCD111056A00E", type: "item", item: { count: 1, id: "numismatics:cog" }, count: 3L, consume_items: true }]
+			rewards: [{ id: "3BF466C86F3B7716", type: "item", item: { count: 1, id: "waystones:waystone" } }]
+		}
+		{
+			id: "893E6B62D73E84E9"
+			title: "Upgrade Orb"
+			icon: { count: 1, id: "irons_spellbooks:upgrade_orb" }
+			x: 6.0d
+			y: 1.0d
+			can_repeat: true
+			description: ["Price: 3 Cogs", "&7Repeatable: buy as often as you like&r"]
+			dependencies: ["8D7BC435F70D8428"]
+			tasks: [{ id: "03A084DD1738729E", type: "item", item: { count: 1, id: "numismatics:cog" }, count: 3L, consume_items: true }]
+			rewards: [{ id: "281DA3830C8E917B", type: "item", item: { count: 1, id: "irons_spellbooks:upgrade_orb" } }]
+		}
+		{
+			id: "1D33C5DFC6F1D566"
+			title: "Orb of Origin (change race)"
+			icon: { count: 1, id: "neoorigins:orb_of_origin" }
+			x: 6.0d
+			y: 2.0d
+			can_repeat: true
+			description: ["Price: 4 Cogs", "&7Repeatable: buy as often as you like&r"]
+			dependencies: ["8D7BC435F70D8428"]
+			tasks: [{ id: "6FEC42F882CB793F", type: "item", item: { count: 1, id: "numismatics:cog" }, count: 4L, consume_items: true }]
+			rewards: [{ id: "74A94053D09F001C", type: "item", item: { count: 1, id: "neoorigins:orb_of_origin" } }]
+		}
+		{
+			id: "B1467B747A4574F3"
+			title: "Netherite Upgrade Template"
+			icon: { count: 1, id: "minecraft:netherite_upgrade_smithing_template" }
+			x: 8.0d
+			y: -1.0d
+			can_repeat: true
+			description: ["Price: 1 Crown", "&7Repeatable: buy as often as you like&r"]
+			dependencies: ["8D7BC435F70D8428", "9B53E2983150677D"]
+			tasks: [{ id: "D7406FE9A0F1D847", type: "item", item: { count: 1, id: "numismatics:crown" }, count: 1L, consume_items: true }]
+			rewards: [{ id: "304051604A1D737A", type: "item", item: { count: 1, id: "minecraft:netherite_upgrade_smithing_template" } }]
+		}
+		{
+			id: "9BD8594C03C1E862"
+			title: "Totem of Undying"
+			icon: { count: 1, id: "minecraft:totem_of_undying" }
+			x: 8.0d
+			y: 0.0d
+			can_repeat: true
+			description: ["Price: 1 Crown", "&7Repeatable: buy as often as you like&r"]
+			dependencies: ["8D7BC435F70D8428", "1D882B6CD01005FE"]
+			tasks: [{ id: "483304420B6B2BEC", type: "item", item: { count: 1, id: "numismatics:crown" }, count: 1L, consume_items: true }]
+			rewards: [{ id: "514956FEC8B222C8", type: "item", item: { count: 1, id: "minecraft:totem_of_undying" } }]
+		}
+		{
+			id: "4102A3D5AB493014"
+			title: "Enchanted Golden Apple"
+			icon: { count: 1, id: "minecraft:enchanted_golden_apple" }
+			x: 8.0d
+			y: 1.0d
+			can_repeat: true
+			description: ["Price: 2 Crowns", "&7Repeatable: buy as often as you like&r"]
+			dependencies: ["8D7BC435F70D8428", "B90779FD8B55AFD7"]
+			tasks: [{ id: "7D9BB99F1DF207FC", type: "item", item: { count: 1, id: "numismatics:crown" }, count: 2L, consume_items: true }]
+			rewards: [{ id: "4660457CBB149679", type: "item", item: { count: 1, id: "minecraft:enchanted_golden_apple" } }]
+		}
+	]
+}

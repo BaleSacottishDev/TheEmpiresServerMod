@@ -1,0 +1,13 @@
+name = "UnionLib"
+filename = "UnionLib-1.21.1-13.3-NeoForge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EkkPwdCY/versions/pczRnFkr/UnionLib-1.21.1-13.3-NeoForge.jar"
+hash-format = "sha512"
+hash = "60951af88a7b7f37336284f880393bc839895166b773acdd3c67f37e49a40f423e87070211a86cb69a7e42dc3e6a7623038010c306af34aa3b59490354e0eb7a"
+
+[update]
+[update.modrinth]
+mod-id = "EkkPwdCY"
+version = "pczRnFkr"

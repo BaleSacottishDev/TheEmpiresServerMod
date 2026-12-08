@@ -1,0 +1,159 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "act3_depths"
+	group: ""
+	icon: { count: 1, id: "minecraft:sculk_shrieker" }
+	id: "AF43F8D5BC51992D"
+	order_index: 2
+	quest_links: [ ]
+	subtitle: ["Dwarf cities, the Undergarden, the Deep Dark and the Otherside"]
+	title: "Act 3: The Deep Below"
+	quests: [
+		{
+			id: "DA94C940B2A5F7F1"
+			title: "Downward"
+			icon: { count: 1, id: "minecraft:iron_pickaxe" }
+			x: 0.0d
+			y: 0.0d
+			shape: "gear"
+			description: ["The oldest dangers sleep underground. Bring torches", "{@pagebreak}", "&6&lAct 3: Boss Guide&r", "&eNeeded for the act:&r the Skeleton Dwarf King, the Forgotten Guardian, the Stalker (after the Warden) and the Void Blossom", "&7Optional:&r the Ancient Remnant and Maledictus. They are end-game Cataclysm bosses, so skip them for now (Act 6 needs Maledictus)", "", "&6&lSuggested order&r", "1. Skeleton Dwarf King  2. Forgotten Guardian  3. Void Blossom  4. Warden  5. Stalker", "", "&6&lGear&r", "Mythril (from the dwarves) or diamond armor, a bow, torches, Night Vision, blocks", "", "&6&lLocators&r", "Reward: a Void Lily (plant it, the pollen points to the Void Blossom), an Eye of Desert and an Eye of Curse"]
+			dependencies: ["1D882B6CD01005FE"]
+			tasks: [{ id: "06FA9301EB3C685B", type: "checkmark" }]
+			rewards: [{ id: "73C737624BDA7215", type: "item", item: { count: 64, id: "minecraft:torch" } }, { id: "B378EF09011B63BE", type: "xp", xp: 200 }, { id: "05A1856F1F0B2792", type: "item", item: { count: 1, id: "bosses_of_mass_destruction:void_lily" } }, { id: "AEA7DCE66BB89BFA", type: "item", item: { count: 1, id: "cataclysm:desert_eye" } }, { id: "3D334519D393B4CB", type: "item", item: { count: 1, id: "cataclysm:cursed_eye" } }, { id: "711CB7E80FE73CC7", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "CC7466B2CD9BEF39"
+			title: "Down Where the Stone Sings"
+			icon: { count: 1, id: "dwarfs_tyranny:mythril_ingot" }
+			x: 2.0d
+			y: -2.0d
+			description: ["Dwarf's Tyranny: find an underground Dwarf city. Earn reputation with quests and trade, and get your first Mythril Ingot", "Careful: attacking dwarves turns the whole city against you", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rDwarf cities are hidden deep underground. Mosstone walls are a good sign you are close", "&cNever attack a dwarf&r: the whole city turns hostile. Trade and do their quests to earn reputation"]
+			dependencies: ["DA94C940B2A5F7F1"]
+			tasks: [{ id: "8D2F0A2DD5AAD79A", type: "item", item: { count: 1, id: "dwarfs_tyranny:mythril_ingot" }, count: 1L }]
+			rewards: [{ id: "4E340F3FACD1627A", type: "xp", xp: 300 }, { id: "B4970DC605AE8D2E", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "732E9B9203DDD1BA"
+			title: "Dwarven Tools"
+			icon: { count: 1, id: "dwarfs_tyranny:mythril_pickaxe" }
+			x: 4.0d
+			y: -3.0d
+			description: ["Forge a Mythril Pickaxe"]
+			dependencies: ["CC7466B2CD9BEF39"]
+			tasks: [{ id: "1B35AB337D83A156", type: "item", item: { count: 1, id: "dwarfs_tyranny:mythril_pickaxe" }, count: 1L }]
+			rewards: [{ id: "12687F28C520015B", type: "xp", xp: 300 }, { id: "034C953A3314B3B9", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "31AC44E59BC59924"
+			title: "The Skeleton Dwarf King"
+			icon: { count: 1, id: "dwarfs_tyranny:broken_crown" }
+			x: 4.0d
+			y: -1.0d
+			description: ["A fallen dwarf village is ruled by its undead king. Lay him to rest", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rAbandoned (undead) dwarf villages deep underground", "&6&lFight: &rHe calls skeleton guards and grows stronger after summoning: kill the guards fast. Jump over or back off from his ground shockwave", "&6&lBring: &rMythril or diamond armor, Smite on your weapon"]
+			dependencies: ["CC7466B2CD9BEF39"]
+			tasks: [{ id: "89FEA6DFEBF35E17", type: "kill", entity: "dwarfs_tyranny:skeleton_dwarf_king", value: 1L }]
+			rewards: [{ id: "6B61964221845127", type: "xp_levels", xp_levels: 10 }, { id: "112BCE65E19BDFDE", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "91856F9AC2718B88", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "EBABCC7FBF27056F"
+			title: "The Undergarden"
+			icon: { count: 1, id: "minecraft:moss_block" }
+			x: 2.0d
+			y: 1.0d
+			description: ["Build a portal of Stone Bricks and light it with a Catalyst to enter the Undergarden", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lStart: &rPortal: a frame of Stone Bricks (like a Nether portal) lit with a Catalyst (see JEI for the Catalyst recipe)"]
+			dependencies: ["DA94C940B2A5F7F1"]
+			tasks: [{ id: "C34C4F8BE9728A03", type: "dimension", dimension: "undergarden:undergarden" }]
+			rewards: [{ id: "9987D46F9A988655", type: "xp", xp: 300 }, { id: "4A261A0EAFE27B1B", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "1D1FE3C275CE390C"
+			title: "The Forgotten Guardian"
+			icon: { count: 1, id: "minecraft:chiseled_stone_bricks" }
+			x: 4.0d
+			y: 1.0d
+			description: ["Defeat the Forgotten Guardian of the catacombs", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rIn the Catacombs of the Undergarden. Explorer's Compass (works there too): search \"catacombs\"", "&6&lFight: &rSlow but hits hard: hit and back away, do not stand still in front of it", "&6&lBring: &rDiamond or Mythril armor, healing"]
+			dependencies: ["EBABCC7FBF27056F"]
+			tasks: [{ id: "9E50633FB4A05746", type: "kill", entity: "undergarden:forgotten_guardian", value: 1L }]
+			rewards: [{ id: "1CF6C10B98848151", type: "xp_levels", xp_levels: 10 }, { id: "64564658DE74A915", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "B54F1576F4C2F29B", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "68C858A9C8388264"
+			title: "Silence"
+			icon: { count: 1, id: "minecraft:echo_shard" }
+			x: 2.0d
+			y: 3.0d
+			description: ["Deep in the Ancient City sleeps the Warden. Defeat it", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rAncient Cities in the Deep Dark (Explorer's Compass: search \"ancient_city\")", "&6&lFight: &rSneak to avoid waking it. It is very strong up close: keep your distance and shoot it. Its sonic boom goes through walls and shields, so break line of fire by moving sideways", "It drops the Heart of the Deep, which you need for the Otherside", "&6&lBring: &rBow with Power, lots of arrows, blocks, diamond armor or better"]
+			dependencies: ["DA94C940B2A5F7F1"]
+			tasks: [{ id: "C0608C2B06022FA7", type: "kill", entity: "minecraft:warden", value: 1L }]
+			rewards: [{ id: "337E9D7A29FFCB91", type: "xp_levels", xp_levels: 10 }, { id: "4886B27BAC7FC929", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "7CF1FC8C172C798E", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "CCE35C63274F5205"
+			title: "The Otherside"
+			icon: { count: 1, id: "minecraft:sculk_catalyst" }
+			x: 4.0d
+			y: 3.0d
+			description: ["Deeper and Darker: open the portal in an Ancient City and step through to the Otherside", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lStart: &rUse the Heart of the Deep (from the Warden) on the Reinforced Deepslate frame in the middle of an Ancient City"]
+			dependencies: ["68C858A9C8388264"]
+			tasks: [{ id: "ED3B76907B297C39", type: "dimension", dimension: "deeperdarker:otherside" }]
+			rewards: [{ id: "6D2B3C0CE6DB439A", type: "xp", xp: 400 }, { id: "EDB2A3854E97CF11", type: "item", item: { count: 4, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "DB5C667C0ACD8788"
+			title: "Stalker"
+			icon: { count: 1, id: "minecraft:sculk_sensor" }
+			x: 6.0d
+			y: 3.0d
+			description: ["The Stalker hunts by sound. Defeat it", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rIn the Otherside: Stalkers burst out of fake Ancient Vases. Break vases inside temples and be ready", "&6&lFight: &rIt hunts by sound: fight it in a tight space and keep hitting it, do not run around making noise", "&6&lBring: &rDiamond armor, healing, a strong melee weapon"]
+			dependencies: ["CCE35C63274F5205"]
+			tasks: [{ id: "E6553CC4EBDBF47A", type: "kill", entity: "deeperdarker:stalker", value: 1L }]
+			rewards: [{ id: "8061B5DAD575D940", type: "xp_levels", xp_levels: 10 }, { id: "D117B7C4E14AB46A", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "6085FAB073208304", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "7F4832BF4E345975"
+			title: "Void Blossom"
+			icon: { count: 1, id: "bosses_of_mass_destruction:void_thorn" }
+			x: 2.0d
+			y: 5.0d
+			description: ["An underground flower of the void. Defeat it and collect its Void Thorn", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rA cavern deep in the deepslate layer. &aPlant the Void Lily (quest reward of \"Downward\")&r: its pollen drifts toward the cavern. Replant it to get a fresh direction", "&6&lFight: &rIt never moves: shoot it with a bow from a distance. Its spikes go through shields, so keep moving", "&6&lBring: &rBow + arrows, Night Vision, food"]
+			dependencies: ["DA94C940B2A5F7F1"]
+			tasks: [{ id: "D331D073AE203C9E", type: "kill", entity: "bosses_of_mass_destruction:void_blossom", value: 1L }, { id: "3153CBA0A832AC70", type: "item", item: { count: 1, id: "bosses_of_mass_destruction:void_thorn" }, count: 1L }]
+			rewards: [{ id: "827325A2787EFB00", type: "xp_levels", xp_levels: 10 }, { id: "CECD8F45E1D780FF", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "BA878722A256CE9F", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "19FCC425C75B9246"
+			title: "The Ancient Remnant of the Desert"
+			icon: { count: 1, id: "minecraft:sand" }
+			x: 2.0d
+			y: 7.0d
+			description: ["L_Ender's Cataclysm: defeat the Ancient Remnant in its buried tomb", "{@pagebreak}", "&6&lBoss Guide&r", "&7Optional and end-game hard (450 HP): leave it for later&r", "&6&lWhere: &rCursed Pyramid in deserts, half-buried. &aThrow the Eye of Desert (quest reward of \"Downward\")&r: it flies toward the pyramid and is not used up", "&6&lStart: &rBrush the Suspicious Sand inside for a Necklace of the Desert and give it to the sleeping Remnant", "&6&lFight: &rWhen its rage meter fills it gets stunned: that is the moment to shoot arrows", "&6&lBring: &rNetherite or Mythril armor, bow, a brush, healing"]
+			dependencies: ["DA94C940B2A5F7F1"]
+			tasks: [{ id: "EABEC0270CCEC782", type: "kill", entity: "cataclysm:ancient_remnant", value: 1L }]
+			rewards: [{ id: "4BF4AB3E492E6A1D", type: "xp_levels", xp_levels: 15 }, { id: "67B20D37F34AABB0", type: "item", item: { count: 3, id: "numismatics:cog" } }, { id: "F7E80C19D57E400B", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "46C1F3FC7CDC478D"
+			title: "Maledictus, the Cursed Spirit"
+			icon: { count: 1, id: "cataclysm:cursium_ingot" }
+			x: 4.0d
+			y: 7.0d
+			description: ["Defeat Maledictus and bring back a Cursium Ingot", "{@pagebreak}", "&6&lBoss Guide&r", "&7Optional here (420 HP, end-game). Act 6 asks for it, so you can do it then&r", "&6&lWhere: &rFrosted Prison in Snowy Plains. &aThrow the Eye of Curse (quest reward of \"Downward\")&r", "&6&lStart: &rAptrgangrs in the prison drop a Strange Key that opens the sealed door at the bottom. The Cursed Tombstone behind it summons him", "&6&lFight: &rEvery hit he lands makes him stronger, so avoid getting hit rather than trading hits", "&6&lBring: &rNetherite-level armor, shield, golden apples"]
+			dependencies: ["19FCC425C75B9246"]
+			tasks: [{ id: "C6445CCB23774C48", type: "kill", entity: "cataclysm:maledictus", value: 1L }, { id: "AB743AE41862AF55", type: "item", item: { count: 1, id: "cataclysm:cursium_ingot" }, count: 1L }]
+			rewards: [{ id: "23EFDBB51794E532", type: "xp_levels", xp_levels: 20 }, { id: "938AF9EE6F0F2AFC", type: "item", item: { count: 4, id: "numismatics:cog" } }, { id: "D3C3F178B192D928", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "9B53E2983150677D"
+			title: "Master of the Deep"
+			icon: { count: 1, id: "minecraft:recovery_compass" }
+			x: 8.0d
+			y: 1.0d
+			shape: "hexagon"
+			description: ["The underworld bows to you: the Dwarf King, the Forgotten Guardian, the Warden and the Void Blossom are defeated"]
+			dependencies: ["31AC44E59BC59924", "1D1FE3C275CE390C", "DB5C667C0ACD8788", "7F4832BF4E345975"]
+			tasks: [{ id: "2DF30F254DB34C8E", type: "checkmark" }]
+			rewards: [{ id: "60D8E2690F1D34C5", type: "xp_levels", xp_levels: 10 }, { id: "170F1C90ACA395CF", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "211D06B9A1619848", type: "item", item: { count: 1, id: "numismatics:crown" } }, { id: "52BCFF59A0CEE4C1", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 2", permission_level: 2, silent: true, feedback_message: "+2 Combat skill points" }, { id: "B0BD1DE5E37128B0", type: "command", command: "puffish_skills points add {p} puffish_skills:mining 1", permission_level: 2, silent: true, feedback_message: "+1 Mining skill point" }]
+		}
+	]
+}

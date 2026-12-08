@@ -1,0 +1,13 @@
+name = "Kobolds"
+filename = "Kobolds-4.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ufaxN0Ay/versions/jVrbzr5J/Kobolds-4.0.3.jar"
+hash-format = "sha512"
+hash = "5abe70b84ad14bb73d70d1715d53ae8a86d71d17cac9f294f60e31ed23cc4d456f537705d36019bf59b5b9794514d1ce705de53dfabfbf338c5d0c3de6610f75"
+
+[update]
+[update.modrinth]
+mod-id = "ufaxN0Ay"
+version = "jVrbzr5J"

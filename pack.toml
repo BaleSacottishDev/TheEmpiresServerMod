@@ -1,0 +1,16 @@
+name = "Dragonfall Kingdom"
+author = "Sacottish"
+version = "0.10.5"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "2934334dfbd55044165a474c15f5dc650ccf83dfc8dc28a3c70a4f726517ea2e"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
+
+[options]
+acceptable-game-versions = ["1.21"]

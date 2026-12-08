@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "type": "neoforge:components",
+    "items": "minecraft:potion",
+    "components": {
+      "minecraft:potion_contents": { "potion": "minecraft:water" }
+    }
+  },
+  "result": {
+    "id": "minecraft:potion",
+    "components": {
+      "minecraft:potion_contents": { "potion": "survive:purified_water" }
+    }
+  },
+  "experience": 0.25,
+  "cookingtime": 200
+}

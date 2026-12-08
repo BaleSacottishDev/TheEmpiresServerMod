@@ -1,0 +1,115 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "era7_electric"
+	group: "677703DE3AC0BD9E"
+	icon: { count: 1, id: "create_new_age:basic_motor" }
+	id: "4AB4A9BDCF09BBA4"
+	order_index: 11
+	quest_links: [ ]
+	subtitle: ["Electricity, oil and heavy industry"]
+	title: "Kingdom 6: The Electric Age (Optional)"
+	quests: [
+		{
+			id: "5CE0761C265FE030"
+			title: "The First Current"
+			icon: { count: 1, id: "create_new_age:generator_coil" }
+			x: 0.0d
+			y: 0.0d
+			shape: "gear"
+			description: ["Create: New Age or Crafts & Additions: turn rotation into electricity"]
+			dependencies: ["D8A4A8E036F67693"]
+			tasks: [{ id: "D0A0AC1F22B6DC7E", type: "item", item: { count: 1, id: "createaddition:alternator" }, count: 1L }]
+			rewards: [{ id: "272474C278F1ACFD", type: "xp", xp: 300 }, { id: "DB64BC864C66B6D2", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "69F42DD181538373"
+			title: "Wiring the Town"
+			icon: { count: 1, id: "createaddition:copper_spool" }
+			x: 2.0d
+			y: -1.0d
+			description: ["Run wires between your factories"]
+			dependencies: ["5CE0761C265FE030"]
+			tasks: [{ id: "C53DC807C3E4D7C8", type: "item", item: { count: 1, id: "createaddition:copper_spool" }, count: 4L }, { id: "CB2ED1E29C7C22E5", type: "item", item: { count: 1, id: "createaddition:connector" }, count: 8L }]
+			rewards: [{ id: "DF6F13442F2BDB5B", type: "xp", xp: 200 }, { id: "503A8DBC778EEA67", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "91A051FB3B84D215"
+			title: "Electric Motor"
+			icon: { count: 1, id: "createaddition:electric_motor" }
+			x: 2.0d
+			y: 1.0d
+			description: ["No more relying on water wheels"]
+			dependencies: ["5CE0761C265FE030"]
+			tasks: [{ id: "1E2C00BD6E52F807", type: "item", item: { count: 1, id: "createaddition:electric_motor" }, count: 2L }]
+			rewards: [{ id: "6268979B92F2CE45", type: "xp", xp: 300 }, { id: "0887E9FB31EBBCB4", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "068F83DB70AF7EC9"
+			title: "Crude Oil"
+			icon: { count: 1, id: "createdieselgenerators:pumpjack_head" }
+			x: 4.0d
+			y: 1.0d
+			description: ["Find an oil deposit with an Oil Scanner and set up a Pumpjack"]
+			dependencies: ["91A051FB3B84D215"]
+			tasks: [{ id: "5ED36D3B6240C593", type: "item", item: { count: 1, id: "createdieselgenerators:crude_oil_bucket" }, count: 1L }]
+			rewards: [{ id: "52DC10EE08B07943", type: "xp", xp: 300 }, { id: "D7D63104E30BD9EE", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "8AC5D902D3E1BDE7"
+			title: "Diesel Engine"
+			icon: { count: 1, id: "createdieselgenerators:diesel_engine" }
+			x: 6.0d
+			y: 1.0d
+			description: ["Refine oil into diesel"]
+			dependencies: ["068F83DB70AF7EC9"]
+			tasks: [{ id: "9D41AE4D54F26EC4", type: "item", item: { count: 1, id: "createdieselgenerators:diesel_engine" }, count: 1L }, { id: "67A5C6F86632D273", type: "item", item: { count: 1, id: "createdieselgenerators:diesel_bucket" }, count: 1L }]
+			rewards: [{ id: "434C66134B9994C3", type: "xp", xp: 400 }, { id: "80431DB735A6F7AC", type: "item", item: { count: 4, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "180219582FEEA39A"
+			title: "Electromagnets"
+			icon: { count: 1, id: "create_new_age:layered_magnet" }
+			x: 4.0d
+			y: -1.0d
+			description: ["A component of advanced generators"]
+			dependencies: ["69F42DD181538373"]
+			tasks: [{ id: "CEE5DEE87E3E1F05", type: "item", item: { count: 1, id: "create_new_age:layered_magnet" }, count: 4L }]
+			rewards: [{ id: "8982F99C917F1F22", type: "xp", xp: 300 }, { id: "B6EE8C3DEC240711", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "8F2E99B42AFCDAA3"
+			title: "Nuclear Power (Optional)"
+			icon: { count: 1, id: "create_new_age:reactor_rod" }
+			x: 6.0d
+			y: -1.0d
+			description: ["Build a New Age reactor for enormous power"]
+			dependencies: ["180219582FEEA39A"]
+			tasks: [{ id: "71D7F596227ABE17", type: "item", item: { count: 1, id: "create_new_age:reactor_rod" }, count: 1L }]
+			rewards: [{ id: "E6F4021D3854573D", type: "xp", xp: 500 }, { id: "FEE57785A74739AD", type: "item", item: { count: 5, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "2E72757FF25F85B0"
+			title: "A Full University"
+			icon: { count: 1, id: "minecolonies:blockhutuniversity" }
+			x: 0.0d
+			y: 2.0d
+			description: ["Upgrade the University to level 3, then press the checkmark"]
+			dependencies: ["5CE0761C265FE030"]
+			tasks: [{ id: "6A79C82B6438D2CE", type: "checkmark" }]
+			rewards: [{ id: "1CA279745D42D9C5", type: "xp", xp: 300 }, { id: "07C7590A9E8225F5", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "B9A74D4E640E2630"
+			title: "The Kingdom Lights Up"
+			icon: { count: 1, id: "create_new_age:basic_motor" }
+			x: 8.0d
+			y: 0.0d
+			shape: "hexagon"
+			description: ["Every district of the kingdom has power. Press the checkmark when ready"]
+			dependencies: ["8AC5D902D3E1BDE7", "180219582FEEA39A", "2E72757FF25F85B0"]
+			tasks: [{ id: "B9C5B7DC2A6BF681", type: "item", item: { count: 1, id: "create_new_age:basic_motor" }, count: 2L }, { id: "4A402D99A30165F8", type: "checkmark" }]
+			rewards: [{ id: "1B1FE989F9764667", type: "xp_levels", xp_levels: 10 }, { id: "ADC87D0CD9E44291", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "04C42EB9ED8C9344", type: "item", item: { count: 1, id: "numismatics:crown" } }, { id: "4D05F698BB263576", type: "command", command: "puffish_skills points add {p} puffish_skills:mining 1", permission_level: 2, silent: true, feedback_message: "+1 Mining skill point" }]
+		}
+	]
+}

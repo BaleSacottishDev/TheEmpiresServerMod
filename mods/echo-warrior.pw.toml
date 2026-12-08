@@ -1,0 +1,13 @@
+name = "Echo Warrior"
+filename = "echo-warrior-neoforge-1.21.1-0.4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/La3rOItG/versions/gH3IcB6G/echo-warrior-neoforge-1.21.1-0.4.0.jar"
+hash-format = "sha512"
+hash = "d9f14ef40789498f96a181aa5c020b921dc2c2ebfdbd858ce905f57cd0029129f069696ab5f655dfbbae9cc06a4d19048a0074cb4f1ba1096eb037e24a4d554c"
+
+[update]
+[update.modrinth]
+mod-id = "La3rOItG"
+version = "gH3IcB6G"

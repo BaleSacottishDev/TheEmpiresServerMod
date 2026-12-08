@@ -1,0 +1,104 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "era1_founding"
+	group: "677703DE3AC0BD9E"
+	icon: { count: 1, id: "minecolonies:supplycampdeployer" }
+	id: "D82F858A4FE820E6"
+	order_index: 6
+	quest_links: [ ]
+	subtitle: ["Side line: settle down and build your first village"]
+	title: "Kingdom 1: The Founding (Optional)"
+	quests: [
+		{
+			id: "9199BAEFF8C5ABBE"
+			title: "Supply Camp"
+			icon: { count: 1, id: "minecolonies:supplycampdeployer" }
+			x: 0.0d
+			y: 0.0d
+			shape: "gear"
+			description: ["Optional kingdom line: craft a Supply Camp (on land) or a Supply Ship (on water) and place it to start your colony", "A colony gives you a safe home base, guards, food and gear while you adventure"]
+			dependencies: ["3AB709CBFC164331"]
+			tasks: [{ id: "A56E403D0E96191C", type: "item", item: { count: 1, id: "minecolonies:supplycampdeployer" }, count: 1L }]
+			rewards: [{ id: "D45BFD7ED6951B24", type: "xp", xp: 100 }, { id: "FCA8BDA0D6FECA30", type: "item", item: { count: 1, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "B4BA8794F1827D73"
+			title: "Town Hall"
+			icon: { count: 1, id: "minecolonies:blockhuttownhall" }
+			x: 2.0d
+			y: 0.0d
+			description: ["The heart of the kingdom. Place it and name your colony"]
+			dependencies: ["9199BAEFF8C5ABBE"]
+			tasks: [{ id: "5DF14A3FB6E23BF2", type: "item", item: { count: 1, id: "minecolonies:blockhuttownhall" }, count: 1L }]
+			rewards: [{ id: "A4E5CC0DFFDA35CA", type: "item", item: { count: 1, id: "minecolonies:build_goggles" } }, { id: "4663B6B132163ED4", type: "xp", xp: 150 }, { id: "1A33B3DAD8E928EA", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "5390A1222DFF3320"
+			title: "The First Builder"
+			icon: { count: 1, id: "minecolonies:blockhutbuilder" }
+			x: 4.0d
+			y: -1.0d
+			description: ["Build a Builder's Hut, then have it build the Town Hall"]
+			dependencies: ["B4BA8794F1827D73"]
+			tasks: [{ id: "7FAF1B3B2F5B2FD4", type: "item", item: { count: 1, id: "minecolonies:blockhutbuilder" }, count: 1L }]
+			rewards: [{ id: "F86AFABD89F1F2DB", type: "xp", xp: 150 }, { id: "A2A08BC6AEB98FDC", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "462377D11A709C82"
+			title: "Feeding the People"
+			icon: { count: 1, id: "minecolonies:blockhutfarmer" }
+			x: 6.0d
+			y: -1.0d
+			description: ["A Farmer and a Restaurant (Cook)"]
+			dependencies: ["5390A1222DFF3320"]
+			tasks: [{ id: "ED1DD4A667E03E7D", type: "item", item: { count: 1, id: "minecolonies:blockhutfarmer" }, count: 1L }, { id: "68FD453B33425353", type: "item", item: { count: 1, id: "minecolonies:blockhutcook" }, count: 1L }]
+			rewards: [{ id: "7F060E708E84DCDE", type: "item", item: { count: 1, id: "farmersdelight:cooking_pot" } }, { id: "0B2AE9D969E40D7A", type: "xp", xp: 200 }, { id: "A28D10ACAFEE00DC", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "93967044E7FF8CAD"
+			title: "Wood and Stone"
+			icon: { count: 1, id: "minecolonies:blockhutlumberjack" }
+			x: 6.0d
+			y: 1.0d
+			description: ["A Lumberjack and a Miner"]
+			dependencies: ["5390A1222DFF3320"]
+			tasks: [{ id: "64E1BA5B62FE82BF", type: "item", item: { count: 1, id: "minecolonies:blockhutlumberjack" }, count: 1L }, { id: "3B35FECFE9E071C6", type: "item", item: { count: 1, id: "minecolonies:blockhutminer" }, count: 1L }]
+			rewards: [{ id: "06FB2F40E3CBDB72", type: "xp", xp: 200 }, { id: "84DF117BFC36E39B", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "7FAF341136AD899F"
+			title: "Guards"
+			icon: { count: 1, id: "minecolonies:blockhutguardtower" }
+			x: 4.0d
+			y: 1.0d
+			description: ["Nights are dangerous. Build at least 1 Guard Tower"]
+			dependencies: ["B4BA8794F1827D73"]
+			tasks: [{ id: "DE3150915B4E3DD0", type: "item", item: { count: 1, id: "minecolonies:blockhutguardtower" }, count: 1L }]
+			rewards: [{ id: "9E7BCA37D6CC24CC", type: "item", item: { count: 1, id: "minecraft:shield" } }, { id: "E6A7199ADA800A30", type: "xp", xp: 200 }, { id: "E058CD428106EEA4", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "99B9DBFF22B9576D"
+			title: "Central Storage"
+			icon: { count: 1, id: "minecolonies:blockhutwarehouse" }
+			x: 8.0d
+			y: 0.0d
+			description: ["A Warehouse and a Courier keep the kingdom running on its own"]
+			dependencies: ["462377D11A709C82", "93967044E7FF8CAD"]
+			tasks: [{ id: "73D2BFA8E82E5595", type: "item", item: { count: 1, id: "minecolonies:blockhutwarehouse" }, count: 1L }, { id: "93BB36113AE65FB1", type: "item", item: { count: 1, id: "minecolonies:blockhutdeliveryman" }, count: 1L }]
+			rewards: [{ id: "1B0324D17220EB4A", type: "xp", xp: 250 }, { id: "D2E3259E3D3EC177", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "4443AAEB8C057ADD"
+			title: "Town Hall Level 2"
+			icon: { count: 1, id: "minecolonies:blockhuttownhall" }
+			x: 10.0d
+			y: 0.0d
+			shape: "hexagon"
+			description: ["Upgrade your Town Hall to level 2, then press the checkmark", "The kingdom must grow alongside its technology: the next kingdom chapter opens once this quest is done"]
+			dependencies: ["99B9DBFF22B9576D", "7FAF341136AD899F"]
+			tasks: [{ id: "C520AED959DE1EDA", type: "checkmark" }]
+			rewards: [{ id: "F1B410CB56663A82", type: "xp_levels", xp_levels: 4 }, { id: "383F320855331352", type: "item", item: { count: 1, id: "numismatics:cog" } }, { id: "A157A3090B4EA7E6", type: "item", item: { count: 1, id: "numismatics:crown" } }, { id: "6056C90D24D412BA", type: "command", command: "puffish_skills points add {p} puffish_skills:mining 1", permission_level: 2, silent: true, feedback_message: "+1 Mining skill point" }]
+		}
+	]
+}

@@ -1,0 +1,193 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "act1_wanderer"
+	group: ""
+	icon: { count: 1, id: "minecraft:filled_map" }
+	id: "D0314E3940BA3055"
+	order_index: 0
+	quest_links: [ ]
+	subtitle: ["Find your feet, your race and your first dungeons"]
+	title: "Act 1: The Wanderer"
+	quests: [
+		{
+			id: "3AB709CBFC164331"
+			title: "Welcome to Dragonfall Kingdom"
+			icon: { count: 1, id: "minecraft:filled_map" }
+			x: 0.0d
+			y: 0.0d
+			shape: "gear"
+			description: ["Dragons rule the skies, the old kingdoms have fallen and monsters roam the land", "", "Your story is one of adventure: explore dungeons, other dimensions and beast lairs, and slay the bosses that rule them", "", "Building a kingdom is optional: the Kingdom side chapters (MineColonies, Create, space) reward you along the way", "", "Press the checkmark to begin", "{@pagebreak}", "&6&lBoss Guide&r", "", "Every boss quest has a &eBoss Guide&r on its second page: where the boss lives, how to start the fight, what to watch out for and what to bring. Turn the page with the arrow at the bottom", "", "&6&lFinding bosses&r", "&aExplorer's Compass&r (reward below): open it and type a structure name in the search box, for example \"yeti\" or \"sandworm\". It points to the nearest one", "&aNature's Compass&r (reward below): finds biomes, handy for dragon nests", "Act intro quests also give you locator items (Cataclysm Eyes, Soul Stars, a Void Lily). Throw an Eye like an Eye of Ender: it flies toward the boss and is not used up", "", "&6&lGeneral tips&r", "Many bosses do not heal if you walk away, so you can retreat, heal and come back. The guide warns you about the ones that do", "Optional bosses are marked in their guide. Skip them if a fight feels too hard and come back later with better gear"]
+			dependencies: []
+			tasks: [{ id: "C66E028F34AB2065", type: "checkmark" }]
+			rewards: [{ id: "EB0046D4611FA2E5", type: "item", item: { count: 16, id: "minecraft:bread" } }, { id: "6D946514E58D8D58", type: "xp", xp: 50 }, { id: "A9CA34D471B66953", type: "item", item: { count: 1, id: "explorerscompass:explorerscompass" } }, { id: "08EAC3D278F85D73", type: "item", item: { count: 1, id: "naturescompass:naturescompass" } }, { id: "D33C7E8124675EF6", type: "item", item: { count: 1, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "D1C9709537CF3309"
+			title: "Choose Your Race"
+			icon: { count: 1, id: "neoorigins:orb_of_origin" }
+			x: 2.0d
+			y: -2.0d
+			description: ["When you first join, Neo Origins asks you to pick a race (Origin) and a Class", "Each race has its own powers and weaknesses. Pick one that suits your play style, then press the checkmark", "You can change race later with an Orb of Origin"]
+			dependencies: ["3AB709CBFC164331"]
+			tasks: [{ id: "B2C6C290729A1D9B", type: "checkmark" }]
+			rewards: [{ id: "3CAC962EE94EA01C", type: "xp", xp: 100 }, { id: "17A482CC3DA28F7C", type: "item", item: { count: 1, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "75759F7F0F59ECD5"
+			title: "Choose Your Path"
+			icon: { count: 1, id: "minecraft:book" }
+			x: 4.0d
+			y: -3.0d
+			max_completable_dependents: 1
+			description: ["Every hero walks one path. Pick &lONE&r of the four paths above this quest: you get its starter kit and a skill point", "Your race and class from Neo Origins stay as they are. Any class can walk any path, so pick the play style you enjoy most", "&cOnce you complete one path, the other three are locked&r"]
+			dependencies: ["D1C9709537CF3309"]
+			tasks: [{ id: "922396AF34EA0623", type: "checkmark" }]
+			rewards: [{ id: "4861AEDD1EE22428", type: "xp", xp: 50 }]
+		}
+		{
+			id: "491AF859139F0A59"
+			title: "Path of the Warrior"
+			icon: { count: 1, id: "minecraft:iron_sword" }
+			x: 2.5d
+			y: -5.0d
+			description: ["Fight up close: sword, shield and heavy armor. Better Combat combos reward aggressive play", "Press the checkmark to walk this path"]
+			dependencies: ["75759F7F0F59ECD5"]
+			tasks: [{ id: "A5B331AFD3E976C0", type: "checkmark" }]
+			rewards: [{ id: "42202B5A8775102D", type: "item", item: { count: 1, id: "minecraft:iron_sword" } }, { id: "4BBBDEFB9A24AF00", type: "item", item: { count: 1, id: "minecraft:shield" } }, { id: "277611061116E589", type: "item", item: { count: 1, id: "minecraft:iron_helmet" } }, { id: "5B80ADE6A30D3A80", type: "item", item: { count: 1, id: "minecraft:iron_chestplate" } }, { id: "E2F63E082E43516F", type: "item", item: { count: 16, id: "minecraft:cooked_beef" } }, { id: "E1012BAA45248353", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "A90293721CADBDA6"
+			title: "Path of the Mage"
+			icon: { count: 1, id: "irons_spellbooks:copper_spell_book" }
+			x: 3.5d
+			y: -5.0d
+			description: ["Fight with spells: Iron's Spells 'n Spellbooks. Find scrolls in dungeons and inscribe them into your spell book at the Inscription Table", "Press the checkmark to walk this path"]
+			dependencies: ["75759F7F0F59ECD5"]
+			tasks: [{ id: "5BAF6B505A070979", type: "checkmark" }]
+			rewards: [{ id: "D3F059C24D7BA09F", type: "item", item: { count: 1, id: "irons_spellbooks:copper_spell_book" } }, { id: "8398B890CD1A2F59", type: "item", item: { count: 1, id: "irons_spellbooks:inscription_table" } }, { id: "623A12957F4134F6", type: "item", item: { count: 8, id: "irons_spellbooks:arcane_essence" } }, { id: "6A8D865DA104F530", type: "item", item: { count: 8, id: "minecraft:experience_bottle" } }, { id: "49E71967DCF2CA4D", type: "item", item: { count: 16, id: "minecraft:golden_carrot" } }, { id: "B77112BB83B35F40", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "DCC574BF46CF5630"
+			title: "Path of the Ranger"
+			icon: { count: 1, id: "minecraft:bow" }
+			x: 4.5d
+			y: -5.0d
+			description: ["Fight from range: bows and crossbows. Many bosses are much easier when you keep your distance", "Press the checkmark to walk this path"]
+			dependencies: ["75759F7F0F59ECD5"]
+			tasks: [{ id: "D8D069CBF963768A", type: "checkmark" }]
+			rewards: [{ id: "169434B94C9836E4", type: "item", item: { count: 1, id: "minecraft:bow" } }, { id: "80210417DB8128AD", type: "item", item: { count: 1, id: "minecraft:crossbow" } }, { id: "ABABB75115329772", type: "item", item: { count: 64, id: "minecraft:arrow" } }, { id: "1AA69472F75AD8E5", type: "item", item: { count: 1, id: "minecraft:leather_chestplate" } }, { id: "48DE8E343173D13C", type: "item", item: { count: 1, id: "minecraft:spyglass" } }, { id: "D234DA17BB4CF097", type: "item", item: { count: 16, id: "minecraft:cooked_chicken" } }, { id: "FD1C90538BF3E2B4", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "92F82190D4A9FD2F"
+			title: "Path of the Builder"
+			icon: { count: 1, id: "minecolonies:supplycampdeployer" }
+			x: 5.5d
+			y: -5.0d
+			description: ["Build first, fight later: start a colony right away and let your town supply your adventures", "Press the checkmark to walk this path"]
+			dependencies: ["75759F7F0F59ECD5"]
+			tasks: [{ id: "13F555B86E0FD556", type: "checkmark" }]
+			rewards: [{ id: "6FC37EBC5B7C40CA", type: "item", item: { count: 1, id: "minecolonies:supplycampdeployer" } }, { id: "EA89D62A33AD5789", type: "item", item: { count: 1, id: "minecraft:iron_pickaxe" } }, { id: "C85B6C844E2B9A46", type: "item", item: { count: 1, id: "minecraft:iron_axe" } }, { id: "40CD46E84685ACBD", type: "item", item: { count: 1, id: "farmersdelight:cooking_pot" } }, { id: "AE4ACC28F9CA3020", type: "item", item: { count: 16, id: "minecraft:bread" } }, { id: "031F0FBF78B4AC04", type: "command", command: "puffish_skills points add {p} puffish_skills:mining 1", permission_level: 2, silent: true, feedback_message: "+1 Mining skill point" }]
+		}
+		{
+			id: "EB04978EC8BD4A29"
+			title: "The Hunters' Guild"
+			icon: { count: 1, id: "minecraft:iron_sword" }
+			x: 2.0d
+			y: 0.0d
+			description: ["Better Combat lets you chain combos, and each weapon type has its own moves", "Epic Knights, Simply Swords and Iron's Spells give you the tools. Press the checkmark to join the guild", "{@pagebreak}", "&6&lAct 1 suggested order&r", "1. Mutant Zombie (easiest, but bring Flint and Steel)  2. Supreme Bonescaller  3. Ferrous Wroughtnaut", "&6&lGear&r", "Iron armor + a shield is enough. Epic Knights steel weapons are a nice upgrade"]
+			dependencies: ["3AB709CBFC164331"]
+			tasks: [{ id: "3023552D0ACF810B", type: "checkmark" }]
+			rewards: [{ id: "55089C985D11B7A5", type: "item", item: { count: 1, id: "minecraft:shield" } }, { id: "D9C0009E36DF1B47", type: "xp", xp: 100 }, { id: "CD0C19BED06271C0", type: "item", item: { count: 1, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "8B83A541DE778901"
+			title: "Explorer's Compass"
+			icon: { count: 1, id: "explorerscompass:explorerscompass" }
+			x: 2.0d
+			y: 2.0d
+			description: ["An Explorer's Compass points to any structure: YUNG's dungeons, When Dungeons Arise, Towns and Towers, Dungeons and Taverns...", "Nature's Compass does the same for biomes"]
+			dependencies: ["3AB709CBFC164331"]
+			tasks: [{ id: "2B09D67C7A3C5856", type: "item", item: { count: 1, id: "explorerscompass:explorerscompass" }, count: 1L }]
+			rewards: [{ id: "AACA9C2ED71AB1CD", type: "xp", xp: 150 }, { id: "3C4E99C0411F225C", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "7333DCBE7D049CC5"
+			title: "Night of Chaos"
+			icon: { count: 1, id: "minecraft:carved_pumpkin" }
+			x: 4.0d
+			y: -1.0d
+			description: ["Born in Chaos monsters hunt on dark nights. Defeat 10 Decaying Zombies"]
+			dependencies: ["EB04978EC8BD4A29"]
+			tasks: [{ id: "52A54974EA5B693A", type: "kill", entity: "born_in_chaos_v1:decaying_zombie", value: 10L }]
+			rewards: [{ id: "835272B4043D5169", type: "xp", xp: 200 }, { id: "B9E24162D338A821", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "0B04C895AF0F00BA"
+			title: "The Haunted Graveyard"
+			icon: { count: 1, id: "minecraft:skeleton_skull" }
+			x: 4.0d
+			y: 1.0d
+			description: ["The Graveyard: crypts and graveyards are full of ghouls. Defeat 5 Ghouls"]
+			dependencies: ["EB04978EC8BD4A29"]
+			tasks: [{ id: "29CC14293EE9B037", type: "kill", entity: "graveyard:ghoul", value: 5L }]
+			rewards: [{ id: "FC0D54C076387BE7", type: "xp", xp: 200 }, { id: "FDC44CEF70BF2666", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "052E7317C3D52D57"
+			title: "Into the Dungeon"
+			icon: { count: 1, id: "minecraft:spawner" }
+			x: 4.0d
+			y: 3.0d
+			description: ["Use your compass to find a dungeon (YUNG's Better Dungeons, When Dungeons Arise or Dungeons and Taverns)", "Clear it and loot the chests, then press the checkmark"]
+			dependencies: ["8B83A541DE778901"]
+			tasks: [{ id: "1227B29E3726CAE1", type: "checkmark" }]
+			rewards: [{ id: "6633EB0CB3B31AB5", type: "item", item: { count: 2, id: "minecraft:golden_apple" } }, { id: "F8C467D7AF85CBCF", type: "xp", xp: 300 }, { id: "6240BE03F7B8854C", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "010B4DE14E6F7518"
+			title: "The Bonescaller"
+			icon: { count: 1, id: "minecraft:bone" }
+			x: 6.0d
+			y: -1.0d
+			description: ["Defeat the Supreme Bonescaller", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rBorn in Chaos: it waits at the top of a dark tower. Born in Chaos mobs are also more common on dark nights", "&6&lFight: &rIt summons skeletons. Kill the summons near you, then rush the Bonescaller itself", "&6&lBring: &rIron armor, a shield, a bow and some food"]
+			dependencies: ["7333DCBE7D049CC5"]
+			tasks: [{ id: "C843DCAAB969709E", type: "kill", entity: "born_in_chaos_v1:supreme_bonescaller", value: 1L }]
+			rewards: [{ id: "A0271EE73A5B43A5", type: "xp_levels", xp_levels: 5 }, { id: "38F85D21ABF9545B", type: "item", item: { count: 1, id: "numismatics:cog" } }]
+		}
+		{
+			id: "E897477B5EAAF379"
+			title: "Something Bigger"
+			icon: { count: 1, id: "minecraft:rotten_flesh" }
+			x: 6.0d
+			y: 1.0d
+			description: ["Mutant Monsters: defeat a Mutant Zombie", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rMutant Zombies replace a small share of normal night spawns. Roam open ground at night", "&6&lFight: &rIt slams the ground: jump or step back when it raises its arms", "&cIt gets back up after \"dying\"!&r Set the body on fire (Flint and Steel) while it lies down to finish it for good", "&6&lBring: &rFlint and Steel, a shield, Smite on your sword helps (undead)"]
+			dependencies: ["0B04C895AF0F00BA"]
+			tasks: [{ id: "1D3A172CB6B56AE9", type: "kill", entity: "mutantmonsters:mutant_zombie", value: 1L }]
+			rewards: [{ id: "9656509344C3B018", type: "xp_levels", xp_levels: 5 }, { id: "0253F12E9E7E5F3A", type: "item", item: { count: 1, id: "numismatics:cog" } }]
+		}
+		{
+			id: "81313D86C16BF6A0"
+			title: "The Iron Knight Below"
+			icon: { count: 1, id: "mowziesmobs:wrought_axe" }
+			x: 6.0d
+			y: 3.0d
+			description: ["The Ferrous Wroughtnaut guards a secret underground chamber", "Defeat it and bring back the Wrought Axe", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rA hidden iron chamber deep underground. Explorer's Compass: search \"wrought\"", "&6&lFight: &r&cIt only takes damage from behind&r, right after it swings. Bait a swing, step to the side, run behind and hit", "Patience beats gear here: do not trade hits from the front", "&6&lBring: &rAny armor, a fast weapon. Reward: the unbreakable Wrought Axe and Helm"]
+			dependencies: ["052E7317C3D52D57"]
+			tasks: [{ id: "3ADDFD532C7AC8FD", type: "kill", entity: "mowziesmobs:ferrous_wroughtnaut", value: 1L }, { id: "2868333D7D910E2D", type: "item", item: { count: 1, id: "mowziesmobs:wrought_axe" }, count: 1L }]
+			rewards: [{ id: "2C7C1A5AF85DC729", type: "xp_levels", xp_levels: 5 }, { id: "16E24A0741E1D43C", type: "item", item: { count: 1, id: "numismatics:cog" } }]
+		}
+		{
+			id: "2E82D279D49093C6"
+			title: "A Name Among Heroes"
+			icon: { count: 1, id: "minecraft:golden_sword" }
+			x: 8.0d
+			y: 1.0d
+			shape: "hexagon"
+			description: ["The realm has started telling stories about you. Press the checkmark to continue your journey"]
+			dependencies: ["010B4DE14E6F7518", "E897477B5EAAF379", "81313D86C16BF6A0"]
+			tasks: [{ id: "5BEA2F55E6582C46", type: "checkmark" }]
+			rewards: [{ id: "BD46D547C681A879", type: "xp_levels", xp_levels: 5 }, { id: "60BB61FCBB520238", type: "item", item: { count: 1, id: "numismatics:cog" } }, { id: "CCAA8E047097E8DA", type: "item", item: { count: 1, id: "numismatics:crown" } }, { id: "562A6AAC6348C3F9", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 2", permission_level: 2, silent: true, feedback_message: "+2 Combat skill points" }, { id: "3413F6EE623F70BE", type: "command", command: "puffish_skills points add {p} puffish_skills:mining 1", permission_level: 2, silent: true, feedback_message: "+1 Mining skill point" }]
+		}
+	]
+}

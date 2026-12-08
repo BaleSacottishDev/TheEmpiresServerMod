@@ -1,0 +1,13 @@
+name = "FrogiLib"
+filename = "frogilib-1.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3c3a56e250af2d5f9a87637717ded79295705a9f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9460716
+project-id = 1543125

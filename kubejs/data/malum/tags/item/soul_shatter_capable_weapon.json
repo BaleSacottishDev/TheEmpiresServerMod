@@ -1,0 +1,9 @@
+{
+  "replace": true,
+  "values": [
+    {"id": "#malum:scythe", "required": false},
+    {"id": "#malum:staff", "required": false},
+    {"id": "discerning_the_eldritch:ymir", "required": false},
+    {"id": "discerning_the_eldritch:dream_reaver_ymir", "required": false}
+  ]
+}

@@ -1,0 +1,81 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "factions"
+	group: "D1C7157F1269A7DC"
+	icon: { count: 1, id: "mowziesmobs:umvuthana_mask_fury" }
+	id: "218C118490AA02AE"
+	order_index: 15
+	quest_links: [ ]
+	subtitle: ["Your race, your allies and your enemies in a fantasy sci-fi world"]
+	title: "Side Chapter: Races and Factions"
+	quests: [
+		{
+			id: "F4B96A82506E18EB"
+			title: "Traders of the Underground"
+			icon: { count: 1, id: "kobolds:kobold_iron_pickaxe" }
+			x: 2.0d
+			y: -2.0d
+			description: ["Kobolds live in caves beneath forests. They love Amethyst Shards and are happy to trade", "Find a Kobold Den and trade with them, then press the checkmark"]
+			dependencies: ["D1C9709537CF3309"]
+			tasks: [{ id: "31646EA279494BA7", type: "checkmark" }]
+			rewards: [{ id: "98D0BE34F93B47F1", type: "item", item: { count: 8, id: "minecraft:amethyst_shard" } }, { id: "9F8FF315B3143B10", type: "xp", xp: 200 }, { id: "4650A3E5B2B159F1", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "CD651671DEE5AC93"
+			title: "Village Allies"
+			icon: { count: 1, id: "minecraft:iron_sword" }
+			x: 2.0d
+			y: 0.0d
+			description: ["Villages are protected by guards (Guard Villagers). Defend a village from an attack, then press the checkmark"]
+			dependencies: ["D1C9709537CF3309"]
+			tasks: [{ id: "A33B6C9D26EBE08F", type: "checkmark" }]
+			rewards: [{ id: "274D232EB7FD097A", type: "xp", xp: 200 }, { id: "F3F3D6DB577B5384", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "0E4ADBF35EE39C9F"
+			title: "Shadow of the Illager Empire"
+			icon: { count: 1, id: "illagerinvasion:horn_of_sight" }
+			x: 4.0d
+			y: 0.0d
+			description: ["The Illagers (Illager Invasion) are the main enemy on land, with Firecallers, Necromancers and Sorcerers", "Defeat 5 Marauders"]
+			dependencies: ["CD651671DEE5AC93", "2E82D279D49093C6"]
+			tasks: [{ id: "F5C310B862215862", type: "kill", entity: "illagerinvasion:marauder", value: 5L }]
+			rewards: [{ id: "5BAE52228A45F756", type: "xp", xp: 300 }, { id: "F24BBC5F468608A4", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "098695A71AF54C4F"
+			title: "The Kingdom Army"
+			icon: { count: 1, id: "recruits:recruit_block" }
+			x: 6.0d
+			y: 0.0d
+			description: ["Villager Recruits: hire soldiers with emeralds, form armies and conquer territory", "Make a Recruit Block and hire at least 1 soldier"]
+			dependencies: ["0E4ADBF35EE39C9F", "1D882B6CD01005FE"]
+			tasks: [{ id: "9290242BF0156DBC", type: "item", item: { count: 1, id: "recruits:recruit_block" }, count: 1L }]
+			rewards: [{ id: "1A3097663DC21809", type: "item", item: { count: 16, id: "minecraft:emerald" } }, { id: "0BDD2A3A1D9ACA50", type: "xp", xp: 300 }, { id: "85476F0D779B3A27", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "ADFD3AA613CE282C"
+			title: "The Illager Archmage"
+			icon: { count: 1, id: "illagerinvasion:hallowed_gem" }
+			x: 8.0d
+			y: 0.0d
+			description: ["Defeat the Invoker, leader of the Illager mages"]
+			dependencies: ["098695A71AF54C4F"]
+			tasks: [{ id: "A238F8F26AF9A582", type: "kill", entity: "illagerinvasion:invoker", value: 1L }]
+			rewards: [{ id: "E49521C5B4CE652E", type: "xp_levels", xp_levels: 10 }, { id: "4651F196EB8055AD", type: "item", item: { count: 2, id: "numismatics:cog" } }]
+		}
+		{
+			id: "A0939810B7CD546F"
+			title: "Secret of the Star Folk"
+			icon: { count: 1, id: "creatingspace:moon_regolith" }
+			x: 10.0d
+			y: 0.0d
+			shape: "hexagon"
+			description: ["Legend says the dragons fell from the stars, and that Dragonsteel is metal from a meteorite", "Now that you have conquered the dragons, the truth is close. Press the checkmark to close the legend"]
+			dependencies: ["ADFD3AA613CE282C", "FB51DD751CAA8B72"]
+			tasks: [{ id: "D8BA831AF7252F0B", type: "checkmark" }]
+			rewards: [{ id: "AC2D236ED4BD7DEF", type: "xp_levels", xp_levels: 20 }, { id: "AED45443B5787F76", type: "item", item: { count: 4, id: "numismatics:cog" } }]
+		}
+	]
+}

@@ -1,0 +1,126 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "era2_cogs"
+	group: "677703DE3AC0BD9E"
+	icon: { count: 1, id: "create:cogwheel" }
+	id: "CA0D08A347FF4E37"
+	order_index: 7
+	quest_links: [ ]
+	subtitle: ["Your first Create machines"]
+	title: "Kingdom 2: The Age of Cogs (Optional)"
+	quests: [
+		{
+			id: "7AB1A7B9D98D8745"
+			title: "Andesite Alloy"
+			icon: { count: 1, id: "create:andesite_alloy" }
+			x: 0.0d
+			y: 0.0d
+			shape: "gear"
+			description: ["The basic material for everything in Create"]
+			dependencies: ["4443AAEB8C057ADD"]
+			tasks: [{ id: "F1F928C0A01301FE", type: "item", item: { count: 1, id: "create:andesite_alloy" }, count: 16L }]
+			rewards: [{ id: "FEB924B91062C08E", type: "xp", xp: 100 }, { id: "629008E8574D89A3", type: "item", item: { count: 1, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "772D96384B8D2F85"
+			title: "Power from the River"
+			icon: { count: 1, id: "create:water_wheel" }
+			x: 2.0d
+			y: 0.0d
+			description: ["A water wheel or windmill is your first rotational power"]
+			dependencies: ["7AB1A7B9D98D8745"]
+			tasks: [{ id: "BA2850B144A5DEF2", type: "item", item: { count: 1, id: "create:water_wheel" }, count: 1L }]
+			rewards: [{ id: "1A1C9FCC8BDDFEE3", type: "item", item: { count: 16, id: "create:shaft" } }, { id: "17E7C1369C274CF4", type: "xp", xp: 100 }, { id: "60C26A40025372F2", type: "item", item: { count: 1, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "37DF02855689D3C1"
+			title: "Mechanical Press"
+			icon: { count: 1, id: "create:mechanical_press" }
+			x: 4.0d
+			y: -1.0d
+			description: ["Used to make iron sheets"]
+			dependencies: ["772D96384B8D2F85"]
+			tasks: [{ id: "1FFAF0F71B5BB979", type: "item", item: { count: 1, id: "create:mechanical_press" }, count: 1L }, { id: "BB16E6088B5BE2E6", type: "item", item: { count: 1, id: "create:iron_sheet" }, count: 8L }]
+			rewards: [{ id: "64AB703DE0E72999", type: "xp", xp: 150 }, { id: "FE608DD29F8E5743", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "745F236C844626C4"
+			title: "Mixer"
+			icon: { count: 1, id: "create:mechanical_mixer" }
+			x: 4.0d
+			y: 1.0d
+			description: ["Mixer + Basin mix all kinds of recipes, including the magic recipes of the next era"]
+			dependencies: ["772D96384B8D2F85"]
+			tasks: [{ id: "D82F27244A3DC18D", type: "item", item: { count: 1, id: "create:mechanical_mixer" }, count: 1L }, { id: "568CE34C12F2B62A", type: "item", item: { count: 1, id: "create:basin" }, count: 1L }]
+			rewards: [{ id: "DB9DC689B7CA3F57", type: "xp", xp: 150 }, { id: "474A19F700261060", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "93C96444003B0796"
+			title: "Millstone"
+			icon: { count: 1, id: "create:millstone" }
+			x: 2.0d
+			y: 2.0d
+			description: ["Grinds ores and plants"]
+			dependencies: ["772D96384B8D2F85"]
+			tasks: [{ id: "71DDFD81516DFA5C", type: "item", item: { count: 1, id: "create:millstone" }, count: 1L }]
+			rewards: [{ id: "A0FC4006DAABFA4B", type: "xp", xp: 100 }, { id: "C0E4A06CDB0240B4", type: "item", item: { count: 1, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "10DD2F808569245A"
+			title: "Conveyor Belts"
+			icon: { count: 1, id: "create:belt_connector" }
+			x: 6.0d
+			y: -1.0d
+			description: ["Your first logistics system"]
+			dependencies: ["37DF02855689D3C1"]
+			tasks: [{ id: "55BD32902E820525", type: "item", item: { count: 1, id: "create:belt_connector" }, count: 8L }]
+			rewards: [{ id: "C2C22BADD8D3898A", type: "xp", xp: 100 }, { id: "4C4106F8E05F2B53", type: "item", item: { count: 1, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "FFF6C0AF42CDACFC"
+			title: "Blaze Burner"
+			icon: { count: 1, id: "create:blaze_burner" }
+			x: 6.0d
+			y: 1.0d
+			description: ["Heats up a Basin"]
+			dependencies: ["745F236C844626C4"]
+			tasks: [{ id: "EFA34A9739664109", type: "item", item: { count: 1, id: "create:blaze_burner" }, count: 1L }]
+			rewards: [{ id: "B6891FEF47E4BD5D", type: "xp", xp: 200 }, { id: "B2BED938B153C5C0", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "0744BC7766A0E9E9"
+			title: "Masons and Machines"
+			icon: { count: 1, id: "minecolonies:blockhutstonemason" }
+			x: 8.0d
+			y: -1.0d
+			description: ["A Stonemason and a Sawmill"]
+			dependencies: ["10DD2F808569245A"]
+			tasks: [{ id: "AAF290319F3BEE53", type: "item", item: { count: 1, id: "minecolonies:blockhutstonemason" }, count: 1L }, { id: "EE72EC02A9534450", type: "item", item: { count: 1, id: "minecolonies:blockhutsawmill" }, count: 1L }]
+			rewards: [{ id: "468052121DF74A07", type: "xp", xp: 200 }, { id: "CAA687F78C4FDC9A", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "8A2E1EAF6D053D6A"
+			title: "A Stockpile of Cogs"
+			icon: { count: 1, id: "create:cogwheel" }
+			x: 8.0d
+			y: 1.0d
+			description: ["Stock up on cogwheels for your first factory"]
+			dependencies: ["10DD2F808569245A", "FFF6C0AF42CDACFC"]
+			tasks: [{ id: "43003C0AF09656EF", type: "item", item: { count: 1, id: "create:cogwheel" }, count: 32L }, { id: "A23CDD74DE72C8ED", type: "item", item: { count: 1, id: "create:large_cogwheel" }, count: 16L }]
+			rewards: [{ id: "15D86A053990D83B", type: "xp_levels", xp_levels: 3 }, { id: "923E106A19A949B1", type: "item", item: { count: 1, id: "numismatics:cog" } }]
+		}
+		{
+			id: "C9B4C6C0AE961F54"
+			title: "Town Hall Level 3"
+			icon: { count: 1, id: "minecolonies:blockhuttownhall" }
+			x: 10.0d
+			y: 0.0d
+			shape: "hexagon"
+			description: ["Upgrade your Town Hall to level 3, then press the checkmark", "The kingdom must grow alongside its technology: the next kingdom chapter opens once this quest is done"]
+			dependencies: ["8A2E1EAF6D053D6A", "0744BC7766A0E9E9"]
+			tasks: [{ id: "4A0B081FF0CEDB75", type: "checkmark" }]
+			rewards: [{ id: "605E8D4EA97EF8DE", type: "xp_levels", xp_levels: 6 }, { id: "A86EED64ACE709DA", type: "item", item: { count: 1, id: "numismatics:cog" } }, { id: "24DFD89016685345", type: "item", item: { count: 1, id: "numismatics:crown" } }, { id: "AD8A119C1C4A6CDA", type: "command", command: "puffish_skills points add {p} puffish_skills:mining 1", permission_level: 2, silent: true, feedback_message: "+1 Mining skill point" }]
+		}
+	]
+}

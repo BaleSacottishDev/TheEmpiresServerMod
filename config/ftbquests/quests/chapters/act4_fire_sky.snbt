@@ -1,0 +1,170 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "act4_fire_sky"
+	group: ""
+	icon: { count: 1, id: "minecraft:glowstone" }
+	id: "896AACF808585A26"
+	order_index: 3
+	quest_links: [ ]
+	subtitle: ["The Aether above, the Nether below"]
+	title: "Act 4: Fire and Sky"
+	quests: [
+		{
+			id: "6718C50D714FD9A4"
+			title: "Two Worlds"
+			icon: { count: 1, id: "minecraft:flint_and_steel" }
+			x: 0.0d
+			y: 0.0d
+			shape: "gear"
+			description: ["Light a Nether portal, then build an Aether portal (a Glowstone frame lit with a water bucket)", "{@pagebreak}", "&6&lAct 4: Boss Guide&r", "&eNeeded for the act:&r the Sun Spirit (after the Slider and Valkyrie Queen), Ignis (after the Netherite Monstrosity and the Gauntlet) and Ashlord (after Helvar)", "&7Optional:&r the Eye of the Storm, the Wildfire and the Wither (but kill the Wither once: the Harbinger in Act 6 needs a Nether Star)", "", "&6&lSuggested order&r", "Aether: Slider, Valkyrie Queen, Sun Spirit. Nether: Helvar, Netherite Monstrosity, Gauntlet, Ignis. Ashlord last", "", "&6&lGear&r", "Netherite or Aether armor (Zanite/Gravitite), a pickaxe for the Slider, lots of Fire Resistance potions, golden apples", "", "&6&lLocators&r", "Reward: an Eye of Flame (Ignis) and an Eye of Monstrous (Netherite Monstrosity). The Explorer's Compass also works in the Nether and the Aether"]
+			dependencies: ["9B53E2983150677D"]
+			tasks: [{ id: "B87E3651C89A0396", type: "checkmark" }]
+			rewards: [{ id: "D7973635B54A68A6", type: "xp", xp: 200 }, { id: "DC68F960DF3B75A5", type: "item", item: { count: 1, id: "cataclysm:flame_eye" } }, { id: "51B9A1C949988400", type: "item", item: { count: 1, id: "cataclysm:monstrous_eye" } }, { id: "22A4485125198B59", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "92C757D8E350D5AA"
+			title: "The Aether"
+			icon: { count: 1, id: "minecraft:glowstone" }
+			x: 2.0d
+			y: -3.0d
+			description: ["Enter the Aether, a paradise of floating islands", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lStart: &rPortal: a Glowstone frame (like a Nether portal) in the Overworld, then pour a Water Bucket inside"]
+			dependencies: ["6718C50D714FD9A4"]
+			tasks: [{ id: "246A8EB61E21986B", type: "dimension", dimension: "aether:the_aether" }]
+			rewards: [{ id: "775D6AC3C9871611", type: "xp", xp: 300 }, { id: "01FC322A3A62544C", type: "item", item: { count: 3, id: "numismatics:bevel" } }]
+		}
+		{
+			id: "C9DA72FEC3FDDBD8"
+			title: "The Slider"
+			icon: { count: 1, id: "minecraft:stone" }
+			x: 4.0d
+			y: -4.0d
+			description: ["Clear the Bronze Dungeon and defeat the Slider", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rBronze Dungeon hidden inside Aether hills", "&6&lFight: &r&cOnly pickaxes hurt it.&r Step aside when it slides, then hit it while it is still. You must be inside the room", "&6&lBring: &rA good pickaxe (Zanite or diamond), Aether armor"]
+			dependencies: ["92C757D8E350D5AA"]
+			tasks: [{ id: "F4D65039D37B41D7", type: "kill", entity: "aether:slider", value: 1L }]
+			rewards: [{ id: "8BF5245DE4D7E694", type: "xp_levels", xp_levels: 8 }, { id: "A53D25B3A3543DA2", type: "item", item: { count: 1, id: "numismatics:cog" } }]
+		}
+		{
+			id: "E13D6BCA93047A24"
+			title: "The Valkyrie Queen"
+			icon: { count: 1, id: "minecraft:golden_helmet" }
+			x: 6.0d
+			y: -4.0d
+			description: ["Clear the Silver Dungeon and defeat the Valkyrie Queen", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rSilver Dungeon on a large Aether cloud island", "&6&lStart: &rKill Valkyries in the dungeon for 10 Victory Medals, then talk to the Queen", "&6&lFight: &rHard-hitting melee: full Zanite armor or better and healing", "&6&lBring: &rZanite or diamond armor, healing, a strong sword"]
+			dependencies: ["C9DA72FEC3FDDBD8"]
+			tasks: [{ id: "4824B4B1D9EDF830", type: "kill", entity: "aether:valkyrie_queen", value: 1L }]
+			rewards: [{ id: "A4877D3A4FEAE99B", type: "xp_levels", xp_levels: 10 }, { id: "417C971D313FBC64", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "F1931DC508B5BAEE", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "F9050359B39FE77B"
+			title: "The Sun Spirit"
+			icon: { count: 1, id: "minecraft:sunflower" }
+			x: 8.0d
+			y: -4.0d
+			description: ["Clear the Gold Dungeon and defeat the Sun Spirit", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rGold Dungeon on a floating island (use the Silver Key loot route)", "&6&lFight: &r&cNormal hits do nothing.&r Hit one of its Ice Crystals back at it: it freezes for a few seconds, then attack it. Each freeze spawns a Fire Minion", "&6&lBring: &rFire Resistance potions, Gravitite or Zanite armor"]
+			dependencies: ["E13D6BCA93047A24"]
+			tasks: [{ id: "313A644110A0FE6E", type: "kill", entity: "aether:sun_spirit", value: 1L }]
+			rewards: [{ id: "C39DC542AA87C09B", type: "xp_levels", xp_levels: 15 }, { id: "F7C5BD4E9656EB3E", type: "item", item: { count: 3, id: "numismatics:cog" } }, { id: "66899BAF31F1D537", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "C15A9E36554A44CF"
+			title: "Eye of the Storm"
+			icon: { count: 1, id: "minecraft:breeze_rod" }
+			x: 4.0d
+			y: -2.0d
+			description: ["Deep Aether: defeat the Eye of the Storm", "{@pagebreak}", "&6&lBoss Guide&r", "&7Optional&r", "&6&lWhere: &rDeep Aether Brass Dungeon, up in Storm Cloud areas of the Aether", "&6&lFight: &rA flying storm made of segments. Strong winds push you: fight on solid ground and attack the eye", "&6&lBring: &rSlow Falling or Feather Falling, a bow"]
+			dependencies: ["92C757D8E350D5AA"]
+			tasks: [{ id: "48B4382890B21174", type: "kill", entity: "deep_aether:eots_controller", value: 1L }]
+			rewards: [{ id: "EE2B2BEB9A31231E", type: "xp_levels", xp_levels: 10 }, { id: "DB6A5D723D00A057", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "453E15F9D3292C1D", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "2B88553CBD0A66AD"
+			title: "The Netherite Monstrosity"
+			icon: { count: 1, id: "minecraft:netherite_ingot" }
+			x: 2.0d
+			y: 1.0d
+			description: ["Defeat the Netherite Monstrosity in the Soul Black Smith", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rSoul Forge (blackstone) in the Nether. &aThrow the Eye of Monstrous (quest reward of \"Two Worlds\")&r", "&6&lStart: &rIt sleeps in a lava alcove and wakes when you get close", "&6&lFight: &r600 HP. It heals by draining nearby lava: drag it away from lava. At low HP it goes berserk", "&6&lBring: &rFire Resistance potions (lots), diamond or netherite armor"]
+			dependencies: ["6718C50D714FD9A4"]
+			tasks: [{ id: "2E669169EF220EE0", type: "kill", entity: "cataclysm:netherite_monstrosity", value: 1L }]
+			rewards: [{ id: "227F6FB51C419FF2", type: "xp_levels", xp_levels: 10 }, { id: "B2E6194EDAA15A80", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "47027171F24A7824", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "8E61DBC06EF383A2"
+			title: "Helvar, the Underworld Knight"
+			icon: { count: 1, id: "minecraft:netherite_sword" }
+			x: 2.0d
+			y: 3.0d
+			description: ["Bosses'Rise: the knight of the underworld waits in his fortress", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rBosses'Rise Underworld Arena in Nether Wastes or Soul Sand Valley. Explorer's Compass (works in the Nether): search \"underworld\"", "&6&lStart: &rWalk into the arena: a cutscene starts and clears the other mobs, then it is just you and him", "&6&lBring: &rNetherite or diamond armor, Fire Resistance, healing"]
+			dependencies: ["6718C50D714FD9A4"]
+			tasks: [{ id: "E358E20A6C33E359", type: "kill", entity: "block_factorys_bosses:underworld_knight", value: 1L }]
+			rewards: [{ id: "120DBDBACEB25338", type: "xp_levels", xp_levels: 10 }, { id: "E00052A90058C7D3", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "90BFEDB07AE167B7", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "7DE890CFC210ADDB"
+			title: "Ashlord, the Infernal Dragon"
+			icon: { count: 1, id: "minecraft:fire_charge" }
+			x: 4.0d
+			y: 3.0d
+			description: ["Bosses'Rise: a dragon of ash and fire. Practice for the real dragon hunt", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rBosses'Rise Dragon Tower in the Overworld (plains, jungles, swamps, savannas, windswept hills). Explorer's Compass: search \"dragon_tower\"", "&6&lStart: &rClimb the tower (guards on the way) and step near the spawner at the top. &cA wall seals you in&r, so stock up before the top", "&6&lFight: &r250 HP, 15 armor. Fire attacks: Fire Resistance is a must", "&6&lBring: &rFire Resistance, golden apples, a bow, good armor"]
+			dependencies: ["8E61DBC06EF383A2"]
+			tasks: [{ id: "C2D5DEFBA11498C5", type: "kill", entity: "block_factorys_bosses:infernal_dragon", value: 1L }]
+			rewards: [{ id: "6F25F9A68C0ECAE5", type: "xp_levels", xp_levels: 15 }, { id: "2760C51790FA2B6A", type: "item", item: { count: 3, id: "numismatics:cog" } }, { id: "4155C3231CA0403D", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "DA4BC12F54B4CC03"
+			title: "Gauntlet"
+			icon: { count: 1, id: "bosses_of_mass_destruction:blazing_eye" }
+			x: 4.0d
+			y: 1.0d
+			description: ["A giant gauntlet of the Nether. Defeat it and collect its Blazing Eye", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rSealed arena deep in the Nether (Y 15-40), often under the lava sea. Dig in around Y 20", "&6&lStart: &rBreak the Ancient Carved Blackstone on the pillar in the middle", "&6&lFight: &r&cOnly the eye in its palm takes damage&r, and it closes when it punches. It heals fully in under a minute, so do not leave mid-fight", "&6&lBring: &rGood armor, Fire Resistance, a bow for the eye"]
+			dependencies: ["2B88553CBD0A66AD"]
+			tasks: [{ id: "7467DEA9B13092C5", type: "kill", entity: "bosses_of_mass_destruction:gauntlet", value: 1L }, { id: "5759AE50604BF5F2", type: "item", item: { count: 1, id: "bosses_of_mass_destruction:blazing_eye" }, count: 1L }]
+			rewards: [{ id: "96E001D69B87E731", type: "xp_levels", xp_levels: 10 }, { id: "D880D6B659820D40", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "A25F96124054D127", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "1753F379A445F45A"
+			title: "Ignis, the Flame Knight"
+			icon: { count: 1, id: "cataclysm:ignitium_ingot" }
+			x: 6.0d
+			y: 1.0d
+			description: ["Defeat Ignis and bring back an Ignitium Ingot", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rBurning Arena in Nether Wastes. &aThrow the Eye of Flame (quest reward of \"Two Worlds\")&r", "&6&lFight: &rHis shield blocks hits from the front: &areflect his blue Abyss Fireballs back at him 3 times&r (hit them with a sword) to break it. His hits burn away armor, so do not stand and trade", "&6&lBring: &rFire Resistance, a shield, netherite armor, golden apples"]
+			dependencies: ["DA4BC12F54B4CC03"]
+			tasks: [{ id: "E5D80CC3A6CE4F36", type: "kill", entity: "cataclysm:ignis", value: 1L }, { id: "2E69AAADE3D1C9F0", type: "item", item: { count: 1, id: "cataclysm:ignitium_ingot" }, count: 1L }]
+			rewards: [{ id: "DBA66748E68D6009", type: "xp_levels", xp_levels: 15 }, { id: "62C5554D4CDC3A7E", type: "item", item: { count: 3, id: "numismatics:cog" } }, { id: "945074A2D411778B", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "AB95B18A89743C6D"
+			title: "The Wither"
+			icon: { count: 1, id: "minecraft:nether_star" }
+			x: 4.0d
+			y: 5.0d
+			description: ["Summon and defeat the Wither", "{@pagebreak}", "&6&lBoss Guide&r", "&7Optional here, but the Harbinger in Act 6 needs a Nether Star to wake up, so it is worth doing&r", "&6&lFight: &rSummon it underground in a tight tunnel so it cannot fly around. Smite works well", "&6&lBring: &rMilk for Wither effect, Smite V sword, healing"]
+			dependencies: ["2B88553CBD0A66AD"]
+			tasks: [{ id: "B2004F30808345F9", type: "kill", entity: "minecraft:wither", value: 1L }]
+			rewards: [{ id: "5A6F320E1C839413", type: "xp_levels", xp_levels: 15 }, { id: "1212DDF193939B8C", type: "item", item: { count: 3, id: "numismatics:cog" } }, { id: "591E8F66287A538D", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+		}
+		{
+			id: "6D3E039122B14DA0"
+			title: "Wildfire"
+			icon: { count: 1, id: "minecraft:blaze_powder" }
+			x: 2.0d
+			y: 5.0d
+			description: ["Friends&Foes: the Wildfire leads the blazes of the bastions", "{@pagebreak}", "&6&lBoss Guide&r", "&7Optional and fairly easy&r", "&6&lWhere: &rIn the Nether, inside Bastion Remnants", "&6&lFight: &rBreak the blaze shields that circle it, then hit the Wildfire itself", "&6&lBring: &rFire Resistance potions, snowballs or a bow"]
+			dependencies: ["6718C50D714FD9A4"]
+			tasks: [{ id: "82CBF0712843332D", type: "kill", entity: "friendsandfoes:wildfire", value: 1L }]
+			rewards: [{ id: "9E7E794D630E69BC", type: "xp_levels", xp_levels: 5 }, { id: "EE20BFD0B1616014", type: "item", item: { count: 1, id: "numismatics:cog" } }]
+		}
+		{
+			id: "B90779FD8B55AFD7"
+			title: "Between Heaven and Hell"
+			icon: { count: 1, id: "minecraft:beacon" }
+			x: 10.0d
+			y: 0.0d
+			shape: "hexagon"
+			description: ["Defeat the Sun Spirit, Ignis and Ashlord"]
+			dependencies: ["F9050359B39FE77B", "1753F379A445F45A", "7DE890CFC210ADDB"]
+			tasks: [{ id: "83FC24B584723DBB", type: "checkmark" }]
+			rewards: [{ id: "0E2799CB06976E71", type: "xp_levels", xp_levels: 15 }, { id: "264876E1963533A9", type: "item", item: { count: 3, id: "numismatics:cog" } }, { id: "E63B7C5B781D34E6", type: "item", item: { count: 1, id: "numismatics:crown" } }, { id: "EE17FC9B7982E961", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 2", permission_level: 2, silent: true, feedback_message: "+2 Combat skill points" }, { id: "2DA1441131927995", type: "command", command: "puffish_skills points add {p} puffish_skills:mining 1", permission_level: 2, silent: true, feedback_message: "+1 Mining skill point" }]
+		}
+	]
+}
