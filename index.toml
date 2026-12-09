@@ -102,7 +102,7 @@ hash = "d64c0c205e6c81bf2f10f22366bbbe35e0822d2cdec25dc0ce70a16cb52148ce"
 
 [[files]]
 file = "kubejs/client_scripts/dragonfall_hud.js"
-hash = "fda6ca372f63a138f0b59270f298281fa1f4803c96fd0dd8b9cc0349bf034b3d"
+hash = "0ba5347d4e08aedec99b4625c60f6863e17e73afc363f3554ec4d687109e7637"
 
 [[files]]
 file = "kubejs/data/copycats/physics_block_properties/copycat_catwalk.json"

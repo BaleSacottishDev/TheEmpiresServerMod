@@ -57,7 +57,7 @@ function dfHudSeason(level) {
     }
   }
   if (String(level.dimension().location()) != 'minecraft:overworld') return null
-  const sub = String(dfHudSeasons.getSeasonState(level).getSubSeason().name())  // e.g. EARLY_SPRING
+  const sub = String(dfHudSeasons.getSeasonState(level).getSubSeason())  // enum toString, e.g. EARLY_SPRING
   const words = sub.toLowerCase().split('_')
   const season = words[words.length - 1]
   const text = words.map(w => w.charAt(0).toUpperCase() + w.substring(1)).join(' ')
@@ -113,14 +113,14 @@ function dfHudBuild() {
     }
     if (DF_HUD.showSeason) {
       var season = null
-      try { season = dfHudSeason(level) } catch (e) { season = null }
+      try { season = dfHudSeason(level) } catch (e) { season = null; dfHudWarnOnce('season', e) }
       if (season) line.push(dfHudSeg((line.length ? '  ' : '') + season[0], season[1]))
     }
     if (line.length) lines.push(line)
   }
   if (DF_HUD.showAct) {
     var act = null
-    try { act = dfHudAct() } catch (e) { act = null }
+    try { act = dfHudAct() } catch (e) { act = null; dfHudWarnOnce('act', e) }
     if (act) {
       var line = [dfHudSeg(act[0], DF_HUD.colors.act)]
       if (DF_HUD.showActProgress && act[2] > 0) line.push(dfHudSeg('  ' + act[1] + '/' + act[2], DF_HUD.colors.progress))
@@ -162,6 +162,13 @@ function dfHudDraw(event) {
     dfHudLogged = true
     console.info('[Dragonfall] HUD ok: ' + dfHudLines.map(l => l.map(s => s[0]).join('')).join(' | '))
   }
+}
+
+let dfHudWarned = {}
+function dfHudWarnOnce(what, e) {
+  if (dfHudWarned[what]) return
+  dfHudWarned[what] = true
+  console.warn(`[Dragonfall] HUD ${what} line skipped: ${e}`)
 }
 
 function dfHudFail(where, e) {
