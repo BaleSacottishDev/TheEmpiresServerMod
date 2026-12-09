@@ -93,6 +93,10 @@ file = "config/neoorigins/content.toml"
 hash = "dd4728aa3d3ab93a3f10f542516ae2cef40a24cbe7e75600b9ef16477df06bd6"
 
 [[files]]
+file = "config/xaerohud.txt"
+hash = "c65a854f97e040be431aa46c354402b18595f6e38a6d07524ff384ef28200608"
+
+[[files]]
 file = "defaultconfigs/neoorigins/content.toml"
 hash = "dd4728aa3d3ab93a3f10f542516ae2cef40a24cbe7e75600b9ef16477df06bd6"
 
