@@ -25,8 +25,10 @@ const DF_HUD = {
 const $DfHudRenderEvent = Java.loadClass('net.neoforged.neoforge.client.event.RenderGuiEvent$Post')
 
 let dfHudLines = []          // [[[text, color], ...], ...]: one entry per line, segments drawn left to right
-// Text stays a plain JS string: passing a Component made Rhino's pick between GuiGraphics.drawString(Font, String,
-// float, float, int, boolean) and drawString(Font, Component, int, int, int, boolean) ambiguous (client test, v0.10.9).
+// KubeJS turns a JS string or a Component into either type, so a plain g.drawString(...) call is ambiguous between
+// drawString(Font, String, float, float, int, boolean) and drawString(Font, Component, int, int, int, boolean)
+// (client smoke test, v0.10.9). Rhino lets a script name the exact overload by its signature:
+const DF_HUD_DRAW = 'drawString(net.minecraft.client.gui.Font,java.lang.String,float,float,int,boolean)'
 let dfHudTicks = 0
 let dfHudErrors = 0
 let dfHudLogged = false
@@ -152,7 +154,7 @@ function dfHudDraw(event) {
     var x = right ? x0 + width - widths[i] : x0
     var y = y0 + i * lineH
     line.forEach(seg => {
-      g.drawString(font, seg[0], x, y, seg[1], DF_HUD.shadow)
+      g[DF_HUD_DRAW](font, seg[0], x, y, seg[1], DF_HUD.shadow)
       x += font.width(seg[0])
     })
   })
