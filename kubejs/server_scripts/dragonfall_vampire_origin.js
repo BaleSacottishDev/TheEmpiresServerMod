@@ -18,27 +18,36 @@ ServerEvents.loaded(event => {
   if (DF_NeoOriginsAPI) console.info('[Dragonfall] vampire origin guard loaded')
 })
 
+// Rhino reports const/let declared directly inside a try block as "redeclaration of var" on the second call,
+// so the try body lives in its own function (same fix as dragonfall_coins.js). Returns true if a race was cleared.
+function dfClearNeoVampire(player) {
+  const origins = DF_NeoOriginsAPI.getOrigins(player)
+  let cleared = false
+  origins.entrySet().forEach(entry => {
+    if (String(entry.getValue()) === DF_NEO_VAMPIRE) {
+      DF_NeoOriginsAPI.clearOrigin(player, entry.getKey())
+      cleared = true
+    }
+  })
+  return cleared
+}
+
 function dfMoveOffNeoVampire(player) {
   if (!DF_NeoOriginsAPI || dfVampireOriginFailed) return
+  let cleared = false
   try {
-    const origins = DF_NeoOriginsAPI.getOrigins(player)
-    let cleared = false
-    origins.entrySet().forEach(entry => {
-      if (String(entry.getValue()) === DF_NEO_VAMPIRE) {
-        DF_NeoOriginsAPI.clearOrigin(player, entry.getKey())
-        cleared = true
-      }
-    })
-    if (!cleared) return
-    player.give('neoorigins:orb_of_origin')
-    player.tell(Text.gold('[Dragonfall] ').append(Text.white(
-      'The Neo Origins Vampire race is gone from this world: vampires now come only from Vampirism. ' +
-      'Use the Orb of Origin you just got to pick a new race. To become a vampire, see the side chapter "Bloodline of the Night".')))
-    console.info(`[Dragonfall] moved ${player.username} off the Neo Origins Vampire race`)
+    cleared = dfClearNeoVampire(player)
   } catch (e) {
     dfVampireOriginFailed = true // log once instead of every check
     console.error(`[Dragonfall] vampire origin guard FAILED: ${e}`)
+    return
   }
+  if (!cleared) return
+  player.give('neoorigins:orb_of_origin')
+  player.tell(Text.gold('[Dragonfall] ').append(Text.white(
+    'The Neo Origins Vampire race is gone from this world: vampires now come only from Vampirism. ' +
+    'Use the Orb of Origin you just got to pick a new race. To become a vampire, see the side chapter "Bloodline of the Night".')))
+  console.info(`[Dragonfall] moved ${player.username} off the Neo Origins Vampire race`)
 }
 
 PlayerEvents.loggedIn(event => dfMoveOffNeoVampire(event.player))

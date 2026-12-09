@@ -434,7 +434,7 @@ hash = "fd2cb71e1bfd169855a005f4c173399bcf60b3760d2edcef45fbd00b9be41eb6"
 
 [[files]]
 file = "kubejs/server_scripts/dragonfall_vampire_origin.js"
-hash = "070d7f5432ed4b3a07d8a1c2446066177dafae1a254a7e1e5cc4ce3676227b3b"
+hash = "b8cb950434eedc8cc9a44a2d00586c1c5e3ee472bcaefe7947e10f70b2afd140"
 
 [[files]]
 file = "kubejs/server_scripts/dragonfall_vampire_survive.js"
