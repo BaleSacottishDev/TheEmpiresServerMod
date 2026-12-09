@@ -97,6 +97,14 @@ file = "defaultconfigs/neoorigins/content.toml"
 hash = "dd4728aa3d3ab93a3f10f542516ae2cef40a24cbe7e75600b9ef16477df06bd6"
 
 [[files]]
+file = "kubejs/client_scripts/dragonfall_acts.js"
+hash = "d64c0c205e6c81bf2f10f22366bbbe35e0822d2cdec25dc0ce70a16cb52148ce"
+
+[[files]]
+file = "kubejs/client_scripts/dragonfall_hud.js"
+hash = "938002f54c719439a6d4614ebbe0320e76d72868ee115f0f454adb6df824d72d"
+
+[[files]]
 file = "kubejs/data/copycats/physics_block_properties/copycat_catwalk.json"
 hash = "d5e1e3dde4c726cbbac963119d947ef11968574bdcacddfde94095721c2c1218"
 
