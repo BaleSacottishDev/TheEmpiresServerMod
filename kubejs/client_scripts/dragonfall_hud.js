@@ -56,7 +56,8 @@ function dfHudSeason(level) {
       return null
     }
   }
-  if (String(level.dimension().location()) != 'minecraft:overworld') return null
+  // KubeJS exposes level.dimension as a property (its getDimension() id), so it is not called here
+  if (String(level.dimension).indexOf('minecraft:overworld') < 0) return null
   const sub = String(dfHudSeasons.getSeasonState(level).getSubSeason())  // enum toString, e.g. EARLY_SPRING
   const words = sub.toLowerCase().split('_')
   const season = words[words.length - 1]
