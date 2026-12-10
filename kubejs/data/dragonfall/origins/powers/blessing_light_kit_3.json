@@ -2,5 +2,11 @@
   "type": "neoorigins:starting_equipment",
   "grant_id": "dragonfall_blessing_light_kit_3",
   "item": "minecraft:golden_apple",
-  "count": 2
+  "count": 2,
+  "name": {
+    "text": "Starting item: 2 Golden Apple"
+  },
+  "description": {
+    "text": "Given once, the first time you take this Blessing."
+  }
 }

@@ -1,5 +1,11 @@
 {
   "type": "neoorigins:starting_equipment",
   "grant_id": "dragonfall_blessing_forge_kit_2",
-  "item": "create:wrench"
+  "item": "create:wrench",
+  "name": {
+    "text": "Starting item: Wrench"
+  },
+  "description": {
+    "text": "Given once, the first time you take this Blessing."
+  }
 }

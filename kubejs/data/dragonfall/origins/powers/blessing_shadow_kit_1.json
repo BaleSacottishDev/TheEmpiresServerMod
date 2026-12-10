@@ -1,5 +1,11 @@
 {
   "type": "neoorigins:starting_equipment",
   "grant_id": "dragonfall_blessing_shadow_kit_1",
-  "item": "simplyswords:iron_katana"
+  "item": "simplyswords:iron_katana",
+  "name": {
+    "text": "Starting item: Iron Katana"
+  },
+  "description": {
+    "text": "Given once, the first time you take this Blessing."
+  }
 }

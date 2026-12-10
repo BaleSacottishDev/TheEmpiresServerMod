@@ -1,5 +1,11 @@
 {
   "type": "neoorigins:starting_equipment",
   "grant_id": "dragonfall_blessing_bulwark_kit_1",
-  "item": "minecraft:shield"
+  "item": "minecraft:shield",
+  "name": {
+    "text": "Starting item: Shield"
+  },
+  "description": {
+    "text": "Given once, the first time you take this Blessing."
+  }
 }

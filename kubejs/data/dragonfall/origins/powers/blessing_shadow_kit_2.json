@@ -1,5 +1,11 @@
 {
   "type": "neoorigins:starting_equipment",
   "grant_id": "dragonfall_blessing_shadow_kit_2",
-  "item": "minecraft:leather_boots"
+  "item": "minecraft:leather_boots",
+  "name": {
+    "text": "Starting item: Leather Boots"
+  },
+  "description": {
+    "text": "Given once, the first time you take this Blessing."
+  }
 }

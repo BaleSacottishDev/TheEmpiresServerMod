@@ -2,5 +2,11 @@
   "type": "neoorigins:starting_equipment",
   "grant_id": "dragonfall_blessing_shadow_kit_3",
   "item": "minecraft:cooked_porkchop",
-  "count": 16
+  "count": 16,
+  "name": {
+    "text": "Starting item: 16 Cooked Porkchop"
+  },
+  "description": {
+    "text": "Given once, the first time you take this Blessing."
+  }
 }

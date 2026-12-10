@@ -2,5 +2,11 @@
   "type": "neoorigins:starting_equipment",
   "grant_id": "dragonfall_blessing_arcana_kit_3",
   "item": "irons_spellbooks:arcane_essence",
-  "count": 8
+  "count": 8,
+  "name": {
+    "text": "Starting item: 8 Arcane Essence"
+  },
+  "description": {
+    "text": "Given once, the first time you take this Blessing."
+  }
 }

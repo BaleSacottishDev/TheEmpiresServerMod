@@ -2,5 +2,11 @@
   "type": "neoorigins:starting_equipment",
   "grant_id": "dragonfall_blessing_fortune_kit_3",
   "item": "minecraft:map",
-  "count": 4
+  "count": 4,
+  "name": {
+    "text": "Starting item: 4 Map"
+  },
+  "description": {
+    "text": "Given once, the first time you take this Blessing."
+  }
 }

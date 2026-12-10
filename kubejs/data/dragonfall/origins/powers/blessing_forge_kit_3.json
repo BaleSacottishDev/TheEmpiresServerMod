@@ -2,5 +2,11 @@
   "type": "neoorigins:starting_equipment",
   "grant_id": "dragonfall_blessing_forge_kit_3",
   "item": "minecraft:iron_ingot",
-  "count": 8
+  "count": 8,
+  "name": {
+    "text": "Starting item: 8 Iron Ingot"
+  },
+  "description": {
+    "text": "Given once, the first time you take this Blessing."
+  }
 }

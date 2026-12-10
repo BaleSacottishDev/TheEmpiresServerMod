@@ -1,5 +1,11 @@
 {
   "type": "neoorigins:starting_equipment",
   "grant_id": "dragonfall_blessing_harvest_kit_1",
-  "item": "farmersdelight:cooking_pot"
+  "item": "farmersdelight:cooking_pot",
+  "name": {
+    "text": "Starting item: Cooking Pot"
+  },
+  "description": {
+    "text": "Given once, the first time you take this Blessing."
+  }
 }

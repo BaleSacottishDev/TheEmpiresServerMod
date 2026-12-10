@@ -2,5 +2,11 @@
   "type": "neoorigins:starting_equipment",
   "grant_id": "dragonfall_blessing_fortune_kit_1",
   "item": "numismatics:cog",
-  "count": 2
+  "count": 2,
+  "name": {
+    "text": "Starting item: 2 Cog"
+  },
+  "description": {
+    "text": "Given once, the first time you take this Blessing."
+  }
 }

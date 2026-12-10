@@ -1,5 +1,11 @@
 {
   "type": "neoorigins:starting_equipment",
   "grant_id": "dragonfall_blessing_bulwark_kit_2",
-  "item": "minecraft:iron_helmet"
+  "item": "minecraft:iron_helmet",
+  "name": {
+    "text": "Starting item: Iron Helmet"
+  },
+  "description": {
+    "text": "Given once, the first time you take this Blessing."
+  }
 }

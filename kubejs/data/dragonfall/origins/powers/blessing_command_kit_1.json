@@ -1,5 +1,11 @@
 {
   "type": "neoorigins:starting_equipment",
   "grant_id": "dragonfall_blessing_command_kit_1",
-  "item": "minecraft:saddle"
+  "item": "minecraft:saddle",
+  "name": {
+    "text": "Starting item: Saddle"
+  },
+  "description": {
+    "text": "Given once, the first time you take this Blessing."
+  }
 }

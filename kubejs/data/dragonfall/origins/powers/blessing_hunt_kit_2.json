@@ -1,5 +1,11 @@
 {
   "type": "neoorigins:starting_equipment",
   "grant_id": "dragonfall_blessing_hunt_kit_2",
-  "item": "minecraft:crossbow"
+  "item": "minecraft:crossbow",
+  "name": {
+    "text": "Starting item: Crossbow"
+  },
+  "description": {
+    "text": "Given once, the first time you take this Blessing."
+  }
 }

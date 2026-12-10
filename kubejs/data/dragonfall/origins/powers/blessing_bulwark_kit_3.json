@@ -1,5 +1,11 @@
 {
   "type": "neoorigins:starting_equipment",
   "grant_id": "dragonfall_blessing_bulwark_kit_3",
-  "item": "minecraft:iron_chestplate"
+  "item": "minecraft:iron_chestplate",
+  "name": {
+    "text": "Starting item: Iron Chestplate"
+  },
+  "description": {
+    "text": "Given once, the first time you take this Blessing."
+  }
 }

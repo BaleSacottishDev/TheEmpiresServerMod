@@ -2,5 +2,11 @@
   "type": "neoorigins:starting_equipment",
   "grant_id": "dragonfall_blessing_harvest_kit_5",
   "item": "minecraft:bread",
-  "count": 16
+  "count": 16,
+  "name": {
+    "text": "Starting item: 16 Bread"
+  },
+  "description": {
+    "text": "Given once, the first time you take this Blessing."
+  }
 }

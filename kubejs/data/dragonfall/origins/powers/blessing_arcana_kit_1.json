@@ -1,5 +1,11 @@
 {
   "type": "neoorigins:starting_equipment",
   "grant_id": "dragonfall_blessing_arcana_kit_1",
-  "item": "irons_spellbooks:copper_spell_book"
+  "item": "irons_spellbooks:copper_spell_book",
+  "name": {
+    "text": "Starting item: Copper Spell Book"
+  },
+  "description": {
+    "text": "Given once, the first time you take this Blessing."
+  }
 }

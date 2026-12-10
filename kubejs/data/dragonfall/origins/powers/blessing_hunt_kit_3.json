@@ -2,5 +2,11 @@
   "type": "neoorigins:starting_equipment",
   "grant_id": "dragonfall_blessing_hunt_kit_3",
   "item": "minecraft:arrow",
-  "count": 64
+  "count": 64,
+  "name": {
+    "text": "Starting item: 64 Arrow"
+  },
+  "description": {
+    "text": "Given once, the first time you take this Blessing."
+  }
 }

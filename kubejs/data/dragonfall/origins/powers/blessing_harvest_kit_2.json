@@ -1,5 +1,11 @@
 {
   "type": "neoorigins:starting_equipment",
   "grant_id": "dragonfall_blessing_harvest_kit_2",
-  "item": "farmersdelight:iron_knife"
+  "item": "farmersdelight:iron_knife",
+  "name": {
+    "text": "Starting item: Iron Knife"
+  },
+  "description": {
+    "text": "Given once, the first time you take this Blessing."
+  }
 }

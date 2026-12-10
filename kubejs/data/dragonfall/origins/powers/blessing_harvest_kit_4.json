@@ -2,5 +2,11 @@
   "type": "neoorigins:starting_equipment",
   "grant_id": "dragonfall_blessing_harvest_kit_4",
   "item": "minecraft:wheat_seeds",
-  "count": 16
+  "count": 16,
+  "name": {
+    "text": "Starting item: 16 Wheat Seeds"
+  },
+  "description": {
+    "text": "Given once, the first time you take this Blessing."
+  }
 }
