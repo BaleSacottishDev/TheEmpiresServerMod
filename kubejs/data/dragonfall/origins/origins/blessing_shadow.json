@@ -1,0 +1,17 @@
+{
+  "name": {
+    "text": "Blessing of Shadow"
+  },
+  "description": {
+    "text": "Strike unseen. Skill tree: Assassin (crits and burst), Phantom (stealth and speed), Thief (luck and loot). Grows by melee and projectile kills. Starting items: iron katana, leather boots, 16 cooked porkchop. Matching Class: Rogue (unlocks the Mastery skills). Any Class can take any Blessing. Changing it with an Orb of Origin resets this skill tree."
+  },
+  "icon": "minecraft:ender_eye",
+  "impact": "none",
+  "order": 4,
+  "powers": [
+    "dragonfall:blessing_shadow_kit_1",
+    "dragonfall:blessing_shadow_kit_2",
+    "dragonfall:blessing_shadow_kit_3"
+  ],
+  "upgrades": []
+}

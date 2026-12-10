@@ -1,0 +1,108 @@
+{
+  "root": {
+    "x": 0,
+    "y": 0,
+    "definition": "root",
+    "root": true
+  },
+  "sharpshooter_0": {
+    "x": -80,
+    "y": 0,
+    "definition": "sharpshooter_0"
+  },
+  "sharpshooter_1": {
+    "x": -132,
+    "y": 0,
+    "definition": "sharpshooter_1"
+  },
+  "sharpshooter_2": {
+    "x": -184,
+    "y": 0,
+    "definition": "sharpshooter_2"
+  },
+  "sharpshooter_3": {
+    "x": -236,
+    "y": 0,
+    "definition": "sharpshooter_3"
+  },
+  "sharpshooter_4": {
+    "x": -288,
+    "y": 0,
+    "definition": "sharpshooter_4"
+  },
+  "sharpshooter_5": {
+    "x": -340,
+    "y": 0,
+    "definition": "sharpshooter_5"
+  },
+  "sharpshooter_6": {
+    "x": -392,
+    "y": 0,
+    "definition": "sharpshooter_6"
+  },
+  "sharpshooter_7": {
+    "x": -444,
+    "y": 0,
+    "definition": "sharpshooter_7"
+  },
+  "sharpshooter_8": {
+    "x": -496,
+    "y": 0,
+    "definition": "sharpshooter_8"
+  },
+  "sharpshooter_sigil": {
+    "x": -556,
+    "y": 0,
+    "definition": "sharpshooter_sigil"
+  },
+  "skirmisher_0": {
+    "x": 80,
+    "y": 0,
+    "definition": "skirmisher_0"
+  },
+  "skirmisher_1": {
+    "x": 132,
+    "y": 0,
+    "definition": "skirmisher_1"
+  },
+  "skirmisher_2": {
+    "x": 184,
+    "y": 0,
+    "definition": "skirmisher_2"
+  },
+  "skirmisher_3": {
+    "x": 236,
+    "y": 0,
+    "definition": "skirmisher_3"
+  },
+  "skirmisher_4": {
+    "x": 288,
+    "y": 0,
+    "definition": "skirmisher_4"
+  },
+  "skirmisher_5": {
+    "x": 340,
+    "y": 0,
+    "definition": "skirmisher_5"
+  },
+  "skirmisher_6": {
+    "x": 392,
+    "y": 0,
+    "definition": "skirmisher_6"
+  },
+  "skirmisher_7": {
+    "x": 444,
+    "y": 0,
+    "definition": "skirmisher_7"
+  },
+  "skirmisher_8": {
+    "x": 496,
+    "y": 0,
+    "definition": "skirmisher_8"
+  },
+  "skirmisher_sigil": {
+    "x": 556,
+    "y": 0,
+    "definition": "skirmisher_sigil"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "order": 3,
+  "name": {
+    "text": "Blessing"
+  },
+  "origins": [
+    "dragonfall:blessing_blade",
+    "dragonfall:blessing_bulwark",
+    "dragonfall:blessing_hunt",
+    "dragonfall:blessing_shadow",
+    "dragonfall:blessing_arcana",
+    "dragonfall:blessing_light",
+    "dragonfall:blessing_command",
+    "dragonfall:blessing_forge",
+    "dragonfall:blessing_harvest",
+    "dragonfall:blessing_fortune"
+  ],
+  "allow_random": false,
+  "auto_choose": false,
+  "hidden": false,
+  "enabled": true,
+  "standalone": true
+}

@@ -1,0 +1,18 @@
+{
+  "name": {
+    "text": "Blessing of the Bulwark"
+  },
+  "description": {
+    "text": "The shield of the realm. Skill tree: Shieldwall (armor and blocking), Juggernaut (health, unmovable, reflect damage), Guardian (regeneration and resistance). Grows by taking hits and melee kills. Starting items: shield, iron helmet, iron chestplate, 16 bread. Matching Class: Sentinel, Titan, Paladin (unlocks the Mastery skills). Any Class can take any Blessing. Changing it with an Orb of Origin resets this skill tree."
+  },
+  "icon": "minecraft:shield",
+  "impact": "none",
+  "order": 2,
+  "powers": [
+    "dragonfall:blessing_bulwark_kit_1",
+    "dragonfall:blessing_bulwark_kit_2",
+    "dragonfall:blessing_bulwark_kit_3",
+    "dragonfall:blessing_bulwark_kit_4"
+  ],
+  "upgrades": []
+}

@@ -1,0 +1,19 @@
+{
+  "name": {
+    "text": "Blessing of the Harvest"
+  },
+  "description": {
+    "text": "Feed the realm. Skill tree: Farmer (health, luck, harvests), Chef (food and healing, Farmer's Delight), Angler (fishing and swimming). Grows by cooking, eating and fishing. Starting items: cooking pot, iron knife, fishing rod, 16 wheat seeds, 16 bread. Matching Class: Farmer, Cook, Fisher, Herbalist (unlocks the Mastery skills). Any Class can take any Blessing. Changing it with an Orb of Origin resets this skill tree."
+  },
+  "icon": "minecraft:wheat",
+  "impact": "none",
+  "order": 9,
+  "powers": [
+    "dragonfall:blessing_harvest_kit_1",
+    "dragonfall:blessing_harvest_kit_2",
+    "dragonfall:blessing_harvest_kit_3",
+    "dragonfall:blessing_harvest_kit_4",
+    "dragonfall:blessing_harvest_kit_5"
+  ],
+  "upgrades": []
+}

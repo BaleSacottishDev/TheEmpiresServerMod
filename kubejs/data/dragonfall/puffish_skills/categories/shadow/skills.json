@@ -1,0 +1,158 @@
+{
+  "root": {
+    "x": 0,
+    "y": 0,
+    "definition": "root",
+    "root": true
+  },
+  "assassin_0": {
+    "x": 0,
+    "y": -80,
+    "definition": "assassin_0"
+  },
+  "assassin_1": {
+    "x": 0,
+    "y": -132,
+    "definition": "assassin_1"
+  },
+  "assassin_2": {
+    "x": 0,
+    "y": -184,
+    "definition": "assassin_2"
+  },
+  "assassin_3": {
+    "x": 0,
+    "y": -236,
+    "definition": "assassin_3"
+  },
+  "assassin_4": {
+    "x": 0,
+    "y": -288,
+    "definition": "assassin_4"
+  },
+  "assassin_5": {
+    "x": 0,
+    "y": -340,
+    "definition": "assassin_5"
+  },
+  "assassin_6": {
+    "x": 0,
+    "y": -392,
+    "definition": "assassin_6"
+  },
+  "assassin_7": {
+    "x": 0,
+    "y": -444,
+    "definition": "assassin_7"
+  },
+  "assassin_8": {
+    "x": 0,
+    "y": -496,
+    "definition": "assassin_8"
+  },
+  "assassin_sigil": {
+    "x": 0,
+    "y": -556,
+    "definition": "assassin_sigil"
+  },
+  "phantom_0": {
+    "x": 69,
+    "y": 40,
+    "definition": "phantom_0"
+  },
+  "phantom_1": {
+    "x": 114,
+    "y": 66,
+    "definition": "phantom_1"
+  },
+  "phantom_2": {
+    "x": 159,
+    "y": 92,
+    "definition": "phantom_2"
+  },
+  "phantom_3": {
+    "x": 204,
+    "y": 118,
+    "definition": "phantom_3"
+  },
+  "phantom_4": {
+    "x": 249,
+    "y": 144,
+    "definition": "phantom_4"
+  },
+  "phantom_5": {
+    "x": 294,
+    "y": 170,
+    "definition": "phantom_5"
+  },
+  "phantom_6": {
+    "x": 339,
+    "y": 196,
+    "definition": "phantom_6"
+  },
+  "phantom_7": {
+    "x": 385,
+    "y": 222,
+    "definition": "phantom_7"
+  },
+  "phantom_8": {
+    "x": 430,
+    "y": 248,
+    "definition": "phantom_8"
+  },
+  "phantom_sigil": {
+    "x": 482,
+    "y": 278,
+    "definition": "phantom_sigil"
+  },
+  "thief_0": {
+    "x": -69,
+    "y": 40,
+    "definition": "thief_0"
+  },
+  "thief_1": {
+    "x": -114,
+    "y": 66,
+    "definition": "thief_1"
+  },
+  "thief_2": {
+    "x": -159,
+    "y": 92,
+    "definition": "thief_2"
+  },
+  "thief_3": {
+    "x": -204,
+    "y": 118,
+    "definition": "thief_3"
+  },
+  "thief_4": {
+    "x": -249,
+    "y": 144,
+    "definition": "thief_4"
+  },
+  "thief_5": {
+    "x": -294,
+    "y": 170,
+    "definition": "thief_5"
+  },
+  "thief_6": {
+    "x": -339,
+    "y": 196,
+    "definition": "thief_6"
+  },
+  "thief_7": {
+    "x": -385,
+    "y": 222,
+    "definition": "thief_7"
+  },
+  "thief_8": {
+    "x": -430,
+    "y": 248,
+    "definition": "thief_8"
+  },
+  "thief_sigil": {
+    "x": -482,
+    "y": 278,
+    "definition": "thief_sigil"
+  }
+}

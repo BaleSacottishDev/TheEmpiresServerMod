@@ -1,0 +1,158 @@
+{
+  "root": {
+    "x": 0,
+    "y": 0,
+    "definition": "root",
+    "root": true
+  },
+  "smith_0": {
+    "x": 0,
+    "y": -80,
+    "definition": "smith_0"
+  },
+  "smith_1": {
+    "x": 0,
+    "y": -132,
+    "definition": "smith_1"
+  },
+  "smith_2": {
+    "x": 0,
+    "y": -184,
+    "definition": "smith_2"
+  },
+  "smith_3": {
+    "x": 0,
+    "y": -236,
+    "definition": "smith_3"
+  },
+  "smith_4": {
+    "x": 0,
+    "y": -288,
+    "definition": "smith_4"
+  },
+  "smith_5": {
+    "x": 0,
+    "y": -340,
+    "definition": "smith_5"
+  },
+  "smith_6": {
+    "x": 0,
+    "y": -392,
+    "definition": "smith_6"
+  },
+  "smith_7": {
+    "x": 0,
+    "y": -444,
+    "definition": "smith_7"
+  },
+  "smith_8": {
+    "x": 0,
+    "y": -496,
+    "definition": "smith_8"
+  },
+  "smith_sigil": {
+    "x": 0,
+    "y": -556,
+    "definition": "smith_sigil"
+  },
+  "engineer_0": {
+    "x": 69,
+    "y": 40,
+    "definition": "engineer_0"
+  },
+  "engineer_1": {
+    "x": 114,
+    "y": 66,
+    "definition": "engineer_1"
+  },
+  "engineer_2": {
+    "x": 159,
+    "y": 92,
+    "definition": "engineer_2"
+  },
+  "engineer_3": {
+    "x": 204,
+    "y": 118,
+    "definition": "engineer_3"
+  },
+  "engineer_4": {
+    "x": 249,
+    "y": 144,
+    "definition": "engineer_4"
+  },
+  "engineer_5": {
+    "x": 294,
+    "y": 170,
+    "definition": "engineer_5"
+  },
+  "engineer_6": {
+    "x": 339,
+    "y": 196,
+    "definition": "engineer_6"
+  },
+  "engineer_7": {
+    "x": 385,
+    "y": 222,
+    "definition": "engineer_7"
+  },
+  "engineer_8": {
+    "x": 430,
+    "y": 248,
+    "definition": "engineer_8"
+  },
+  "engineer_sigil": {
+    "x": 482,
+    "y": 278,
+    "definition": "engineer_sigil"
+  },
+  "delver_0": {
+    "x": -69,
+    "y": 40,
+    "definition": "delver_0"
+  },
+  "delver_1": {
+    "x": -114,
+    "y": 66,
+    "definition": "delver_1"
+  },
+  "delver_2": {
+    "x": -159,
+    "y": 92,
+    "definition": "delver_2"
+  },
+  "delver_3": {
+    "x": -204,
+    "y": 118,
+    "definition": "delver_3"
+  },
+  "delver_4": {
+    "x": -249,
+    "y": 144,
+    "definition": "delver_4"
+  },
+  "delver_5": {
+    "x": -294,
+    "y": 170,
+    "definition": "delver_5"
+  },
+  "delver_6": {
+    "x": -339,
+    "y": 196,
+    "definition": "delver_6"
+  },
+  "delver_7": {
+    "x": -385,
+    "y": 222,
+    "definition": "delver_7"
+  },
+  "delver_8": {
+    "x": -430,
+    "y": 248,
+    "definition": "delver_8"
+  },
+  "delver_sigil": {
+    "x": -482,
+    "y": 278,
+    "definition": "delver_sigil"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "level_limit": 25,
+  "experience_per_level": {
+    "type": "expression",
+    "data": {
+      "expression": "min(level ^ 1.5 + 20, 300)"
+    }
+  },
+  "sources": [
+    {
+      "type": "puffish_skills:eat_food",
+      "data": {
+        "experience": "2"
+      }
+    },
+    {
+      "type": "puffish_skills:smelt_item",
+      "data": {
+        "variables": {
+          "match": {
+            "operations": [
+              {
+                "type": "get_smelted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "#c:foods"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "match",
+            "expression": "1"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:craft_item",
+      "data": {
+        "variables": {
+          "match": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "#c:foods"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "match",
+            "expression": "1"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:fish_item",
+      "data": {
+        "experience": "6"
+      }
+    }
+  ]
+}

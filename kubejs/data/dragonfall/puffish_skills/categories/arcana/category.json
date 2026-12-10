@@ -1,0 +1,11 @@
+{
+  "unlocked_by_default": false,
+  "title": "Blessing of Arcana",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "irons_spellbooks:copper_spell_book"
+    }
+  },
+  "background": "minecraft:textures/block/amethyst_block.png"
+}

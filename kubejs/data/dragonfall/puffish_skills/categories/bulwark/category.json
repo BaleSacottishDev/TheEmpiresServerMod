@@ -1,0 +1,11 @@
+{
+  "unlocked_by_default": false,
+  "title": "Blessing of the Bulwark",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:shield"
+    }
+  },
+  "background": "minecraft:textures/block/deepslate_tiles.png"
+}

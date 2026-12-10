@@ -1,0 +1,158 @@
+{
+  "root": {
+    "x": 0,
+    "y": 0,
+    "definition": "root",
+    "root": true
+  },
+  "farmer_0": {
+    "x": 0,
+    "y": -80,
+    "definition": "farmer_0"
+  },
+  "farmer_1": {
+    "x": 0,
+    "y": -132,
+    "definition": "farmer_1"
+  },
+  "farmer_2": {
+    "x": 0,
+    "y": -184,
+    "definition": "farmer_2"
+  },
+  "farmer_3": {
+    "x": 0,
+    "y": -236,
+    "definition": "farmer_3"
+  },
+  "farmer_4": {
+    "x": 0,
+    "y": -288,
+    "definition": "farmer_4"
+  },
+  "farmer_5": {
+    "x": 0,
+    "y": -340,
+    "definition": "farmer_5"
+  },
+  "farmer_6": {
+    "x": 0,
+    "y": -392,
+    "definition": "farmer_6"
+  },
+  "farmer_7": {
+    "x": 0,
+    "y": -444,
+    "definition": "farmer_7"
+  },
+  "farmer_8": {
+    "x": 0,
+    "y": -496,
+    "definition": "farmer_8"
+  },
+  "farmer_sigil": {
+    "x": 0,
+    "y": -556,
+    "definition": "farmer_sigil"
+  },
+  "chef_0": {
+    "x": 69,
+    "y": 40,
+    "definition": "chef_0"
+  },
+  "chef_1": {
+    "x": 114,
+    "y": 66,
+    "definition": "chef_1"
+  },
+  "chef_2": {
+    "x": 159,
+    "y": 92,
+    "definition": "chef_2"
+  },
+  "chef_3": {
+    "x": 204,
+    "y": 118,
+    "definition": "chef_3"
+  },
+  "chef_4": {
+    "x": 249,
+    "y": 144,
+    "definition": "chef_4"
+  },
+  "chef_5": {
+    "x": 294,
+    "y": 170,
+    "definition": "chef_5"
+  },
+  "chef_6": {
+    "x": 339,
+    "y": 196,
+    "definition": "chef_6"
+  },
+  "chef_7": {
+    "x": 385,
+    "y": 222,
+    "definition": "chef_7"
+  },
+  "chef_8": {
+    "x": 430,
+    "y": 248,
+    "definition": "chef_8"
+  },
+  "chef_sigil": {
+    "x": 482,
+    "y": 278,
+    "definition": "chef_sigil"
+  },
+  "angler_0": {
+    "x": -69,
+    "y": 40,
+    "definition": "angler_0"
+  },
+  "angler_1": {
+    "x": -114,
+    "y": 66,
+    "definition": "angler_1"
+  },
+  "angler_2": {
+    "x": -159,
+    "y": 92,
+    "definition": "angler_2"
+  },
+  "angler_3": {
+    "x": -204,
+    "y": 118,
+    "definition": "angler_3"
+  },
+  "angler_4": {
+    "x": -249,
+    "y": 144,
+    "definition": "angler_4"
+  },
+  "angler_5": {
+    "x": -294,
+    "y": 170,
+    "definition": "angler_5"
+  },
+  "angler_6": {
+    "x": -339,
+    "y": 196,
+    "definition": "angler_6"
+  },
+  "angler_7": {
+    "x": -385,
+    "y": 222,
+    "definition": "angler_7"
+  },
+  "angler_8": {
+    "x": -430,
+    "y": 248,
+    "definition": "angler_8"
+  },
+  "angler_sigil": {
+    "x": -482,
+    "y": 278,
+    "definition": "angler_sigil"
+  }
+}

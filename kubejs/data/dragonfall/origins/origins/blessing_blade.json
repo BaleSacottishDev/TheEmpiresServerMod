@@ -1,0 +1,16 @@
+{
+  "name": {
+    "text": "Blessing of the Blade"
+  },
+  "description": {
+    "text": "Masters of steel. Skill tree: Duelist (fast sword play), Executioner (axes and heavy blows), Dragonslayer (bosses and dragons). Grows by melee kills. Starting items: iron longsword, 16 cooked beef. Matching Class: Warrior, Berserker (unlocks the Mastery skills). Any Class can take any Blessing. Changing it with an Orb of Origin resets this skill tree."
+  },
+  "icon": "minecraft:iron_sword",
+  "impact": "none",
+  "order": 1,
+  "powers": [
+    "dragonfall:blessing_blade_kit_1",
+    "dragonfall:blessing_blade_kit_2"
+  ],
+  "upgrades": []
+}

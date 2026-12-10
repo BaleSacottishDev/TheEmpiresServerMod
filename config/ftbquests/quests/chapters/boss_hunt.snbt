@@ -53,7 +53,7 @@
 			description: ["A world-ending war machine from the past", "Defeat The Harbinger and bring back a Witherite Ingot", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rAncient Factory underground (about Y -30). &aThrow the Eye of Mech (quest reward of \"The Last Hunt\")&r. Enter from the side", "&6&lStart: &r&cIt needs a Nether Star to wake up&r (kill the Wither first)", "&6&lFight: &rBelow half HP, arrows stop working: switch to melee. EMP blasts stun it and destroy its Watchers", "&6&lBring: &rA Nether Star, netherite armor, a strong melee weapon"]
 			dependencies: ["41452D0E0D28DCB1"]
 			tasks: [{ id: "0BC62E7E31F243D9", type: "kill", entity: "cataclysm:the_harbinger", value: 1L }, { id: "A89D23C537C812BE", type: "item", item: { count: 1, id: "cataclysm:witherite_ingot" }, count: 1L }]
-			rewards: [{ id: "8E9AA0FF9AD6869F", type: "xp_levels", xp_levels: 15 }, { id: "D15679481C9D0F79", type: "item", item: { count: 3, id: "numismatics:cog" } }, { id: "A9690EAE3523F317", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+			rewards: [{ id: "8E9AA0FF9AD6869F", type: "xp_levels", xp_levels: 15 }, { id: "D15679481C9D0F79", type: "item", item: { count: 3, id: "numismatics:cog" } }, { id: "A9690EAE3523F317", type: "command", command: "execute as {p} run function dragonfall:blessing_point_1", permission_level: 2, silent: true, feedback_message: "+1 Blessing skill point" }]
 		}
 		{
 			id: "64A65DC80F32CE66"
@@ -64,7 +64,7 @@
 			description: ["Defeat The Leviathan in the sunken city", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rSunken City on the deep ocean floor. &aThrow the Eye of Abyss (quest reward of \"The Last Hunt\")&r", "&6&lStart: &rPlace an Abyssal Sacrifice on the Altar of Abyss in the flooded arena", "&6&lFight: &rIt only takes damage in water. Blessed Amethyst Crab Meat protects against its Abyssal Burn and Fear", "&6&lBring: &rWater Breathing (or Conduit), Depth Strider, a trident or melee weapon"]
 			dependencies: ["A2DD23B8F855F12B"]
 			tasks: [{ id: "4D7AF682EF7C17BA", type: "kill", entity: "cataclysm:the_leviathan", value: 1L }]
-			rewards: [{ id: "DF46B393C124D30D", type: "xp_levels", xp_levels: 20 }, { id: "E1A79464FA3ED667", type: "item", item: { count: 4, id: "numismatics:cog" } }, { id: "F6693DB9385869FB", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+			rewards: [{ id: "DF46B393C124D30D", type: "xp_levels", xp_levels: 20 }, { id: "E1A79464FA3ED667", type: "item", item: { count: 4, id: "numismatics:cog" } }, { id: "F6693DB9385869FB", type: "command", command: "execute as {p} run function dragonfall:blessing_point_1", permission_level: 2, silent: true, feedback_message: "+1 Blessing skill point" }]
 		}
 		{
 			id: "2855F38929606A2C"
@@ -75,7 +75,7 @@
 			description: ["Defeat Scylla", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rAcropolis floating high above warm oceans. &aThrow the Eye of Storm (quest reward of \"The Last Hunt\")&r", "&6&lStart: &rClear the guards, then right-click her in the middle of the temple", "&6&lFight: &rHer lightning ignores shields and armor (Protection still helps). Keep moving", "&6&lBring: &rProtection IV armor, Slow Falling, golden apples"]
 			dependencies: ["64A65DC80F32CE66"]
 			tasks: [{ id: "62B5F1342FA3652B", type: "kill", entity: "cataclysm:scylla", value: 1L }]
-			rewards: [{ id: "F3CD8CEAEABC189E", type: "xp_levels", xp_levels: 20 }, { id: "05EA27FAAB2407C5", type: "item", item: { count: 4, id: "numismatics:cog" } }, { id: "7EB071DBEE2DC6D4", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+			rewards: [{ id: "F3CD8CEAEABC189E", type: "xp_levels", xp_levels: 20 }, { id: "05EA27FAAB2407C5", type: "item", item: { count: 4, id: "numismatics:cog" } }, { id: "7EB071DBEE2DC6D4", type: "command", command: "execute as {p} run function dragonfall:blessing_point_1", permission_level: 2, silent: true, feedback_message: "+1 Blessing skill point" }]
 		}
 		{
 			id: "C4EC0BAABFF35358"
@@ -86,7 +86,7 @@
 			description: ["Find a stronghold (YUNG's Better Strongholds) and defeat the Ender Dragon", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rA stronghold (YUNG's Better Strongholds): throw Eyes of Ender or search \"stronghold\" in the Explorer's Compass", "&6&lFight: &rShoot the End Crystals on the pillars first, then hit the dragon when it lands on the portal", "&6&lBring: &rA bow, blocks, Slow Falling, a pumpkin to wear vs Endermen"]
 			dependencies: ["41452D0E0D28DCB1"]
 			tasks: [{ id: "4C398D0E7A0C7CB6", type: "kill", entity: "minecraft:ender_dragon", value: 1L }]
-			rewards: [{ id: "E25193A2A1B24955", type: "xp_levels", xp_levels: 15 }, { id: "013DCF8E9FD2D16B", type: "item", item: { count: 3, id: "numismatics:cog" } }, { id: "312E16D7A5175EB4", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+			rewards: [{ id: "E25193A2A1B24955", type: "xp_levels", xp_levels: 15 }, { id: "013DCF8E9FD2D16B", type: "item", item: { count: 3, id: "numismatics:cog" } }, { id: "312E16D7A5175EB4", type: "command", command: "execute as {p} run function dragonfall:blessing_point_1", permission_level: 2, silent: true, feedback_message: "+1 Blessing skill point" }]
 		}
 		{
 			id: "7506D534209D12E7"
@@ -97,7 +97,7 @@
 			description: ["Defeat the Ender Guardian and bring back a Void Core", "{@pagebreak}", "&6&lBoss Guide&r", "&6&lWhere: &rRuined Citadel in the outer End (after the dragon). &aThrow the Eye of Void (quest reward of \"The Last Hunt\")&r", "&6&lStart: &rWalk near the Altar of Void at the bottom of the citadel. Kill the 3 Ender Golems first for Void Cores", "&6&lFight: &rArrows bounce off until its helmet breaks at half HP. In phase 2 it breaks the floor: bring Slow Falling", "&6&lBring: &rNetherite armor, Slow Falling, a melee weapon, then a bow"]
 			dependencies: ["C4EC0BAABFF35358"]
 			tasks: [{ id: "7CAC4FA86BE7DAA1", type: "kill", entity: "cataclysm:ender_guardian", value: 1L }, { id: "12724241DA90F88B", type: "item", item: { count: 1, id: "cataclysm:void_core" }, count: 1L }]
-			rewards: [{ id: "161FAE7059AEB476", type: "xp_levels", xp_levels: 15 }, { id: "3831B1E5A80924BE", type: "item", item: { count: 3, id: "numismatics:cog" } }, { id: "4CF98FD96D70D445", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+			rewards: [{ id: "161FAE7059AEB476", type: "xp_levels", xp_levels: 15 }, { id: "3831B1E5A80924BE", type: "item", item: { count: 3, id: "numismatics:cog" } }, { id: "4CF98FD96D70D445", type: "command", command: "execute as {p} run function dragonfall:blessing_point_1", permission_level: 2, silent: true, feedback_message: "+1 Blessing skill point" }]
 		}
 		{
 			id: "7DBC93848E77C4E2"
@@ -108,7 +108,7 @@
 			description: ["A living obsidian pillar on the outer End islands. Defeat it and collect its Obsidian Heart", "{@pagebreak}", "&6&lBoss Guide&r", "&7Optional. It lives in the End, which opens after Act 5&r", "&6&lWhere: &rA tall End Stone Brick spire on the outer End islands. Elytra make the search much faster", "&6&lFight: &rIt cannot be hurt while its Obsidian Runes stand: break the runes first. Its ground attacks go through shields", "&6&lBring: &rNetherite-level armor, Slow Falling potions, blocks"]
 			dependencies: ["C4EC0BAABFF35358"]
 			tasks: [{ id: "CB29263CE939D3C8", type: "kill", entity: "bosses_of_mass_destruction:obsidilith", value: 1L }, { id: "CCFCB1932B2F4BDE", type: "item", item: { count: 1, id: "bosses_of_mass_destruction:obsidian_heart" }, count: 1L }]
-			rewards: [{ id: "9D16B96D3B5A3454", type: "xp_levels", xp_levels: 10 }, { id: "C293AA6F3D6B42CC", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "2CBC1AB3B2B4E3F7", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 1", permission_level: 2, silent: true, feedback_message: "+1 Combat skill point" }]
+			rewards: [{ id: "9D16B96D3B5A3454", type: "xp_levels", xp_levels: 10 }, { id: "C293AA6F3D6B42CC", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "2CBC1AB3B2B4E3F7", type: "command", command: "execute as {p} run function dragonfall:blessing_point_1", permission_level: 2, silent: true, feedback_message: "+1 Blessing skill point" }]
 		}
 		{
 			id: "E0BFEAA8BC8072A2"
@@ -120,7 +120,7 @@
 			description: ["Defeat every final boss. Your legend will be told forever"]
 			dependencies: ["5A285B1202111507", "7EE9F5B1F8EA2A13", "2855F38929606A2C", "7506D534209D12E7", "46C1F3FC7CDC478D"]
 			tasks: [{ id: "03B92320E4B2AFA7", type: "checkmark" }]
-			rewards: [{ id: "15564516648BF716", type: "xp_levels", xp_levels: 30 }, { id: "0D1F09E2F9E31355", type: "item", item: { count: 6, id: "numismatics:cog" } }, { id: "36281011B2B10B8D", type: "item", item: { count: 1, id: "numismatics:crown" } }, { id: "12CB878CF9B864CD", type: "command", command: "puffish_skills points add {p} puffish_skills:combat 2", permission_level: 2, silent: true, feedback_message: "+2 Combat skill points" }, { id: "4E78D7D27B97208F", type: "command", command: "puffish_skills points add {p} puffish_skills:mining 1", permission_level: 2, silent: true, feedback_message: "+1 Mining skill point" }]
+			rewards: [{ id: "15564516648BF716", type: "xp_levels", xp_levels: 30 }, { id: "0D1F09E2F9E31355", type: "item", item: { count: 6, id: "numismatics:cog" } }, { id: "36281011B2B10B8D", type: "item", item: { count: 1, id: "numismatics:crown" } }, { id: "12CB878CF9B864CD", type: "command", command: "execute as {p} run function dragonfall:blessing_point_3", permission_level: 2, silent: true, feedback_message: "+3 Blessing skill points" }]
 		}
 	]
 }

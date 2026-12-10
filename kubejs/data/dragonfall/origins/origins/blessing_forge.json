@@ -1,0 +1,18 @@
+{
+  "name": {
+    "text": "Blessing of the Forge"
+  },
+  "description": {
+    "text": "Build the kingdom's strength. Skill tree: Smith (repairs, toughness, axes), Engineer (reach and speed for Create builders), Delver (mining and fortune). Grows by mining ores, crafting and smelting. Starting items: iron pickaxe, wrench, 8 iron ingot, 16 bread. Matching Class: Blacksmith, Miner, Mason, Lumberjack (unlocks the Mastery skills). Any Class can take any Blessing. Changing it with an Orb of Origin resets this skill tree."
+  },
+  "icon": "minecraft:anvil",
+  "impact": "none",
+  "order": 8,
+  "powers": [
+    "dragonfall:blessing_forge_kit_1",
+    "dragonfall:blessing_forge_kit_2",
+    "dragonfall:blessing_forge_kit_3",
+    "dragonfall:blessing_forge_kit_4"
+  ],
+  "upgrades": []
+}

@@ -1,0 +1,11 @@
+{
+  "unlocked_by_default": false,
+  "title": "Blessing of the Harvest",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:wheat"
+    }
+  },
+  "background": "minecraft:textures/block/hay_block_side.png"
+}

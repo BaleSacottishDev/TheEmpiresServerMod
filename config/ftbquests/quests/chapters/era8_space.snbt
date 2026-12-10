@@ -142,7 +142,7 @@
 			description: ["Plant the kingdom's flag on Mars: place a Colony Banner and a Waystone at your Mars base, then press the checkmark", "", "From a supply camp to the stars: you are the ruler of Dragonfall Kingdom!"]
 			dependencies: ["DED55CF48EF04F4C"]
 			tasks: [{ id: "68161275D5D8D016", type: "item", item: { count: 1, id: "minecolonies:colony_banner" }, count: 1L }, { id: "1DD56FF5949EB6BE", type: "checkmark" }]
-			rewards: [{ id: "1AB396208824FCCA", type: "xp_levels", xp_levels: 30 }, { id: "CE9FE788B713E50E", type: "item", item: { count: 6, id: "numismatics:cog" } }, { id: "FEEB1B1EC7F76357", type: "item", item: { count: 1, id: "numismatics:crown" } }, { id: "85F39E454BF422E2", type: "command", command: "puffish_skills points add {p} puffish_skills:mining 1", permission_level: 2, silent: true, feedback_message: "+1 Mining skill point" }]
+			rewards: [{ id: "1AB396208824FCCA", type: "xp_levels", xp_levels: 30 }, { id: "CE9FE788B713E50E", type: "item", item: { count: 6, id: "numismatics:cog" } }, { id: "FEEB1B1EC7F76357", type: "item", item: { count: 1, id: "numismatics:crown" } }, { id: "85F39E454BF422E2", type: "command", command: "execute as {p} run function dragonfall:blessing_point_1", permission_level: 2, silent: true, feedback_message: "+1 Blessing skill point" }]
 		}
 	]
 }

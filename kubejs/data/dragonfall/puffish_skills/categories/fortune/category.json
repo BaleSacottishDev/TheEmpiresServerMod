@@ -1,0 +1,11 @@
+{
+  "unlocked_by_default": false,
+  "title": "Blessing of Fortune",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:emerald"
+    }
+  },
+  "background": "minecraft:textures/block/smooth_sandstone.png"
+}

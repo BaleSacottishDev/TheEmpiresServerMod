@@ -1,0 +1,158 @@
+{
+  "root": {
+    "x": 0,
+    "y": 0,
+    "definition": "root",
+    "root": true
+  },
+  "healer_0": {
+    "x": 0,
+    "y": -80,
+    "definition": "healer_0"
+  },
+  "healer_1": {
+    "x": 0,
+    "y": -132,
+    "definition": "healer_1"
+  },
+  "healer_2": {
+    "x": 0,
+    "y": -184,
+    "definition": "healer_2"
+  },
+  "healer_3": {
+    "x": 0,
+    "y": -236,
+    "definition": "healer_3"
+  },
+  "healer_4": {
+    "x": 0,
+    "y": -288,
+    "definition": "healer_4"
+  },
+  "healer_5": {
+    "x": 0,
+    "y": -340,
+    "definition": "healer_5"
+  },
+  "healer_6": {
+    "x": 0,
+    "y": -392,
+    "definition": "healer_6"
+  },
+  "healer_7": {
+    "x": 0,
+    "y": -444,
+    "definition": "healer_7"
+  },
+  "healer_8": {
+    "x": 0,
+    "y": -496,
+    "definition": "healer_8"
+  },
+  "healer_sigil": {
+    "x": 0,
+    "y": -556,
+    "definition": "healer_sigil"
+  },
+  "templar_0": {
+    "x": 69,
+    "y": 40,
+    "definition": "templar_0"
+  },
+  "templar_1": {
+    "x": 114,
+    "y": 66,
+    "definition": "templar_1"
+  },
+  "templar_2": {
+    "x": 159,
+    "y": 92,
+    "definition": "templar_2"
+  },
+  "templar_3": {
+    "x": 204,
+    "y": 118,
+    "definition": "templar_3"
+  },
+  "templar_4": {
+    "x": 249,
+    "y": 144,
+    "definition": "templar_4"
+  },
+  "templar_5": {
+    "x": 294,
+    "y": 170,
+    "definition": "templar_5"
+  },
+  "templar_6": {
+    "x": 339,
+    "y": 196,
+    "definition": "templar_6"
+  },
+  "templar_7": {
+    "x": 385,
+    "y": 222,
+    "definition": "templar_7"
+  },
+  "templar_8": {
+    "x": 430,
+    "y": 248,
+    "definition": "templar_8"
+  },
+  "templar_sigil": {
+    "x": 482,
+    "y": 278,
+    "definition": "templar_sigil"
+  },
+  "druid_0": {
+    "x": -69,
+    "y": 40,
+    "definition": "druid_0"
+  },
+  "druid_1": {
+    "x": -114,
+    "y": 66,
+    "definition": "druid_1"
+  },
+  "druid_2": {
+    "x": -159,
+    "y": 92,
+    "definition": "druid_2"
+  },
+  "druid_3": {
+    "x": -204,
+    "y": 118,
+    "definition": "druid_3"
+  },
+  "druid_4": {
+    "x": -249,
+    "y": 144,
+    "definition": "druid_4"
+  },
+  "druid_5": {
+    "x": -294,
+    "y": 170,
+    "definition": "druid_5"
+  },
+  "druid_6": {
+    "x": -339,
+    "y": 196,
+    "definition": "druid_6"
+  },
+  "druid_7": {
+    "x": -385,
+    "y": 222,
+    "definition": "druid_7"
+  },
+  "druid_8": {
+    "x": -430,
+    "y": 248,
+    "definition": "druid_8"
+  },
+  "druid_sigil": {
+    "x": -482,
+    "y": 278,
+    "definition": "druid_sigil"
+  }
+}

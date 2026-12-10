@@ -1,0 +1,158 @@
+{
+  "root": {
+    "x": 0,
+    "y": 0,
+    "definition": "root",
+    "root": true
+  },
+  "shieldwall_0": {
+    "x": 0,
+    "y": -80,
+    "definition": "shieldwall_0"
+  },
+  "shieldwall_1": {
+    "x": 0,
+    "y": -132,
+    "definition": "shieldwall_1"
+  },
+  "shieldwall_2": {
+    "x": 0,
+    "y": -184,
+    "definition": "shieldwall_2"
+  },
+  "shieldwall_3": {
+    "x": 0,
+    "y": -236,
+    "definition": "shieldwall_3"
+  },
+  "shieldwall_4": {
+    "x": 0,
+    "y": -288,
+    "definition": "shieldwall_4"
+  },
+  "shieldwall_5": {
+    "x": 0,
+    "y": -340,
+    "definition": "shieldwall_5"
+  },
+  "shieldwall_6": {
+    "x": 0,
+    "y": -392,
+    "definition": "shieldwall_6"
+  },
+  "shieldwall_7": {
+    "x": 0,
+    "y": -444,
+    "definition": "shieldwall_7"
+  },
+  "shieldwall_8": {
+    "x": 0,
+    "y": -496,
+    "definition": "shieldwall_8"
+  },
+  "shieldwall_sigil": {
+    "x": 0,
+    "y": -556,
+    "definition": "shieldwall_sigil"
+  },
+  "juggernaut_0": {
+    "x": 69,
+    "y": 40,
+    "definition": "juggernaut_0"
+  },
+  "juggernaut_1": {
+    "x": 114,
+    "y": 66,
+    "definition": "juggernaut_1"
+  },
+  "juggernaut_2": {
+    "x": 159,
+    "y": 92,
+    "definition": "juggernaut_2"
+  },
+  "juggernaut_3": {
+    "x": 204,
+    "y": 118,
+    "definition": "juggernaut_3"
+  },
+  "juggernaut_4": {
+    "x": 249,
+    "y": 144,
+    "definition": "juggernaut_4"
+  },
+  "juggernaut_5": {
+    "x": 294,
+    "y": 170,
+    "definition": "juggernaut_5"
+  },
+  "juggernaut_6": {
+    "x": 339,
+    "y": 196,
+    "definition": "juggernaut_6"
+  },
+  "juggernaut_7": {
+    "x": 385,
+    "y": 222,
+    "definition": "juggernaut_7"
+  },
+  "juggernaut_8": {
+    "x": 430,
+    "y": 248,
+    "definition": "juggernaut_8"
+  },
+  "juggernaut_sigil": {
+    "x": 482,
+    "y": 278,
+    "definition": "juggernaut_sigil"
+  },
+  "guardian_0": {
+    "x": -69,
+    "y": 40,
+    "definition": "guardian_0"
+  },
+  "guardian_1": {
+    "x": -114,
+    "y": 66,
+    "definition": "guardian_1"
+  },
+  "guardian_2": {
+    "x": -159,
+    "y": 92,
+    "definition": "guardian_2"
+  },
+  "guardian_3": {
+    "x": -204,
+    "y": 118,
+    "definition": "guardian_3"
+  },
+  "guardian_4": {
+    "x": -249,
+    "y": 144,
+    "definition": "guardian_4"
+  },
+  "guardian_5": {
+    "x": -294,
+    "y": 170,
+    "definition": "guardian_5"
+  },
+  "guardian_6": {
+    "x": -339,
+    "y": 196,
+    "definition": "guardian_6"
+  },
+  "guardian_7": {
+    "x": -385,
+    "y": 222,
+    "definition": "guardian_7"
+  },
+  "guardian_8": {
+    "x": -430,
+    "y": 248,
+    "definition": "guardian_8"
+  },
+  "guardian_sigil": {
+    "x": -482,
+    "y": 278,
+    "definition": "guardian_sigil"
+  }
+}

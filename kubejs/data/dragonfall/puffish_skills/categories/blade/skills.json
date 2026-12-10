@@ -1,0 +1,158 @@
+{
+  "root": {
+    "x": 0,
+    "y": 0,
+    "definition": "root",
+    "root": true
+  },
+  "duelist_0": {
+    "x": 0,
+    "y": -80,
+    "definition": "duelist_0"
+  },
+  "duelist_1": {
+    "x": 0,
+    "y": -132,
+    "definition": "duelist_1"
+  },
+  "duelist_2": {
+    "x": 0,
+    "y": -184,
+    "definition": "duelist_2"
+  },
+  "duelist_3": {
+    "x": 0,
+    "y": -236,
+    "definition": "duelist_3"
+  },
+  "duelist_4": {
+    "x": 0,
+    "y": -288,
+    "definition": "duelist_4"
+  },
+  "duelist_5": {
+    "x": 0,
+    "y": -340,
+    "definition": "duelist_5"
+  },
+  "duelist_6": {
+    "x": 0,
+    "y": -392,
+    "definition": "duelist_6"
+  },
+  "duelist_7": {
+    "x": 0,
+    "y": -444,
+    "definition": "duelist_7"
+  },
+  "duelist_8": {
+    "x": 0,
+    "y": -496,
+    "definition": "duelist_8"
+  },
+  "duelist_sigil": {
+    "x": 0,
+    "y": -556,
+    "definition": "duelist_sigil"
+  },
+  "executioner_0": {
+    "x": 69,
+    "y": 40,
+    "definition": "executioner_0"
+  },
+  "executioner_1": {
+    "x": 114,
+    "y": 66,
+    "definition": "executioner_1"
+  },
+  "executioner_2": {
+    "x": 159,
+    "y": 92,
+    "definition": "executioner_2"
+  },
+  "executioner_3": {
+    "x": 204,
+    "y": 118,
+    "definition": "executioner_3"
+  },
+  "executioner_4": {
+    "x": 249,
+    "y": 144,
+    "definition": "executioner_4"
+  },
+  "executioner_5": {
+    "x": 294,
+    "y": 170,
+    "definition": "executioner_5"
+  },
+  "executioner_6": {
+    "x": 339,
+    "y": 196,
+    "definition": "executioner_6"
+  },
+  "executioner_7": {
+    "x": 385,
+    "y": 222,
+    "definition": "executioner_7"
+  },
+  "executioner_8": {
+    "x": 430,
+    "y": 248,
+    "definition": "executioner_8"
+  },
+  "executioner_sigil": {
+    "x": 482,
+    "y": 278,
+    "definition": "executioner_sigil"
+  },
+  "dragonslayer_0": {
+    "x": -69,
+    "y": 40,
+    "definition": "dragonslayer_0"
+  },
+  "dragonslayer_1": {
+    "x": -114,
+    "y": 66,
+    "definition": "dragonslayer_1"
+  },
+  "dragonslayer_2": {
+    "x": -159,
+    "y": 92,
+    "definition": "dragonslayer_2"
+  },
+  "dragonslayer_3": {
+    "x": -204,
+    "y": 118,
+    "definition": "dragonslayer_3"
+  },
+  "dragonslayer_4": {
+    "x": -249,
+    "y": 144,
+    "definition": "dragonslayer_4"
+  },
+  "dragonslayer_5": {
+    "x": -294,
+    "y": 170,
+    "definition": "dragonslayer_5"
+  },
+  "dragonslayer_6": {
+    "x": -339,
+    "y": 196,
+    "definition": "dragonslayer_6"
+  },
+  "dragonslayer_7": {
+    "x": -385,
+    "y": 222,
+    "definition": "dragonslayer_7"
+  },
+  "dragonslayer_8": {
+    "x": -430,
+    "y": 248,
+    "definition": "dragonslayer_8"
+  },
+  "dragonslayer_sigil": {
+    "x": -482,
+    "y": 278,
+    "definition": "dragonslayer_sigil"
+  }
+}

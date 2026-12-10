@@ -1,0 +1,11 @@
+{
+  "unlocked_by_default": false,
+  "title": "Blessing of the Forge",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:anvil"
+    }
+  },
+  "background": "minecraft:textures/block/bricks.png"
+}

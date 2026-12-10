@@ -109,7 +109,7 @@
 			description: ["Every district of the kingdom has power. Press the checkmark when ready"]
 			dependencies: ["8AC5D902D3E1BDE7", "180219582FEEA39A", "2E72757FF25F85B0"]
 			tasks: [{ id: "B9C5B7DC2A6BF681", type: "item", item: { count: 1, id: "create_new_age:basic_motor" }, count: 2L }, { id: "4A402D99A30165F8", type: "checkmark" }]
-			rewards: [{ id: "1B1FE989F9764667", type: "xp_levels", xp_levels: 10 }, { id: "ADC87D0CD9E44291", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "04C42EB9ED8C9344", type: "item", item: { count: 1, id: "numismatics:crown" } }, { id: "4D05F698BB263576", type: "command", command: "puffish_skills points add {p} puffish_skills:mining 1", permission_level: 2, silent: true, feedback_message: "+1 Mining skill point" }]
+			rewards: [{ id: "1B1FE989F9764667", type: "xp_levels", xp_levels: 10 }, { id: "ADC87D0CD9E44291", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "04C42EB9ED8C9344", type: "item", item: { count: 1, id: "numismatics:crown" } }, { id: "4D05F698BB263576", type: "command", command: "execute as {p} run function dragonfall:blessing_point_1", permission_level: 2, silent: true, feedback_message: "+1 Blessing skill point" }]
 		}
 	]
 }

@@ -98,7 +98,7 @@
 			description: ["Upgrade your Town Hall to level 5, then press the checkmark", "The kingdom must grow alongside its technology: the next kingdom chapter opens once this quest is done"]
 			dependencies: ["CB1B7136FF6F429E", "218BD6E07C5015B4"]
 			tasks: [{ id: "1853F561C89847F2", type: "checkmark" }]
-			rewards: [{ id: "043E0F5ED9B0DB66", type: "xp_levels", xp_levels: 10 }, { id: "78692EA09A98DDB5", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "F067455E0BD72A6C", type: "item", item: { count: 1, id: "numismatics:crown" } }, { id: "9805B46EBD62D49B", type: "command", command: "puffish_skills points add {p} puffish_skills:mining 1", permission_level: 2, silent: true, feedback_message: "+1 Mining skill point" }]
+			rewards: [{ id: "043E0F5ED9B0DB66", type: "xp_levels", xp_levels: 10 }, { id: "78692EA09A98DDB5", type: "item", item: { count: 2, id: "numismatics:cog" } }, { id: "F067455E0BD72A6C", type: "item", item: { count: 1, id: "numismatics:crown" } }, { id: "9805B46EBD62D49B", type: "command", command: "execute as {p} run function dragonfall:blessing_point_1", permission_level: 2, silent: true, feedback_message: "+1 Blessing skill point" }]
 		}
 	]
 }

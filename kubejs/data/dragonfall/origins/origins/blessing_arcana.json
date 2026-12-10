@@ -1,0 +1,18 @@
+{
+  "name": {
+    "text": "Blessing of Arcana"
+  },
+  "description": {
+    "text": "Command the schools of magic (Iron's Spells). Skill tree: Elementalist (fire, ice, lightning), Arcanist (mana and cooldowns), Occultist (blood, eldritch, ender). Grows by spell kills and enchanting. Starting items: copper spell book, inscription table, 8 arcane essence, 16 golden carrot. Matching race: Fire Mage, Water Mage, Earth Mage, Air Mage, Gravity Mage, Darkness Mage, Necromancer (unlocks the Mastery skills). Any Class can take any Blessing. Changing it with an Orb of Origin resets this skill tree."
+  },
+  "icon": "irons_spellbooks:copper_spell_book",
+  "impact": "none",
+  "order": 5,
+  "powers": [
+    "dragonfall:blessing_arcana_kit_1",
+    "dragonfall:blessing_arcana_kit_2",
+    "dragonfall:blessing_arcana_kit_3",
+    "dragonfall:blessing_arcana_kit_4"
+  ],
+  "upgrades": []
+}

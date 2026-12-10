@@ -87,7 +87,7 @@
 			description: ["Barracks train a combat-ready force"]
 			dependencies: ["2D14F9C71D3A6ABF"]
 			tasks: [{ id: "AE68E94301A60D49", type: "item", item: { count: 1, id: "minecolonies:blockhutbarracks" }, count: 1L }]
-			rewards: [{ id: "44E8CE49A3B90A4F", type: "xp", xp: 400 }, { id: "075785BE3874E88E", type: "item", item: { count: 4, id: "numismatics:bevel" } }, { id: "E47DF8D82DFAD2AC", type: "item", item: { count: 1, id: "numismatics:crown" } }, { id: "AB9C8E3D74E7DE48", type: "command", command: "puffish_skills points add {p} puffish_skills:mining 1", permission_level: 2, silent: true, feedback_message: "+1 Mining skill point" }]
+			rewards: [{ id: "44E8CE49A3B90A4F", type: "xp", xp: 400 }, { id: "075785BE3874E88E", type: "item", item: { count: 4, id: "numismatics:bevel" } }, { id: "E47DF8D82DFAD2AC", type: "item", item: { count: 1, id: "numismatics:crown" } }, { id: "AB9C8E3D74E7DE48", type: "command", command: "execute as {p} run function dragonfall:blessing_point_1", permission_level: 2, silent: true, feedback_message: "+1 Blessing skill point" }]
 		}
 	]
 }

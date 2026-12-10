@@ -1,0 +1,11 @@
+{
+  "unlocked_by_default": false,
+  "title": "Blessing of Command",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:saddle"
+    }
+  },
+  "background": "minecraft:textures/block/dark_prismarine.png"
+}

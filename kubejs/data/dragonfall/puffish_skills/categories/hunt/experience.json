@@ -1,0 +1,61 @@
+{
+  "level_limit": 25,
+  "experience_per_level": {
+    "type": "expression",
+    "data": {
+      "expression": "min(level ^ 1.5 + 20, 300)"
+    }
+  },
+  "sources": [
+    {
+      "type": "puffish_skills:kill_entity",
+      "data": {
+        "variables": {
+          "dropped_xp": {
+            "operations": [
+              {
+                "type": "get_dropped_experience"
+              }
+            ]
+          },
+          "max_health": {
+            "operations": [
+              {
+                "type": "get_killed_living_entity"
+              },
+              {
+                "type": "get_max_health"
+              }
+            ]
+          },
+          "hit": {
+            "operations": [
+              {
+                "type": "get_damage_source"
+              },
+              {
+                "type": "get_type"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "damage_type": "#minecraft:is_projectile"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "hit",
+            "expression": "(dropped_xp + max_health / 20) * 1"
+          }
+        ],
+        "anti_farming": {
+          "limit_per_chunk": 15,
+          "reset_after_seconds": 300
+        }
+      }
+    }
+  ]
+}

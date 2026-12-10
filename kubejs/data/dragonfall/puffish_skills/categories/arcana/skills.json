@@ -1,0 +1,158 @@
+{
+  "root": {
+    "x": 0,
+    "y": 0,
+    "definition": "root",
+    "root": true
+  },
+  "elementalist_0": {
+    "x": 0,
+    "y": -80,
+    "definition": "elementalist_0"
+  },
+  "elementalist_1": {
+    "x": 0,
+    "y": -132,
+    "definition": "elementalist_1"
+  },
+  "elementalist_2": {
+    "x": 0,
+    "y": -184,
+    "definition": "elementalist_2"
+  },
+  "elementalist_3": {
+    "x": 0,
+    "y": -236,
+    "definition": "elementalist_3"
+  },
+  "elementalist_4": {
+    "x": 0,
+    "y": -288,
+    "definition": "elementalist_4"
+  },
+  "elementalist_5": {
+    "x": 0,
+    "y": -340,
+    "definition": "elementalist_5"
+  },
+  "elementalist_6": {
+    "x": 0,
+    "y": -392,
+    "definition": "elementalist_6"
+  },
+  "elementalist_7": {
+    "x": 0,
+    "y": -444,
+    "definition": "elementalist_7"
+  },
+  "elementalist_8": {
+    "x": 0,
+    "y": -496,
+    "definition": "elementalist_8"
+  },
+  "elementalist_sigil": {
+    "x": 0,
+    "y": -556,
+    "definition": "elementalist_sigil"
+  },
+  "arcanist_0": {
+    "x": 69,
+    "y": 40,
+    "definition": "arcanist_0"
+  },
+  "arcanist_1": {
+    "x": 114,
+    "y": 66,
+    "definition": "arcanist_1"
+  },
+  "arcanist_2": {
+    "x": 159,
+    "y": 92,
+    "definition": "arcanist_2"
+  },
+  "arcanist_3": {
+    "x": 204,
+    "y": 118,
+    "definition": "arcanist_3"
+  },
+  "arcanist_4": {
+    "x": 249,
+    "y": 144,
+    "definition": "arcanist_4"
+  },
+  "arcanist_5": {
+    "x": 294,
+    "y": 170,
+    "definition": "arcanist_5"
+  },
+  "arcanist_6": {
+    "x": 339,
+    "y": 196,
+    "definition": "arcanist_6"
+  },
+  "arcanist_7": {
+    "x": 385,
+    "y": 222,
+    "definition": "arcanist_7"
+  },
+  "arcanist_8": {
+    "x": 430,
+    "y": 248,
+    "definition": "arcanist_8"
+  },
+  "arcanist_sigil": {
+    "x": 482,
+    "y": 278,
+    "definition": "arcanist_sigil"
+  },
+  "occultist_0": {
+    "x": -69,
+    "y": 40,
+    "definition": "occultist_0"
+  },
+  "occultist_1": {
+    "x": -114,
+    "y": 66,
+    "definition": "occultist_1"
+  },
+  "occultist_2": {
+    "x": -159,
+    "y": 92,
+    "definition": "occultist_2"
+  },
+  "occultist_3": {
+    "x": -204,
+    "y": 118,
+    "definition": "occultist_3"
+  },
+  "occultist_4": {
+    "x": -249,
+    "y": 144,
+    "definition": "occultist_4"
+  },
+  "occultist_5": {
+    "x": -294,
+    "y": 170,
+    "definition": "occultist_5"
+  },
+  "occultist_6": {
+    "x": -339,
+    "y": 196,
+    "definition": "occultist_6"
+  },
+  "occultist_7": {
+    "x": -385,
+    "y": 222,
+    "definition": "occultist_7"
+  },
+  "occultist_8": {
+    "x": -430,
+    "y": 248,
+    "definition": "occultist_8"
+  },
+  "occultist_sigil": {
+    "x": -482,
+    "y": 278,
+    "definition": "occultist_sigil"
+  }
+}

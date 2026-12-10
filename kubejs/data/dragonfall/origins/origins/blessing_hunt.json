@@ -1,0 +1,18 @@
+{
+  "name": {
+    "text": "Blessing of the Hunt"
+  },
+  "description": {
+    "text": "Death from afar. Skill tree: Sharpshooter (bow power and crits), Skirmisher (speed, crossbows, dodging). Grows by projectile kills. Starting items: bow, crossbow, 64 arrow, 16 cooked chicken. Matching Class: Archer, Scout (unlocks the Mastery skills). Any Class can take any Blessing. Changing it with an Orb of Origin resets this skill tree."
+  },
+  "icon": "minecraft:bow",
+  "impact": "none",
+  "order": 3,
+  "powers": [
+    "dragonfall:blessing_hunt_kit_1",
+    "dragonfall:blessing_hunt_kit_2",
+    "dragonfall:blessing_hunt_kit_3",
+    "dragonfall:blessing_hunt_kit_4"
+  ],
+  "upgrades": []
+}
