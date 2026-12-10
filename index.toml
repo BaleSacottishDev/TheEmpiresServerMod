@@ -30,7 +30,7 @@ hash = "c3b08b5ce5826a2670a75528bf9f39462bf2dc99a4a45ba6180c001fdf23125a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bloodline.snbt"
-hash = "bb47ba8c33d65dc3028c0496008800654fb3269ec2ad2779307a2021539d0af5"
+hash = "f963d9d74efd27c8db276d7d01660c265638fe47443d0141dcccff14664ed53e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/boss_hunt.snbt"
@@ -86,11 +86,11 @@ hash = "27fed1111b294cca8cc80f104c553c9f65c5bfc42cc305bf792c4058825a231c"
 
 [[files]]
 file = "config/handson_vanilla.properties"
-hash = "d6fefb99d3ec41ac3a9a8b46a3347defd44e2335de68a6c36da84f6b0fc6bec4"
+hash = "522e9f73df560c661c5a17a79ecf353866c7252df8c1aa8d4e4b26050684e0ef"
 
 [[files]]
 file = "config/neoorigins/content.toml"
-hash = "dd4728aa3d3ab93a3f10f542516ae2cef40a24cbe7e75600b9ef16477df06bd6"
+hash = "6f09de515d914114c7f3243d4b4de2923b1e5fa676614b49da85a448dad7df07"
 
 [[files]]
 file = "config/xaerohud.txt"
@@ -98,7 +98,7 @@ hash = "c65a854f97e040be431aa46c354402b18595f6e38a6d07524ff384ef28200608"
 
 [[files]]
 file = "defaultconfigs/neoorigins/content.toml"
-hash = "dd4728aa3d3ab93a3f10f542516ae2cef40a24cbe7e75600b9ef16477df06bd6"
+hash = "6f09de515d914114c7f3243d4b4de2923b1e5fa676614b49da85a448dad7df07"
 
 [[files]]
 file = "kubejs/client_scripts/dragonfall_acts.js"
@@ -115,6 +115,14 @@ hash = "d5e1e3dde4c726cbbac963119d947ef11968574bdcacddfde94095721c2c1218"
 [[files]]
 file = "kubejs/data/copycats/physics_block_properties/copycat_step.json"
 hash = "9688df0fd527aae263d7cafb80b50983016b34cf6481c92be96d4680692c1d3c"
+
+[[files]]
+file = "kubejs/data/dragonfall/origins/origin_layers/origin.json"
+hash = "69bbacd2e4d3476924a022c547ee5daa99772aa529f55baf947d8a3b9d9d1611"
+
+[[files]]
+file = "kubejs/data/dragonfall/origins/origins/vampire_hunter.json"
+hash = "44a93a16e9fe7e94e36f21a7117da9cca5c964c9518913d33957f0842cef7c2d"
 
 [[files]]
 file = "kubejs/data/dungeonsdelight/survive_modifiers/consumables/items/arcane_chili.json"
@@ -385,6 +393,14 @@ file = "kubejs/data/mynethersdelight/survive_modifiers/consumables/items/tear_po
 hash = "5bc0f7da10fefc1b69dd2af6baf11618554f7ee835810ca6ded30a071c823983"
 
 [[files]]
+file = "kubejs/data/neoorigins/origins/origin_layers/origin.json"
+hash = "a9391673b37f1f845a78487a402aba3882b0a87089ae5a6ab6301821c792ca64"
+
+[[files]]
+file = "kubejs/data/neoorigins/origins/origins/vampire.json"
+hash = "daa88d044288b0db95e4f2d02db7e0c9bf79832260dc7fe07a6f95fd270b5ead"
+
+[[files]]
 file = "kubejs/data/smc/survive_modifiers/consumables/items/ice_tea.json"
 hash = "841c0401a57c83a53b7ada0d03b58c730d5990f60ac0a0e48196ff0a97629c46"
 
@@ -405,12 +421,20 @@ file = "kubejs/server_scripts/dragonfall_dimension_lock.js"
 hash = "ff54cd1c66c55401c335c990e7fc2ff5d5d8755b2a4862e992cead0775dea23a"
 
 [[files]]
+file = "kubejs/server_scripts/dragonfall_enchant_fx.js"
+hash = "73e499ef0cd30d643b5f6b5cd7e08b40c4a2a150b13165054918bb0ffe65de8a"
+
+[[files]]
 file = "kubejs/server_scripts/dragonfall_food_temperature_check.js"
 hash = "0a14c83a9dff1907808a9a8d7eb962cdee9e2eae62cf9434e069e7813d4f269d"
 
 [[files]]
 file = "kubejs/server_scripts/dragonfall_log_spam_fixes.js"
 hash = "fdc94796a0b9d4bd3ffa579e7d9db9c791d892135453fa14f9b1a456183f1745"
+
+[[files]]
+file = "kubejs/server_scripts/dragonfall_origin_temperature.js"
+hash = "9ca71d7721a8ec294815114df0875de398db246045938a51bee7e21372596c5e"
 
 [[files]]
 file = "kubejs/server_scripts/dragonfall_recipe_probe.js"
@@ -438,7 +462,7 @@ hash = "fd2cb71e1bfd169855a005f4c173399bcf60b3760d2edcef45fbd00b9be41eb6"
 
 [[files]]
 file = "kubejs/server_scripts/dragonfall_vampire_origin.js"
-hash = "b8cb950434eedc8cc9a44a2d00586c1c5e3ee472bcaefe7947e10f70b2afd140"
+hash = "0795c48c6efa8f883c831b30fea79bf21019314eb2a0c7a5ed5d40e80e72dc8f"
 
 [[files]]
 file = "kubejs/server_scripts/dragonfall_vampire_survive.js"
@@ -900,8 +924,8 @@ hash = "9d93dfc367eb58ff112a7ea21959b8c8864890d0a0b5f9d825fa67dba9262471"
 metafile = true
 
 [[files]]
-file = "mods/dragonfall_character_dice-1.2.0.jar"
-hash = "b1d54c92121a9833403408a3d59dd9d2c96ed945405080498e1776e28c376c93"
+file = "mods/dragonfall_character_dice-1.2.1.jar"
+hash = "3fdd3f0a18e14d946eccc5d6393f5da52824d15522fe0fdb1d6f5982f426fdc5"
 
 [[files]]
 file = "mods/dragonlib.pw.toml"

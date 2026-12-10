@@ -7,7 +7,7 @@
 	id: "0BDD25FBD1BEF98A"
 	order_index: 17
 	quest_links: [ ]
-	subtitle: ["Become a vampire or hunt them: Vampirism is the only way to vampirism"]
+	subtitle: ["Become a vampire or hunt them: every vampire is a Vampirism vampire"]
 	title: "Side Chapter: Bloodline of the Night"
 	quests: [
 		{
@@ -18,7 +18,7 @@
 			y: 0.0d
 			shape: "gear"
 			max_completable_dependents: 1
-			description: ["In this world, vampires come from one place only: the Vampirism curse (the Neo Origins Vampire race is gone)", "Pick &lONE&r of the two lines: walk the night as a vampire, or hunt them as a vampire hunter", "Vampires drink blood instead of eating, burn in the sun and get strong skills. The pack keeps vampires free of thirst, body temperature and stamina loss (Survive)", "&cOnce you complete one line's first quest, the other line is locked&r"]
+			description: ["In this world every vampire is a Vampirism vampire: be born one by picking the Vampire race, or catch the curse later", "Hunters too: pick the Vampire Hunter race to start as a Vampirism hunter, or swear the oath later", "Pick &lONE&r of the two lines: walk the night as a vampire, or hunt them as a vampire hunter", "Vampires drink blood instead of eating, burn in the sun and get strong skills. The pack keeps vampires free of thirst, body temperature and stamina loss (Survive)", "&cOnce you complete one line's first quest, the other line is locked&r"]
 			dependencies: ["D1C9709537CF3309"]
 			tasks: [{ id: "6A3263BEBD1FB0E2", type: "checkmark" }]
 			rewards: [{ id: "F0A247864E775E40", type: "xp", xp: 100 }, { id: "1556EE281E932058", type: "item", item: { count: 1, id: "numismatics:bevel" } }]
@@ -29,7 +29,7 @@
 			icon: { count: 1, id: "vampirism:vampire_book" }
 			x: 2.0d
 			y: -2.0d
-			description: ["Get bitten by a vampire (they roam at night and in Vampire Forests) or use a Sanguinare injection", "When the Sanguinare Vampiris effect ends you become a vampire. Then press the checkmark"]
+			description: ["Picked the Vampire race? You are already a vampire: just press the checkmark", "Otherwise get bitten by a vampire (they roam at night and in Vampire Forests) or use a Sanguinare injection", "When the Sanguinare Vampiris effect ends you become a vampire. Then press the checkmark"]
 			dependencies: ["41281750D6ECE33D"]
 			tasks: [{ id: "72F01FA17D68EED6", type: "checkmark" }]
 			rewards: [{ id: "1EDA9F5FE0F9A31C", type: "xp", xp: 200 }, { id: "580758AB2357DFA8", type: "item", item: { count: 2, id: "numismatics:bevel" } }]
@@ -118,7 +118,7 @@
 			icon: { count: 1, id: "vampirism:hunter_intel_0" }
 			x: 2.0d
 			y: 2.0d
-			description: ["Become a vampire hunter: talk to a Hunter Trainer in a hunter camp, or use a Garlic injection", "You cannot be both a vampire and a hunter. Press the checkmark once you are a hunter"]
+			description: ["Picked the Vampire Hunter race? You are already a hunter: just press the checkmark", "Otherwise become a vampire hunter: talk to a Hunter Trainer in a hunter camp, or use a Garlic injection", "You cannot be both a vampire and a hunter. Press the checkmark once you are a hunter"]
 			dependencies: ["41281750D6ECE33D"]
 			tasks: [{ id: "2E4CF12107458D74", type: "checkmark" }]
 			rewards: [{ id: "7EA62EAACC624528", type: "xp", xp: 200 }, { id: "32CB794203F59A4F", type: "item", item: { count: 2, id: "numismatics:bevel" } }]

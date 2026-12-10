@@ -1,0 +1,14 @@
+{
+  "name": {
+    "text": "Vampire Hunter"
+  },
+  "description": {
+    "text": "A human sworn to hunt the night: you start as a Vampirism hunter (level 1). Level up at the Hunter Table, use garlic, stakes and crossbows, and train hunter skills. You cannot become a vampire. A human at heart: normal heat and cold tolerance, and every hunter power comes from Vampirism."
+  },
+  "icon": "vampirism:stake",
+  "impact": "medium",
+  "order": 40,
+  "powers": [],
+  "upgrades": [],
+  "tier_powers": []
+}
