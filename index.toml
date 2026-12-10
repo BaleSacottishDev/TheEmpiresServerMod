@@ -118,15 +118,15 @@ hash = "9688df0fd527aae263d7cafb80b50983016b34cf6481c92be96d4680692c1d3c"
 
 [[files]]
 file = "kubejs/data/dragonfall/function/blessing_point_1.mcfunction"
-hash = "40d9fc8ef233fbe2c6fac415e6ce8bdbdf56a7761248033f67293df362c5f866"
+hash = "3ecda0f1b24f0d472807b2675d3aa04651fbcbe253b2150f45e8bd8d8ccce8d3"
 
 [[files]]
 file = "kubejs/data/dragonfall/function/blessing_point_2.mcfunction"
-hash = "cc474e4398d85a3a14d6cda166a1278142906d9c7e061247cdb9382ae5792a06"
+hash = "fd4e7b5d38f457ddd523965cde30c9908c6acbb9c888e98867a18e865c7e5d0a"
 
 [[files]]
 file = "kubejs/data/dragonfall/function/blessing_point_3.mcfunction"
-hash = "32f7f4ccb9996d22c4c98a25742f416f5389f66ab5e203ef57159eb2e453c073"
+hash = "97039810a733cf057731c67b41641c68a6932d08c2535780c46a72d850c0519c"
 
 [[files]]
 file = "kubejs/data/dragonfall/origins/origin_layers/blessing.json"
@@ -846,7 +846,7 @@ hash = "8f7f83db706f88a6eb6741bc74f22b5465eeaefc3d2478d41a3f03bb868a14d5"
 
 [[files]]
 file = "kubejs/server_scripts/dragonfall_blessings.js"
-hash = "459691966f8c5b4962477d0c4e48fd2248a094cc637b75f02e7df3b9d59ece59"
+hash = "ec0e8e778f602fc00d1a4fb8cf505e9781d22158b8055139d81fa9c99796a68f"
 
 [[files]]
 file = "kubejs/server_scripts/dragonfall_boss_scaling.js"
@@ -1360,7 +1360,7 @@ metafile = true
 
 [[files]]
 file = "mods/dragonfall_character_dice-1.2.2.jar"
-hash = "afd9c6b0104d8a0b7ff814656acc7632af718fb136946c5d1295413f654c635d"
+hash = "64844e3f5ca14560427327df9116b2a35c53ef25a0f00caa19c59d4f04f24dba"
 
 [[files]]
 file = "mods/dragonlib.pw.toml"

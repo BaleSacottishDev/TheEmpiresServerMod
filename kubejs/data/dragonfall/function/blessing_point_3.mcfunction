@@ -9,3 +9,5 @@ execute if entity @s[tag=df_blessing_command] run puffish_skills points add @s d
 execute if entity @s[tag=df_blessing_forge] run puffish_skills points add @s dragonfall:forge 3
 execute if entity @s[tag=df_blessing_harvest] run puffish_skills points add @s dragonfall:harvest 3
 execute if entity @s[tag=df_blessing_fortune] run puffish_skills points add @s dragonfall:fortune 3
+# no Blessing yet: keep the points; dragonfall_blessings.js pays them into the tree once one is picked
+execute unless entity @s[tag=df_blessed] run scoreboard players add @s df_bless_pending 3
