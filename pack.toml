@@ -1,12 +1,12 @@
-name = "Dragonfall Kingdom"
+name = "Onitensei Empires"
 author = "Sacottish"
-version = "0.11.3"
+version = "0.11.4"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "d6738aaaf0022514bc043808f3f22f64159c55136dd1674ded13693899846ec9"
+hash = "b155454179552c57038b270d144f291c7394be142a79df7b660ed94cc0151bb0"
 
 [versions]
 minecraft = "1.21.1"
