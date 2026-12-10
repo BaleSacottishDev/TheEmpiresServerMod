@@ -6,103 +6,103 @@
     "root": true
   },
   "dragon_rider_0": {
-    "x": -80,
-    "y": 0,
+    "x": -96,
+    "y": -90,
     "definition": "dragon_rider_0"
   },
   "dragon_rider_1": {
-    "x": -132,
-    "y": 0,
+    "x": -144,
+    "y": -136,
     "definition": "dragon_rider_1"
   },
   "dragon_rider_2": {
-    "x": -184,
-    "y": 0,
+    "x": -96,
+    "y": -182,
     "definition": "dragon_rider_2"
   },
   "dragon_rider_3": {
-    "x": -236,
-    "y": 0,
+    "x": -120,
+    "y": -228,
     "definition": "dragon_rider_3"
   },
   "dragon_rider_4": {
-    "x": -288,
-    "y": 0,
+    "x": -144,
+    "y": -274,
     "definition": "dragon_rider_4"
   },
   "dragon_rider_5": {
-    "x": -340,
-    "y": 0,
+    "x": -96,
+    "y": -320,
     "definition": "dragon_rider_5"
   },
   "dragon_rider_6": {
-    "x": -392,
-    "y": 0,
+    "x": -120,
+    "y": -366,
     "definition": "dragon_rider_6"
   },
   "dragon_rider_7": {
-    "x": -444,
-    "y": 0,
+    "x": -144,
+    "y": -412,
     "definition": "dragon_rider_7"
   },
   "dragon_rider_8": {
-    "x": -496,
-    "y": 0,
+    "x": -120,
+    "y": -458,
     "definition": "dragon_rider_8"
   },
   "dragon_rider_sigil": {
-    "x": -556,
-    "y": 0,
+    "x": -68,
+    "y": -458,
     "definition": "dragon_rider_sigil"
   },
   "warlord_0": {
-    "x": 80,
-    "y": 0,
+    "x": 144,
+    "y": -90,
     "definition": "warlord_0"
   },
   "warlord_1": {
-    "x": 132,
-    "y": 0,
+    "x": 96,
+    "y": -136,
     "definition": "warlord_1"
   },
   "warlord_2": {
-    "x": 184,
-    "y": 0,
+    "x": 144,
+    "y": -182,
     "definition": "warlord_2"
   },
   "warlord_3": {
-    "x": 236,
-    "y": 0,
+    "x": 120,
+    "y": -228,
     "definition": "warlord_3"
   },
   "warlord_4": {
-    "x": 288,
-    "y": 0,
+    "x": 96,
+    "y": -274,
     "definition": "warlord_4"
   },
   "warlord_5": {
-    "x": 340,
-    "y": 0,
+    "x": 144,
+    "y": -320,
     "definition": "warlord_5"
   },
   "warlord_6": {
-    "x": 392,
-    "y": 0,
+    "x": 120,
+    "y": -366,
     "definition": "warlord_6"
   },
   "warlord_7": {
-    "x": 444,
-    "y": 0,
+    "x": 96,
+    "y": -412,
     "definition": "warlord_7"
   },
   "warlord_8": {
-    "x": 496,
-    "y": 0,
+    "x": 120,
+    "y": -458,
     "definition": "warlord_8"
   },
   "warlord_sigil": {
-    "x": 556,
-    "y": 0,
+    "x": 172,
+    "y": -458,
     "definition": "warlord_sigil"
   }
 }

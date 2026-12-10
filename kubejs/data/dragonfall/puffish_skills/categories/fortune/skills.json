@@ -6,103 +6,103 @@
     "root": true
   },
   "merchant_0": {
-    "x": -80,
-    "y": 0,
+    "x": -96,
+    "y": -90,
     "definition": "merchant_0"
   },
   "merchant_1": {
-    "x": -132,
-    "y": 0,
+    "x": -144,
+    "y": -136,
     "definition": "merchant_1"
   },
   "merchant_2": {
-    "x": -184,
-    "y": 0,
+    "x": -96,
+    "y": -182,
     "definition": "merchant_2"
   },
   "merchant_3": {
-    "x": -236,
-    "y": 0,
+    "x": -120,
+    "y": -228,
     "definition": "merchant_3"
   },
   "merchant_4": {
-    "x": -288,
-    "y": 0,
+    "x": -144,
+    "y": -274,
     "definition": "merchant_4"
   },
   "merchant_5": {
-    "x": -340,
-    "y": 0,
+    "x": -96,
+    "y": -320,
     "definition": "merchant_5"
   },
   "merchant_6": {
-    "x": -392,
-    "y": 0,
+    "x": -120,
+    "y": -366,
     "definition": "merchant_6"
   },
   "merchant_7": {
-    "x": -444,
-    "y": 0,
+    "x": -144,
+    "y": -412,
     "definition": "merchant_7"
   },
   "merchant_8": {
-    "x": -496,
-    "y": 0,
+    "x": -120,
+    "y": -458,
     "definition": "merchant_8"
   },
   "merchant_sigil": {
-    "x": -556,
-    "y": 0,
+    "x": -68,
+    "y": -458,
     "definition": "merchant_sigil"
   },
   "wayfarer_0": {
-    "x": 80,
-    "y": 0,
+    "x": 144,
+    "y": -90,
     "definition": "wayfarer_0"
   },
   "wayfarer_1": {
-    "x": 132,
-    "y": 0,
+    "x": 96,
+    "y": -136,
     "definition": "wayfarer_1"
   },
   "wayfarer_2": {
-    "x": 184,
-    "y": 0,
+    "x": 144,
+    "y": -182,
     "definition": "wayfarer_2"
   },
   "wayfarer_3": {
-    "x": 236,
-    "y": 0,
+    "x": 120,
+    "y": -228,
     "definition": "wayfarer_3"
   },
   "wayfarer_4": {
-    "x": 288,
-    "y": 0,
+    "x": 96,
+    "y": -274,
     "definition": "wayfarer_4"
   },
   "wayfarer_5": {
-    "x": 340,
-    "y": 0,
+    "x": 144,
+    "y": -320,
     "definition": "wayfarer_5"
   },
   "wayfarer_6": {
-    "x": 392,
-    "y": 0,
+    "x": 120,
+    "y": -366,
     "definition": "wayfarer_6"
   },
   "wayfarer_7": {
-    "x": 444,
-    "y": 0,
+    "x": 96,
+    "y": -412,
     "definition": "wayfarer_7"
   },
   "wayfarer_8": {
-    "x": 496,
-    "y": 0,
+    "x": 120,
+    "y": -458,
     "definition": "wayfarer_8"
   },
   "wayfarer_sigil": {
-    "x": 556,
-    "y": 0,
+    "x": 172,
+    "y": -458,
     "definition": "wayfarer_sigil"
   }
 }

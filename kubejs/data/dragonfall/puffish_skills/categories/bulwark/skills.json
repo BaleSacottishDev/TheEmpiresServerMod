@@ -6,153 +6,153 @@
     "root": true
   },
   "shieldwall_0": {
-    "x": 0,
-    "y": -80,
+    "x": -146,
+    "y": -90,
     "definition": "shieldwall_0"
   },
   "shieldwall_1": {
-    "x": 0,
-    "y": -132,
+    "x": -194,
+    "y": -136,
     "definition": "shieldwall_1"
   },
   "shieldwall_2": {
-    "x": 0,
-    "y": -184,
+    "x": -146,
+    "y": -182,
     "definition": "shieldwall_2"
   },
   "shieldwall_3": {
-    "x": 0,
-    "y": -236,
+    "x": -170,
+    "y": -228,
     "definition": "shieldwall_3"
   },
   "shieldwall_4": {
-    "x": 0,
-    "y": -288,
+    "x": -194,
+    "y": -274,
     "definition": "shieldwall_4"
   },
   "shieldwall_5": {
-    "x": 0,
-    "y": -340,
+    "x": -146,
+    "y": -320,
     "definition": "shieldwall_5"
   },
   "shieldwall_6": {
-    "x": 0,
-    "y": -392,
+    "x": -170,
+    "y": -366,
     "definition": "shieldwall_6"
   },
   "shieldwall_7": {
-    "x": 0,
-    "y": -444,
+    "x": -194,
+    "y": -412,
     "definition": "shieldwall_7"
   },
   "shieldwall_8": {
-    "x": 0,
-    "y": -496,
+    "x": -170,
+    "y": -458,
     "definition": "shieldwall_8"
   },
   "shieldwall_sigil": {
-    "x": 0,
-    "y": -556,
+    "x": -118,
+    "y": -458,
     "definition": "shieldwall_sigil"
   },
   "juggernaut_0": {
-    "x": 69,
-    "y": 40,
+    "x": 24,
+    "y": -90,
     "definition": "juggernaut_0"
   },
   "juggernaut_1": {
-    "x": 114,
-    "y": 66,
+    "x": -24,
+    "y": -136,
     "definition": "juggernaut_1"
   },
   "juggernaut_2": {
-    "x": 159,
-    "y": 92,
+    "x": 24,
+    "y": -182,
     "definition": "juggernaut_2"
   },
   "juggernaut_3": {
-    "x": 204,
-    "y": 118,
+    "x": 0,
+    "y": -228,
     "definition": "juggernaut_3"
   },
   "juggernaut_4": {
-    "x": 249,
-    "y": 144,
+    "x": -24,
+    "y": -274,
     "definition": "juggernaut_4"
   },
   "juggernaut_5": {
-    "x": 294,
-    "y": 170,
+    "x": 24,
+    "y": -320,
     "definition": "juggernaut_5"
   },
   "juggernaut_6": {
-    "x": 339,
-    "y": 196,
+    "x": 0,
+    "y": -366,
     "definition": "juggernaut_6"
   },
   "juggernaut_7": {
-    "x": 385,
-    "y": 222,
+    "x": -24,
+    "y": -412,
     "definition": "juggernaut_7"
   },
   "juggernaut_8": {
-    "x": 430,
-    "y": 248,
+    "x": 0,
+    "y": -458,
     "definition": "juggernaut_8"
   },
   "juggernaut_sigil": {
-    "x": 482,
-    "y": 278,
+    "x": 52,
+    "y": -458,
     "definition": "juggernaut_sigil"
   },
   "guardian_0": {
-    "x": -69,
-    "y": 40,
+    "x": 194,
+    "y": -90,
     "definition": "guardian_0"
   },
   "guardian_1": {
-    "x": -114,
-    "y": 66,
+    "x": 146,
+    "y": -136,
     "definition": "guardian_1"
   },
   "guardian_2": {
-    "x": -159,
-    "y": 92,
+    "x": 194,
+    "y": -182,
     "definition": "guardian_2"
   },
   "guardian_3": {
-    "x": -204,
-    "y": 118,
+    "x": 170,
+    "y": -228,
     "definition": "guardian_3"
   },
   "guardian_4": {
-    "x": -249,
-    "y": 144,
+    "x": 146,
+    "y": -274,
     "definition": "guardian_4"
   },
   "guardian_5": {
-    "x": -294,
-    "y": 170,
+    "x": 194,
+    "y": -320,
     "definition": "guardian_5"
   },
   "guardian_6": {
-    "x": -339,
-    "y": 196,
+    "x": 170,
+    "y": -366,
     "definition": "guardian_6"
   },
   "guardian_7": {
-    "x": -385,
-    "y": 222,
+    "x": 146,
+    "y": -412,
     "definition": "guardian_7"
   },
   "guardian_8": {
-    "x": -430,
-    "y": 248,
+    "x": 170,
+    "y": -458,
     "definition": "guardian_8"
   },
   "guardian_sigil": {
-    "x": -482,
-    "y": 278,
+    "x": 222,
+    "y": -458,
     "definition": "guardian_sigil"
   }
 }

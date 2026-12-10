@@ -6,153 +6,153 @@
     "root": true
   },
   "assassin_0": {
-    "x": 0,
-    "y": -80,
+    "x": -146,
+    "y": -90,
     "definition": "assassin_0"
   },
   "assassin_1": {
-    "x": 0,
-    "y": -132,
+    "x": -194,
+    "y": -136,
     "definition": "assassin_1"
   },
   "assassin_2": {
-    "x": 0,
-    "y": -184,
+    "x": -146,
+    "y": -182,
     "definition": "assassin_2"
   },
   "assassin_3": {
-    "x": 0,
-    "y": -236,
+    "x": -170,
+    "y": -228,
     "definition": "assassin_3"
   },
   "assassin_4": {
-    "x": 0,
-    "y": -288,
+    "x": -194,
+    "y": -274,
     "definition": "assassin_4"
   },
   "assassin_5": {
-    "x": 0,
-    "y": -340,
+    "x": -146,
+    "y": -320,
     "definition": "assassin_5"
   },
   "assassin_6": {
-    "x": 0,
-    "y": -392,
+    "x": -170,
+    "y": -366,
     "definition": "assassin_6"
   },
   "assassin_7": {
-    "x": 0,
-    "y": -444,
+    "x": -194,
+    "y": -412,
     "definition": "assassin_7"
   },
   "assassin_8": {
-    "x": 0,
-    "y": -496,
+    "x": -170,
+    "y": -458,
     "definition": "assassin_8"
   },
   "assassin_sigil": {
-    "x": 0,
-    "y": -556,
+    "x": -118,
+    "y": -458,
     "definition": "assassin_sigil"
   },
   "phantom_0": {
-    "x": 69,
-    "y": 40,
+    "x": 24,
+    "y": -90,
     "definition": "phantom_0"
   },
   "phantom_1": {
-    "x": 114,
-    "y": 66,
+    "x": -24,
+    "y": -136,
     "definition": "phantom_1"
   },
   "phantom_2": {
-    "x": 159,
-    "y": 92,
+    "x": 24,
+    "y": -182,
     "definition": "phantom_2"
   },
   "phantom_3": {
-    "x": 204,
-    "y": 118,
+    "x": 0,
+    "y": -228,
     "definition": "phantom_3"
   },
   "phantom_4": {
-    "x": 249,
-    "y": 144,
+    "x": -24,
+    "y": -274,
     "definition": "phantom_4"
   },
   "phantom_5": {
-    "x": 294,
-    "y": 170,
+    "x": 24,
+    "y": -320,
     "definition": "phantom_5"
   },
   "phantom_6": {
-    "x": 339,
-    "y": 196,
+    "x": 0,
+    "y": -366,
     "definition": "phantom_6"
   },
   "phantom_7": {
-    "x": 385,
-    "y": 222,
+    "x": -24,
+    "y": -412,
     "definition": "phantom_7"
   },
   "phantom_8": {
-    "x": 430,
-    "y": 248,
+    "x": 0,
+    "y": -458,
     "definition": "phantom_8"
   },
   "phantom_sigil": {
-    "x": 482,
-    "y": 278,
+    "x": 52,
+    "y": -458,
     "definition": "phantom_sigil"
   },
   "thief_0": {
-    "x": -69,
-    "y": 40,
+    "x": 194,
+    "y": -90,
     "definition": "thief_0"
   },
   "thief_1": {
-    "x": -114,
-    "y": 66,
+    "x": 146,
+    "y": -136,
     "definition": "thief_1"
   },
   "thief_2": {
-    "x": -159,
-    "y": 92,
+    "x": 194,
+    "y": -182,
     "definition": "thief_2"
   },
   "thief_3": {
-    "x": -204,
-    "y": 118,
+    "x": 170,
+    "y": -228,
     "definition": "thief_3"
   },
   "thief_4": {
-    "x": -249,
-    "y": 144,
+    "x": 146,
+    "y": -274,
     "definition": "thief_4"
   },
   "thief_5": {
-    "x": -294,
-    "y": 170,
+    "x": 194,
+    "y": -320,
     "definition": "thief_5"
   },
   "thief_6": {
-    "x": -339,
-    "y": 196,
+    "x": 170,
+    "y": -366,
     "definition": "thief_6"
   },
   "thief_7": {
-    "x": -385,
-    "y": 222,
+    "x": 146,
+    "y": -412,
     "definition": "thief_7"
   },
   "thief_8": {
-    "x": -430,
-    "y": 248,
+    "x": 170,
+    "y": -458,
     "definition": "thief_8"
   },
   "thief_sigil": {
-    "x": -482,
-    "y": 278,
+    "x": 222,
+    "y": -458,
     "definition": "thief_sigil"
   }
 }
