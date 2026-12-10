@@ -900,6 +900,10 @@ hash = "9d93dfc367eb58ff112a7ea21959b8c8864890d0a0b5f9d825fa67dba9262471"
 metafile = true
 
 [[files]]
+file = "mods/dragonfall_character_dice-1.0.0.jar"
+hash = "2fcb139fcec7c6f952a715ca86dd09875e874c1ec26d4e64355bad6c1f55bc0f"
+
+[[files]]
 file = "mods/dragonlib.pw.toml"
 hash = "540a2bd156c2bc684915b3b58859ab90fa73233449fa39fb8f051055b6ed4757"
 metafile = true
